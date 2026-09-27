@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Policy Analyzer — State-wise Water Rationing NLP System</title>
+  <meta
+    name="description"
+    content="NLP-Based Policy Analysis and Recommendation System for State-wise Water Rationing using Topic Modeling and Semantic Search."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="header-content">
+        <div class="brand-section">
+          <div class="brand-logo" aria-hidden="true">
+            <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/>
+              <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title-wrap">
+              <h1 class="brand-title">Water Policy Analyzer</h1>
+              <span class="brand-badge">NLP-Based</span>
+            </div>
+            <p class="brand-subtitle">
+              NLP-Based Policy Analysis and Recommendation System for State-wise Water Rationing
+            </p>
+          </div>
+        </div>
+
+        <div class="header-badges">
+          <div class="model-badge">
+            <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+            <span>LDA Topic Modeling (k=4)</span>
+          </div>
+
+          <div class="model-badge">
+            <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+            <span>S-BERT (all-MiniLM-L6-v2)</span>
+          </div>
+
+          <div id="status-badge" class="status-badge connecting">
+            <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+            <span id="status-text">Connecting...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD CONTENT -->
+  <main class="main-content space-y-6">
+    <!-- Situation Input Form Card -->
+    <div class="card">
+      <div class="form-header">
+        <div>
+          <h2 class="form-title">CURRENT WATER SITUATION</h2>
+          <p class="form-desc">
+            Configure regional hydrological indicators to generate evidence-based policy rationing measures.
+          </p>
+        </div>
+
+        <div class="presets-container">
+          <span class="presets-label">
+            <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+            </svg>
+            Presets:
+          </span>
+          <div id="presets-container" style="display: flex; gap: 0.375rem; flex-wrap: wrap;"></div>
+        </div>
+      </div>
+
+      <form id="situation-form">
+        <div class="form-grid">
+          <!-- 1. State Dropdown -->
+          <div class="form-group">
+            <label for="state-select" class="form-label">1. State</label>
+            <select id="state-select" class="form-select" required>
+              <option value="Maharashtra">Maharashtra</option>
+              <option value="Karnataka">Karnataka</option>
+              <option value="Rajasthan">Rajasthan</option>
+              <option value="Tamil Nadu">Tamil Nadu</option>
+            </select>
+            <span class="form-helper">Populated dynamically from corpus</span>
+          </div>
+
+          <!-- 2. Season Dropdown -->
+          <div class="form-group">
+            <label for="season-select" class="form-label">2. Season</label>
+            <select id="season-select" class="form-select">
+              <option value="SUMMER">Summer (Pre-Monsoon)</option>
+              <option value="MONSOON">Monsoon (Kharif)</option>
+              <option value="POST_MONSOON">Post-Monsoon</option>
+              <option value="WINTER">Winter (Rabi)</option>
+            </select>
+            <span class="form-helper">Hydrological seasonal context</span>
+          </div>
+
+          <!-- 3. Water Availability Dropdown -->
+          <div class="form-group">
+            <label for="water-availability-select" class="form-label">3. Water Availability</label>
+            <select id="water-availability-select" class="form-select">
+              <option value="Very Low">Very Low</option>
+              <option value="Low" selected>Low</option>
+              <option value="Normal">Normal</option>
+              <option value="High">High</option>
+            </select>
+            <span class="form-helper">Basin surface & groundwater level</span>
+          </div>
+
+          <!-- 4. Rainfall Status Dropdown -->
+          <div class="form-group">
+            <label for="rainfall-status-select" class="form-label">4. Rainfall Status</label>
+            <select id="rainfall-status-select" class="form-select">
+              <option value="Severe Deficit">Severe Deficit</option>
+              <option value="Below Normal" selected>Below Normal</option>
+              <option value="Normal">Normal</option>
+              <option value="Above Normal">Above Normal</option>
+            </select>
+            <span class="form-helper">Monsoon precipitation index</span>
+          </div>
+
+          <!-- 5. Shortage Severity Dropdown -->
+          <div class="form-group">
+            <label for="shortage-severity-select" class="form-label">5. Shortage Severity</label>
+            <select id="shortage-severity-select" class="form-select severity-severe">
+              <option value="None">None</option>
+              <option value="Mild">Mild</option>
+              <option value="Moderate">Moderate</option>
+              <option value="Severe" selected>Severe</option>
+            </select>
+            <span class="form-helper">Gating threshold for action filters</span>
+          </div>
+
+          <!-- 6. Primary Water Demand Dropdown -->
+          <div class="form-group">
+            <label for="primary-demand-select" class="form-label">6. Primary Water Demand</label>
+            <select id="primary-demand-select" class="form-select">
+              <option value="DRINKING_WATER" selected>Drinking Water</option>
+              <option value="AGRICULTURE">Agriculture / Irrigation</option>
+              <option value="INDUSTRIAL">Industrial</option>
+              <option value="MIXED">Mixed / Multi-Sector</option>
+            </select>
+            <span class="form-helper">Sector prioritized for allocation</span>
+          </div>
+        </div>
+
+        <!-- 7. Reservoir Level Slider -->
+        <div class="slider-container">
+          <div class="slider-header">
+            <label for="reservoir-slider" class="form-label" style="margin-bottom: 0;">3. Reservoir Level</label>
+            <span id="reservoir-badge" class="reservoir-badge critical">Reservoir Level: 25%</span>
+          </div>
+          <div class="slider-track-wrap">
+            <span class="slider-endpoint">0%</span>
+            <input
+              id="reservoir-slider"
+              type="range"
+              min="0"
+              max="100"
+              step="5"
+              value="25"
+              class="range-input"
+            />
+            <span class="slider-endpoint" style="text-align: right;">100%</span>
+          </div>
+          <div class="slider-sublabels">
+            <span>Critical Dead Storage (&le;25%)</span>
+            <span>Sub-Optimal Storage (26-50%)</span>
+            <span>Adequate / Normal Storage (&gt;50%)</span>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="submit-btn-wrap">
+          <button id="submit-btn" type="submit" class="submit-btn">
+            <span id="submit-btn-icon">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.3-4.3"/>
+              </svg>
+            </span>
+            <span id="submit-btn-text">ANALYZE WATER SITUATION</span>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Loading State Card -->
+    <div id="loading-state" class="loading-card hidden" role="status" aria-live="polite">
+      <div class="loading-icon-wrap">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.3-4.3"/>
+        </svg>
+      </div>
+      <h3 class="loading-title">Analyzing historical water policies...</h3>
+      <p class="loading-desc">
+        Querying 1,076 passage chunks using dense S-BERT embeddings, evaluating 4-topic LDA distributions,
+        and gating recommended actions against regional shortage severity.
+      </p>
+      <div class="loading-steps">
+        <span class="loading-step-item">
+          <svg class="icon spin" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--sky-500);">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+            <path d="M3 5V19A9 3 0 0 0 21 19V5"/>
+            <path d="M3 12A9 3 0 0 0 21 12"/>
+          </svg>
+          Semantic Index Search
+        </span>
+        <span class="loading-step-item">
+          <svg class="icon pulse-indicator" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--sky-500);">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+          Severity Rules Filtering
+        </span>
+      </div>
+    </div>
+
+    <!-- Error State Card -->
+    <div id="error-state" class="error-card hidden" role="alert">
+      <div class="error-flex">
+        <div class="error-icon-box">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+            <line x1="12" x2="12" y1="9" y2="13"/>
+            <line x1="12" x2="12.01" y1="17" y2="17"/>
+          </svg>
+        </div>
+        <div class="error-content">
+          <h3 class="error-title">Unable to analyze the situation.</h3>
+          <p id="error-message" class="error-message"></p>
+          <p class="error-subnote">
+            Please make sure the Flask backend server is running on http://127.0.0.1:5000.
+          </p>
+          <div>
+            <button id="retry-btn" type="button" class="retry-btn">
+              <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/>
+                <path d="M21 3v5h-5"/>
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/>
+                <path d="M8 16H3v5"/>
+              </svg>
+              <span>Retry Analysis</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Container -->
+    <div id="results-container" class="space-y-6 hidden">
+      <!-- 1. Situation Summary -->
+      <div id="situation-summary" class="card"></div>
+
+      <!-- 2. Normal Conditions Card -->
+      <div id="normal-conditions-card" class="hidden"></div>
+
+      <!-- 3. Timeframe Sections (Immediate / Short-Term / Long-Term) -->
+      <div id="timeframe-sections" class="space-y-6"></div>
+
+      <!-- 4. Historical Evidence Section -->
+      <div id="evidence-section"></div>
+
+      <!-- 5. Academic Disclaimer -->
+      <div id="disclaimer-card" class="disclaimer-card hidden">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--slate-400); margin-top: 0.125rem;">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" x2="12" y1="8" y2="12"/>
+          <line x1="12" x2="12.01" y1="16" y2="16"/>
+        </svg>
+        <div>
+          <strong style="color: var(--slate-700); font-weight: 600;">Academic Project Disclaimer: </strong>
+          <span id="disclaimer-text"></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    NLP-Based Policy Analysis and Recommendation System for State-wise Water Rationing &bull; College Project Demo
+  </footer>
+
+  <!-- App Script -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

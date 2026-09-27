@@ -1,0 +1,426 @@
+{
+  "status": "RECOMMENDATIONS_GENERATED",
+  "input": {
+    "state": "Rajasthan",
+    "water_availability": "Very Low",
+    "reservoir_level": "Low",
+    "rainfall_status": "Severe Deficit",
+    "shortage_severity": "Severe",
+    "season": "SUMMER",
+    "primary_water_demand": "DRINKING_WATER"
+  },
+  "generated_query": "Rajasthan summer acute water scarcity pre-monsoon severe water shortage drought distress low reservoir live storage deficit severe rainfall deficit drinking water priority domestic municipal supply tanker emergency reservation",
+  "total_passages_indexed": 1076,
+  "primary_same_state_evidence_count": 7,
+  "secondary_cross_state_evidence_count": 3,
+  "retrieved_evidence": [
+    {
+      "initial_rank": 11,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "ACTION",
+      "action_category": "EMERGENCY_ALLOCATION",
+      "action_severity": "CRITICAL",
+      "action_timeframe": "IMMEDIATE",
+      "action_sentence": "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing.",
+      "passage": "will be undertaken to assess the groundwater dynamics and its occurrence. (x) Rain water harvesting and aquifer recharge projects will be taken up on priority. MAHARASHTRA STATE WATER POLICY (2019) 11. DROUGHT MITIGATION: The State has been facing recurring drought conditions due to uneven and unpredictable monsoon. Strategies identified for drought mitigation and management are: (i) The objective of drought mitigation measures must be to reduce soil erosion, augment soil moisture, retard drainage of rainwater and improve the efficiency of water use. (ii) Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing. Water resources development and management works will be given top priority. (iii) Drought mitigation program must be implemented with active participation of Panchayat Raj Institutions and NGOs. (iv) The State shall involve the corporate sector for undertaking drought mitigation activities as a part of their CSR activities. (v) ‘Jalyukta Shivar Abhiyan’ program will be continued as a long term drought mitigation measure with adequate technical support and target of 5000 villages per year. (vi) Subsidy scheme named ‘Magel Tyala-Shettale’ shall be continued as a drought mitigation measure. (vii) ‘Gal Mukta Dharan and Gal Yukta Shivar’ program for restoring storage capacity of water bodies by de-silting and making adjoining barren land fertile will also be implemented with community participation and CSR convergence. (viii) Priority will be given to water resource projects in drought prone area. (ix) Micro-irrigation shall be promoted in drought prone areas. (x) Soil Water Conservation measures such as mulching, poly house, green house, hydro gel, etc. will be promoted. (xi) Less water intensive economic activities shall be promoted in water deficit and highly water deficit sub-basins. 12. WATERSHED DEVELOPMENT: (i) Integrated watershed development and management plan will be prepared for each watershed which will form the part of sub-basin / basin water plans of the State, and must be implemented through community participation. (ii) Watershed Development Program will be implemented on priority in an area devoid of conventional irrigation system owing to natural constraints to provide soil moisture security and to ensure minimum water needs of the people. (iii) Watershed Development & Management programs will be implemented with convergence of various central and state government schemes, with an objective to increase the productivity of rain-fed farming. (iv) Watershed development and management activities shall be carried",
+      "scoring": {
+        "semantic_similarity": 0.6206,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.05,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.08,
+        "final_score": 0.8006,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.8006,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 2,
+      "document_id": "2013Rajasthan38",
+      "document": "2013Rajasthan38.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "2012 Act 38 of 2013 Keyword(s): Water Resources, Water Regulation, Aggregate Bulk Water Entitlement, Allocation, Bulk Water Entitlement, Category of Use, Individual Water Entitleme...",
+      "passage": "2012 Act 38 of 2013 Keyword(s): Water Resources, Water Regulation, Aggregate Bulk Water Entitlement, Allocation, Bulk Water Entitlement, Category of Use, Individual Water Entitlement, Irrigation Project, Project Level Entity, Quota jktLFkku jkt&i= jktLFkku jkt&i= jktLFkku jkt&i= jktLFkku jkt&i= fo’ks\"kkad fo’ks\"kkad fo’ks\"kkad fo’ks\"kkad RAJASTHAN GAZETTE Extraordinary lkf/kdkj izdkf’kr Published by Authority vkf'ou 3] cq/kokj] 'kkds 1935&flrEcj 25] 2013 Asvina 3, Wednesday, Saka 1935–September 25, 2013",
+      "scoring": {
+        "semantic_similarity": 0.6622,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7822,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7822,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 8,
+      "document_id": "2013Rajasthan38",
+      "document": "2013Rajasthan38.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "(Authorised English Translation) THE RAJASTHAN WATER RESOURCES REGULATORY ACT, 2012 (Act No.",
+      "passage": "(Authorised English Translation) THE RAJASTHAN WATER RESOURCES REGULATORY ACT, 2012 (Act No. 38 of 2013) [Received the assent of the Governor on the 25th day of September, 2013] An Act to provide for the establishment of the Rajasthan Water Resources Regulatory Authority to regulate water resources within the State of Rajasthan, facilitate and ensure judicious, equitable and sustainable management, allocation and utilization of water resources, fix the rates for use of water for drinking, agriculture, industrial, and other purposes, and matters connected therewith or incidental thereto. Be it enacted by the Rajasthan State Legislature in the Sixty-third Year of the Republic of India, as follows:- CHAPTER-I Preliminary 1. Short title, extent and commencement.- (1) This Act may be called the Rajasthan Water Resources Regulatory Act, 2012. (2) It extends to the whole of the State of Rajasthan. Hkkx 4 ¼d½ jktLFkku jkt&i=] flrEcj 25] 2013 41¼29½",
+      "scoring": {
+        "semantic_similarity": 0.6326,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7526,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7526,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 9,
+      "document_id": "2015Rajasthan15",
+      "document": "2015Rajasthan15.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "Water Resources Management approach for management and development of river basins and sub-basins on sustainable basis by planning of all watershed, Hkkx 4 ¼d½ jktLFkku jkt&i=] viz...",
+      "passage": "Water Resources Management approach for management and development of river basins and sub-basins on sustainable basis by planning of all watershed, Hkkx 4 ¼d½ jktLFkku jkt&i=] vizsy 24] 2015 11¼17½ irrigation and drinking water projects covering the basins, subbasins, aquifers and watersheds to develop state level water resources plans to ensure optimal and efficient utilization of ground and surface water including inter basin water transfer, interlinking of rivers from surplus to deficit basins, sub-basins and to amend the Rajasthan Water Resources Regulatory Act, 2012 . Be it enacted by the Rajasthan State Legislature in the Sixty-sixth Year of the Republic of India, as follows:- CHAPTER I Preliminary 1. Short title, extent and commencement.- (1) This Act may be called the Rajasthan River Basin and Water Resources Planning Act, 2015. (2) It extends to the whole of the State of Rajasthan.",
+      "scoring": {
+        "semantic_similarity": 0.6324,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7524,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7524,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 18,
+      "document_id": "2015Rajasthan15",
+      "document": "2015Rajasthan15.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "field of Water Resources Engineering Members; (xiv) two experts in the field of Water Resources Economy Members; (xv) Commissioner of the Rajasthan River Basin and water Resources ...",
+      "passage": "field of Water Resources Engineering Members; (xiv) two experts in the field of Water Resources Economy Members; (xv) Commissioner of the Rajasthan River Basin and water Resources Planning Authority MemberSecretary. (4) The Chairperson and expert members shall be nominated by the State Government and the Chairperson and expert members shall hold office for five years from the date on which they enter upon their office or during the pleasure of the State Government, whichever is earlier. (5) The terms and conditions of service, including remuneration and allowances, of the Chairperson and expert members shall be such as may be prescribed. Hkkx 4 ¼d½ jktLFkku jkt&i=] vizsy 24] 2015 11¼23½",
+      "scoring": {
+        "semantic_similarity": 0.6098,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7298,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7298,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 21,
+      "document_id": "2013Rajasthan38",
+      "document": "2013Rajasthan38.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "PROCEDURAL",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "DISCLAIMER: This document is being furnished to you for your information by PRS Legislative Research (PRS). The contents of this document have been obtained fro...",
+      "passage": "DISCLAIMER: This document is being furnished to you for your information by PRS Legislative Research (PRS). The contents of this document have been obtained from sources PRS believes to be reliable. These contents have not been independently verified, and PRS makes no representation or warranty as to the accuracy, completeness or correctness. In some cases the Principal Act and/or Amendment Act may not be available. Principal Acts may or may not include subsequent amendments. For authoritative text, please contact the relevant state department concerned or refer to the latest government publication or the gazette notification. Any person using this material should take their own professional and legal advice before acting on any information contained in this document. PRS or any persons connected with it do not accept any liability arising from the use of this document. PRS or any persons connected with it shall not be in any way responsible for any loss, damage, or distress to any person on account of any action taken or not taken on the basis of this document. The Rajasthan Water Resources Regulatory Act, 2012 Act 38 of 2013 Keyword(s): Water Resources, Water Regulation, Aggregate Bulk Water Entitlement, Allocation, Bulk Water Entitlement, Category of Use, Individual Water Entitlement, Irrigation Project, Project Level Entity, Quota",
+      "scoring": {
+        "semantic_similarity": 0.6069,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7269,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7269,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 25,
+      "document_id": "2015Rajasthan15",
+      "document": "2015Rajasthan15.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "and Water Resources Planning Act, 2015 Act 15 of 2015 Keyword(s): River Basin, Water Resources Planning, Aquifer, Four Waters Concept, Fund, Integrated Multi Disciplinary Approach,...",
+      "passage": "and Water Resources Planning Act, 2015 Act 15 of 2015 Keyword(s): River Basin, Water Resources Planning, Aquifer, Four Waters Concept, Fund, Integrated Multi Disciplinary Approach, Pressure Irrigation, Sub Basin Watershed jktLFkku jkt&i= jktLFkku jkt&i= jktLFkku jkt&i= jktLFkku jkt&i= fo’ks\"kkad fo’ks\"kkad fo’ks\"kkad fo’ks\"kkad RAJASTHAN GAZETTE Extraordinary lkf/kdkj izdkf’kr Published by Authority",
+      "scoring": {
+        "semantic_similarity": 0.6007,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7207,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7207,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 27,
+      "document_id": "2013Rajasthan38",
+      "document": "2013Rajasthan38.pdf",
+      "state": "Rajasthan",
+      "year": "unknown",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "may be called the Rajasthan Water Resources Regulatory Act, 2012.",
+      "passage": "may be called the Rajasthan Water Resources Regulatory Act, 2012. (2) It extends to the whole of the State of Rajasthan. Hkkx 4 ¼d½ jktLFkku jkt&i=] flrEcj 25] 2013 41¼29½ (3) It shall come into force on such date as the State Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different areas and for different sections of this Act. 2. Definitions.- (1) In this Act, unless the context otherwise requires,- (a) \"aggregate bulk water entitlement\" means an aggregate of entitlements issued to a group or association of water user entities for the purpose of joint management of the bulk water entitlements; (b) \"allocation\" means the portion or percentage of an entitlement declared annually or seasonally by the prescribed authority to be made available to the holder of an entitlement based upon the availability of water for the period within the sub-basin, river basin, project or storage facility for that season or year; and during water crisis or scarcity on the principle of proportionate entitlement; (c) \"Authority\" means the Rajasthan Water Resources Regulatory Authority established under section 3; (d) \"Board\" means the State Water Board constituted under section 14; (e) \"bulk water entitlement\" shall mean the volumetric entitlement to a share of the surface water resources produced by a project, river system or storage facility, for a specific category or categories of use, and deliverable within a specific period of time as specifically provided in the order granting the entitlement; (f) \"category of use\" shall mean use of water for different purposes such as for domestic, agricultural irrigation, agro-based industries, industrial or commercial, environmental, etc., and includes such other purposes as may be prescribed;",
+      "scoring": {
+        "semantic_similarity": 0.6003,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7203,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7203,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 1,
+      "document_id": "rev_e_288_2010",
+      "document": "rev_e_288_2010.pdf",
+      "state": "unknown",
+      "year": "2010",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sancti...",
+      "passage": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sanctioned- OrdersIssued. REVENUE No. .... Due to adverse seasonal conditions, some of the districts are facing drought condition nd require immediate financial assistanceto combat drinking water scarcity. L_ ~.",
+      "scoring": {
+        "semantic_similarity": 0.6683,
+        "state_relevance": 0.6,
+        "state_bonus": 0.02,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7083,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.7083,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 3,
+      "document_id": "c0509",
+      "document": "c0509.pdf",
+      "state": "unknown",
+      "year": "2005",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "the following relevant comparative data regarding allocation of water: District Cultivable Average Alternative sources SSP irrigation Water area (ha) rainfall (local irrigation (ha...",
+      "passage": "the following relevant comparative data regarding allocation of water: District Cultivable Average Alternative sources SSP irrigation Water area (ha) rainfall (local irrigation (ha) allocation (mm) projects-ground water) (MAF) Bharuch 5,07,800 Yes 1,59,559 0.668 Vadodara 5,93,000 Yes 2,62,310 1.170 Panchmahals 5,47,400 1,026 Yes 6,201 0.028 Kheda 5,36,100 Yes 1,01,876 0.454 Gandhinagar 51,900 Yes 9,608 0.043 Ahmedabad 6,76,200 Yes 3,67,379 1.484 Mehsana 7,53,200 Yes 1,93,194 0.740 Banaskantha 9,25,600 Yes 2,55,071 1.138 Surendranagr 7,82,500 Yes 3,47,711 1.494 Bhavnagar 7,03,100 Yes 64,475 0.267 Rajkot 8,10,800 Yes 44,716 0.199 Kachchh 23,63,100",
+      "scoring": {
+        "semantic_similarity": 0.6396,
+        "state_relevance": 0.6,
+        "state_bonus": 0.02,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.6796,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.6796,
+      "evidence_tier": "SECONDARY"
+    }
+  ],
+  "filtered_out_actions": [],
+  "immediate_recommendations": [
+    {
+      "action_category": "EMERGENCY_ALLOCATION",
+      "recommendation": "Deploy emergency drinking water supply logistics, water tankers, deepening borewells, and activating scarcity contingency relief funds.",
+      "timeframe": "IMMEDIATE",
+      "severity": "CRITICAL",
+      "evidence_count": 1,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 1,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6206,
+      "evidence_weighted_score": 0.8006,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6206,
+          "final_score": 0.8006,
+          "action_text": "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing."
+      ]
+    }
+  ],
+  "short_term_recommendations": [],
+  "long_term_measures": [
+    {
+      "action_category": "WATER_CONSERVATION",
+      "recommendation": "Promote micro-irrigation (drip/sprinkler), canal lining, artificial groundwater recharge, and public water conservation.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 2,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 2,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.621,
+      "evidence_weighted_score": 0.6649,
+      "supporting_documents": [
+        "DVI_REPORT_KARNATAKA_2017.pdf",
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "DVI_REPORT_KARNATAKA_2017.pdf",
+          "state": "Karnataka",
+          "year": "2017",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6349,
+          "final_score": 0.6649,
+          "action_text": "Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa"
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.607,
+          "final_score": 0.637,
+          "action_text": "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa",
+        "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+      ]
+    },
+    {
+      "action_category": "WASTEWATER_REUSE",
+      "recommendation": "Mandate secondary treated sewage effluent utilization for industrial cooling, processing, and non-potable municipal applications.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 1,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 1,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6102,
+      "evidence_weighted_score": 0.6402,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6102,
+          "final_score": 0.6402,
+          "action_text": "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water."
+      ]
+    }
+  ],
+  "disclaimer": "Prototype evidence-based recommendation engine. Similarity scores denote semantic relatedness in wording, not legal equivalence. Recommendations reflect recurring documented policy actions extracted from historical government water records."
+}

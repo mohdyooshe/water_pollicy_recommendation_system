@@ -1,0 +1,497 @@
+{
+  "status": "RECOMMENDATIONS_GENERATED",
+  "input": {
+    "state": "Tamil Nadu",
+    "water_availability": "Normal",
+    "reservoir_level": "50%",
+    "rainfall_status": "Normal",
+    "shortage_severity": "Mild",
+    "season": "SUMMER",
+    "primary_water_demand": "DRINKING_WATER"
+  },
+  "generated_query": "Tamil Nadu summer acute water scarcity pre-monsoon water scarcity conservation regulation reservoir storage management drinking water priority domestic municipal supply tanker emergency reservation",
+  "total_passages_indexed": 1076,
+  "primary_same_state_evidence_count": 3,
+  "secondary_cross_state_evidence_count": 7,
+  "retrieved_evidence": [
+    {
+      "initial_rank": 2,
+      "document_id": "112_Ex_II_1",
+      "document": "112_Ex_II_1.pdf",
+      "state": "Tamil Nadu",
+      "year": "2019",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "water and replenish sources of water supply schemes and enables the Government supply drinking water upto the next year’s North East Monsoon.",
+      "passage": "water and replenish sources of water supply schemes and enables the Government supply drinking water upto the next year’s North East Monsoon. The annual rainfall during 2018 are detailed below:- TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY Season Percentage to Normal Annual Rainfall Season Normal (Rainfall in mm) Actual (Rainfall in mm) Season departure (1) (2) (3) (4) (5) Winter Season January-February 3% 31.3 16.7 -47% Summer Season March-May 14% 128.0 153.7 20% Southwest monsoon June-September 35% 321.2 282.9 -12% Northeast Monsoon October-December 48% 440.4 336.5 -24% Total (Jan-Dec) 100% 920.9 789.9 -14% Further, the following 17 districts have recorded deﬁ cit rainfall ranging from -59% to -19%:- Sl. No. District NEM Season Normal (in m.m.) NEM Season Actual (in m.m.) NEM 2018 Season Departure Dharmapuri 330.1 133.7 -59% Krishnagiri 289.4 123.1 -57% Chennai 789.9 352.9 -55% Karur 314.7 147.4 -53% Salem 370.5 187.6 -49% Vellore 348.7 181.6 -48%",
+      "scoring": {
+        "semantic_similarity": 0.6399,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.8199,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.8199,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 7,
+      "document_id": "112_Ex_II_1",
+      "document": "112_Ex_II_1.pdf",
+      "state": "Tamil Nadu",
+      "year": "2019",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "interest to the public issued by Secretariat Departments.",
+      "passage": "interest to the public issued by Secretariat Departments. NOTIFICATIONS BY GOVERNMENT TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY PUBLISHED BY AUTHORITY [Regd. No. TN/CCN/467/2012-14. GOVERNMENT OF TAMIL NADU [R. Dis. No. 197/2009. [Price: Rs. 4.80 Paise. [ 1 ] Ex-II-1(112) REVENUE AND DISASTER MANAGEMENT DEPARTMENT Secretariat, 7th March, 2019. No. II(1)/REVDM/1(h)/2019. DISASTER MANAGEMENT - DEFICIT RAINFALL DURING NORTH EAST MONSOON, 2018 - DECLARATION OF 24 DISTRICTS AND 38 BLOCKS OF 7 DISTRICTS IN THE STATE OF TAMIL NADU AS AFFECTED BY HYDROLOGICAL DROUGHT - ORDERS - ISSUED. The following Government Order is published:— [G.O. Ms. No.91, Revenue And Disaster Management Department, Disaster Management Wing, D.M.III (1) Section, 7th March 2019, ñ£C 23, M÷‹H, F¼õœÀõ˜ Ý‡´-2050.] Rඍඉඌ: 1. Press statement of Hon’ble Chief Minister’s dated 31.01.2019. 2. From the Additional Chief Secretary / Commissioner of Revenue Administration, Letter Rc.No.NC.2(2)/5987/2018, dated 04.02.2019. Order: No. 91, Revenue and Disaster Management, 7th March 2019. In the letter second read above, the Additional Chief Secretary/ Commissioner of Revenue Administration has submitted the following:- Rainfall plays a critical role in Tamil Nadu for meeting its drinking water and irrigation needs. The long term annual average rainfall is 920.9 mm and rainfall received during Winter, Summer, Southwest and Northeast monsoon Seasons account for 3%, 14%, 35% and 48% respectively. The rainfall received in two major seasons. The Southwest Monsoon (June to September) accounts for 35% of the total rainfall and Northeast Monsoon accounts for 48% of the rainfall. The rainfall received in Southwest and Northeast Monsoon ensures recharging of ground water and replenish sources of water supply schemes and enables the Government supply drinking water upto the next year’s North East Monsoon. The annual rainfall during 2018 are detailed below:-",
+      "scoring": {
+        "semantic_similarity": 0.592,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.772,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.772,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 1,
+      "document_id": "rev_e_288_2010",
+      "document": "rev_e_288_2010.pdf",
+      "state": "unknown",
+      "year": "2010",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sancti...",
+      "passage": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sanctioned- OrdersIssued. REVENUE No. .... Due to adverse seasonal conditions, some of the districts are facing drought condition nd require immediate financial assistanceto combat drinking water scarcity. L_ ~.",
+      "scoring": {
+        "semantic_similarity": 0.6764,
+        "state_relevance": 0.6,
+        "state_bonus": 0.02,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7464,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.7464,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 14,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "ACTION",
+      "action_category": "DRINKING_WATER_PRIORITY",
+      "action_severity": "CRITICAL",
+      "action_timeframe": "IMMEDIATE",
+      "action_sentence": "The first priority and charge on water shall be to meet the basic safe water MAHARASHTRA STATE WATER POLICY (2019)",
+      "passage": "human needs. ii) Sustaining basin health (Eco System). iii) Maximizing the value of water. iv) Enhancing the water use efficiency. v) Achieving economic development of the State in sustainable manner. Sectoral allocation need not be uniform throughout the State. It may vary project to project to cater for area specific requirements. The project specific sectoral allocations of available water resources shall be done by the competent authority as specified in the extant laws. Water allocation between different uses will be done to meet critical needs, sustain basin health and maximise the value of water. Following principles will be observed while deciding the sectoral allocation. (i) The State Government is committed to respect, protect and fulfill the formally recognised human right to drinking water and sanitation. The first priority and charge on water shall be to meet the basic safe water MAHARASHTRA STATE WATER POLICY (2019)",
+      "scoring": {
+        "semantic_similarity": 0.5686,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.05,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.08,
+        "final_score": 0.7186,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.7186,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 21,
+      "document_id": "112_Ex_II_1",
+      "document": "112_Ex_II_1.pdf",
+      "state": "Tamil Nadu",
+      "year": "2019",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "as aﬀ ected by Hydrological Drought.",
+      "passage": "as aﬀ ected by Hydrological Drought. 4. The Government after careful consideration, accepts the proposal of the Additional Chief Secretary / Commissioner of Revenue Administration and hereby issues following orders:- a) To declare the Districts having deﬁ cit annual rainfall such as, Chennai (serviced by Chennai Metropolitan Water Supply and Sewerage Board), Dharmapuri, Krishnagiri, Karur, Salem, Vellore, Tiruchirapalli, Perambalur, Tiruvallur, Namakkal, Virudhunagar, Kancheepuram, Madurai, Dindigul, Erode, Pudukottai, Sivagangai, Thanjavur, Viluppuram, Tiruvannamalai, Ariyalur, Nagapattinam, Cuddalore and Ramanathapuram as aﬀ ected by Hydrological drought. b) To declare certain blocks in the following seven (7) Districts having deﬁ cit annual rainfall as aﬀ ected by Hydrological Drought:- Sl. No. District Block Name (1) (2) (3) 1. Coimbatore Anamalai Annur Pollachi(North) Pollachi(South) Sultanpet 2. Kanyakumari Killiyoor Kurunthancode Melpuram Munchirai Rajakkamangalam Thovalai 3. Theni Andipatti Chinnamanur Kadamalaigundu Theni Uthamapalayam 4. Thoothukudi Karunkulam Kayattar Kovilpatti Ottapidaram Pudur Sri Vaikundam 5. Tirunelveli Alangulam Cheranmahadevi Manur Palayamkottai Radhapuram",
+      "scoring": {
+        "semantic_similarity": 0.556,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.706,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.706,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 3,
+      "document_id": "DVI_REPORT_KARNATAKA_2017",
+      "document": "DVI_REPORT_KARNATAKA_2017.pdf",
+      "state": "Karnataka",
+      "year": "2017",
+      "topic_id": 0,
+      "topic_label": "Drought Vulnerability & Agricultural Scarcity Assessment",
+      "passage_type": "OBJECTIVE",
+      "action_category": "WATER_CONSERVATION",
+      "action_severity": "LOW",
+      "action_timeframe": "LONG_TERM",
+      "action_sentence": "Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa",
+      "passage": "Shikaripur, Tirthahalli, Alur, Arkalgud, Belur, Hassan, Sakaleshpur, Chik kamagaluru, Koppa, Mudigere, Narasimharajapur, Sringeri, Tarikere, Madikeri, Somwarpet, Virajpet, Beltangadi, Bantwal, Mangalore, Puttur, Sulya, Karkala, Kundapur, Udupi, Ankola, Bhatkal, Honnavar, Karwar, Kumta,Siddapur,Sirsi,Yellapur Renovation of tanks, rain water harvesting by sinking pits.water storage through farm ponds. Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa",
+      "scoring": {
+        "semantic_similarity": 0.6332,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.01,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.6932,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.6932,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 22,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "ACTION",
+      "action_category": "WATER_USE_REGULATION",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "– Water Budgeting and Water Auditing, prompt compliance of recommendations and shortcomings pointed out in the audit report which will lead to water savings.",
+      "passage": "in urban areas taking into consideration the quantity and quality of the water available, so as to plan for conjunctive use of surface water and MAHARASHTRA STATE WATER POLICY (2019) groundwater. In urban areas, the electronic meters shall be used to measure the water supplied to every consumer. A rolling programme shall be undertaken to prevent leakages and unauthorized withdrawals in all reticulated water supplies. The community will be effectively involved in the planning and management of drinking water supply and sanitation facilities in the urban as well rural areas. The community level organization and appropriate local level bodies / community organizations shall manage, operate and maintain these services on day to day basis. – Water Budgeting and Water Auditing, prompt compliance of recommendations and shortcomings pointed out in the audit report which will lead to water savings. In water resource planning of the basin it is assumed that at least 80% of the water used for domestic purpose will be available for reuse. Therefore, it is the obligation of local bodies to make available, entire quantity of generated sewage, for reuse after treating it to the standards prescribed by the MPCB. Considering limited availability of water to meet future requirement, a suitable legislation targeted towards water budgeting, water accounting, water rationing and punitive action in case of default, shall be mooted to regulate domestic water supply.",
+      "scoring": {
+        "semantic_similarity": 0.555,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.05,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.03,
+        "final_score": 0.685,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.685,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 4,
+      "document_id": "Criteria-for-Non-Irrigation-Dec-2018",
+      "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+      "state": "Maharashtra",
+      "year": "2018",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "ACTION",
+      "action_category": "WATER_ALLOCATION",
+      "action_severity": "MODERATE",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards.",
+      "passage": "permissible cut to domestic and industrial sectors shall be 25 % & 50 % respectively. Thus, Government has protected minimum allocation of 75% & 50% for DBWUs and IBWUs respectively. (iii) The Central Public Health and Environmental Engineering Organization (CPHEEO), which is a technical wing of the Ministry of Urban Development, Government of India has suggested norms for water supply and these norms are being followed by cities and towns in the country while designing water supply schemes. (iv) Norm of 40 lpcd for providing potable drinking water to rural population has been continuing since 1972. National Rural Drinking Water Program (NRDWP), considering the focus of the XII Five Year Plan approach, has enhanced service level for rural water supply from the norm of 40 lpcd to 55 lpcd for design of the water supply system.4 (v) Water requirement norms for various industries have been critically examined and specific water consumption values have been reviewed and revised with an intention to promote best technological alternatives available elsewhere in the world for water saving / recycling. (vi) DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards. (vii) Water allocation policy has also been used as a tool for water quality improvement. Certain time-based actions have been mandated on DBWUs regarding wastewater treatment. However, in case of IBWUs, it is proposed to stop industrial water supply if the industry fails to comply with the MPCB norms. (viii) In the process of revision of these criteria, consultation of various line departments of the Government, municipal corporations, NGOs and experts in water sector was sought by inviting their comments / suggestions. Appropriate comments and suggestions, received in writing and also during stakeholder consultation meetings conducted in the office of the Authority on August 23 & 24, 2017, have been given due thought before finalising these criteria.",
+      "scoring": {
+        "semantic_similarity": 0.6142,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.05,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.6842,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.6842,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 6,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "OBJECTIVE",
+      "action_category": "WASTEWATER_REUSE",
+      "action_severity": "LOW",
+      "action_timeframe": "LONG_TERM",
+      "action_sentence": "Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years.",
+      "passage": "Mitigating Demand-Supply Gap: The State Government will adopt sustainable approach for mitigating existing demand-supply gap with following strategies: 8.5.1 Integrated Water Management: Integrated management of surface water, groundwater and manufactured water (recycled/desalinated water) shall be promoted. 8.5.2 Demand Management and Water Use Efficiency There is a mismatch between supply and demand. Considering limited scope for new storages, existing resources shall be used more effectively. State shall focus on demand side management and promoting the uptake of more efficient infrastructure technologies e.g. micro irrigation, water reuse and more efficient appliances etc. Concerned line Departments shall prepare action plan in respect of strategies as defined in this policy along with measurable targets, resources required and the time lines for completion of the targets to State Water Board and State Water Council for approval. State Water Board/ Council shall periodically monitor its implementation. 8.5.3 Integrated Planning for Maximizing Utilisable Water: The demand for water is increasing rapidly due to growing population, change in the life style, rapid urbanization and industrialization and economic development. Therefore, the availability of water needs to be augmented to meet the increasing demands of water. The strategies envisaged to achieve this are: (i) Rainwater harvesting and maximizing the direct use of rainfall. (ii) Maharashtra has a typical Geographical pattern with skewed distribution of rain fall resulting in limited availability of natural water resources. Nearly 42.5% of the Geographical area at the state is water stressed. There is need to supplement the fresh water sources by exploring options of reuse of treated waste water particularly in the urban area. Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years. Comprehensive policy in this regard shall be framed by respective department. (iii) Inter-basin transfers (Diversion Schemes). (iv) Protecting and enhancing quality of surface and subsurface water",
+      "scoring": {
+        "semantic_similarity": 0.6028,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.01,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.6628,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.6628,
+      "evidence_tier": "SECONDARY"
+    },
+    {
+      "initial_rank": 5,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "be developed and used conjunctively with surface water.",
+      "passage": "be developed and used conjunctively with surface water. X. The command area development activity will be a part of the project planning and shall be executed through a multi-disciplinary approach. XI. As a part of project activity, baseline socio-economic, environmental and ecological surveys must be done in the project benefited area and also in adjoining influence area to assess the impact of water resources project. XII. Enhanced economic viability norms for the projects located in hilly areas and in saline track (khar-pan-patta) will be framed. MAHARASHTRA STATE WATER POLICY (2019) 8.5. Sustainable Approach for Mitigating Demand-Supply Gap: The State Government will adopt sustainable approach for mitigating existing demand-supply gap with following strategies: 8.5.1 Integrated Water Management: Integrated management of surface water, groundwater and manufactured",
+      "scoring": {
+        "semantic_similarity": 0.6124,
+        "state_relevance": 0.4,
+        "state_bonus": 0.0,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.6624,
+        "evidence_tier": "SECONDARY"
+      },
+      "final_score": 0.6624,
+      "evidence_tier": "SECONDARY"
+    }
+  ],
+  "filtered_out_actions": [
+    {
+      "action_category": "DRINKING_WATER_PRIORITY",
+      "action_severity": "CRITICAL",
+      "action_timeframe": "IMMEDIATE",
+      "document": "State-Water-Policy-2019.pdf",
+      "similarity_score": 0.5686,
+      "reason_filtered": "Action severity (CRITICAL) is disproportionate for a MILD shortage situation.",
+      "action_sentence": "The first priority and charge on water shall be to meet the basic safe water MAHARASHTRA STATE WATER POLICY (2019)"
+    },
+    {
+      "action_category": "INDUSTRIAL_RESTRICTION",
+      "action_severity": "HIGH",
+      "action_timeframe": "SHORT_TERM",
+      "document": "1.1-Technical-Manual-of-Irrigation-Entitlements-2015.pdf",
+      "similarity_score": 0.5461,
+      "reason_filtered": "Action severity (HIGH) is disproportionate for a MILD shortage situation.",
+      "action_sentence": "individual industrial units / industrial estates / MIDC (who subsequently supply retail also) No cut for thermal plants 10% cut for industries drawing directly from reservoirs to be identified separately at agreement stage 15% cut for industries using water as a raw material Below 50%"
+    }
+  ],
+  "immediate_recommendations": [],
+  "short_term_recommendations": [
+    {
+      "action_category": "WATER_USE_REGULATION",
+      "recommendation": "Conduct water audits, inspect conveyance losses, mandate bulk metering, and enforce penalties for unauthorized extraction.",
+      "timeframe": "SHORT_TERM",
+      "severity": "LOW",
+      "evidence_count": 1,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 1,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "INSUFFICIENT",
+      "mean_similarity_score": 0.555,
+      "evidence_weighted_score": 0.685,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.555,
+          "final_score": 0.685,
+          "action_text": "– Water Budgeting and Water Auditing, prompt compliance of recommendations and shortcomings pointed out in the audit report which will lead to water savings."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "– Water Budgeting and Water Auditing, prompt compliance of recommendations and shortcomings pointed out in the audit report which will lead to water savings."
+      ]
+    },
+    {
+      "action_category": "WATER_ALLOCATION",
+      "recommendation": "Review and rebalance sectoral water allocations across domestic, irrigation, and industrial categories to reflect basin deficit sharing.",
+      "timeframe": "SHORT_TERM",
+      "severity": "MODERATE",
+      "evidence_count": 1,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 1,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6142,
+      "evidence_weighted_score": 0.6842,
+      "supporting_documents": [
+        "Criteria-for-Non-Irrigation-Dec-2018.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+          "state": "Maharashtra",
+          "year": "2018",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6142,
+          "final_score": 0.6842,
+          "action_text": "DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards."
+      ]
+    }
+  ],
+  "long_term_measures": [
+    {
+      "action_category": "WATER_CONSERVATION",
+      "recommendation": "Promote micro-irrigation (drip/sprinkler), canal lining, artificial groundwater recharge, and public water conservation.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 3,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 3,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "INSUFFICIENT",
+      "mean_similarity_score": 0.578,
+      "evidence_weighted_score": 0.6932,
+      "supporting_documents": [
+        "DVI_REPORT_KARNATAKA_2017.pdf",
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "DVI_REPORT_KARNATAKA_2017.pdf",
+          "state": "Karnataka",
+          "year": "2017",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6332,
+          "final_score": 0.6932,
+          "action_text": "Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa"
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.5506,
+          "final_score": 0.6106,
+          "action_text": "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.5502,
+          "final_score": 0.6102,
+          "action_text": "In urban and industrial areas, the rainwater harvesting must be made mandatory by the relevant State agency."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Resource sharing & saving through crop planning as per water budgeting and micro-irrigation as per NWDPRA Anekal, Bengaluru North, Bengaluru South, Kanakapura, Channapatna, Magadi, Ramanagara, Malur,Mulabagal, Gubbi, Koratagere,Turuvekere, Holalkere,Chamarajanagar, Hunsur, Krishnarajanagar, Mysuru, Nanjanagud, T,Narasipur, Krishnarajapet, Maddur, Malavalli, Srirangapatna, Basavakalyan, Hosanagar, Sorab, Khanapur, , Hirekerur, Savanur, Shiggaon, Dharwad, Bhadravathi Shivamogga, , Channarayapatna, Holenarasipur, Haliyal, Mundgod, Supa",
+        "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+      ]
+    },
+    {
+      "action_category": "WASTEWATER_REUSE",
+      "recommendation": "Mandate secondary treated sewage effluent utilization for industrial cooling, processing, and non-potable municipal applications.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 2,
+      "primary_evidence_count": 0,
+      "secondary_evidence_count": 2,
+      "dominant_evidence_tier": "SECONDARY",
+      "evidence_quality": "INSUFFICIENT",
+      "mean_similarity_score": 0.5748,
+      "evidence_weighted_score": 0.6628,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.6028,
+          "final_score": 0.6628,
+          "action_text": "Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years."
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "SECONDARY",
+          "semantic_similarity": 0.5468,
+          "final_score": 0.6068,
+          "action_text": "With an objective to reduce the burden on fresh water resource, the State will promote the use of recycled water for cooling purposes."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years.",
+        "With an objective to reduce the burden on fresh water resource, the State will promote the use of recycled water for cooling purposes."
+      ]
+    }
+  ],
+  "disclaimer": "Prototype evidence-based recommendation engine. Similarity scores denote semantic relatedness in wording, not legal equivalence. Recommendations reflect recurring documented policy actions extracted from historical government water records."
+}

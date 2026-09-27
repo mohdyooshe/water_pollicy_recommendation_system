@@ -1,0 +1,5070 @@
+(For Office Use Only) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Technical Manual 
+ON 
+Criteria, Regulation and Enforcement  
+OF 
+WATER ENTITELEMENTS 
+FOR 
+Irrigation In Maharashtra  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Maharashtra Water Resources Regulatory  
+Authority,    Mumbai 
+April 2025 
+
+
+ 
+i 
+ 
+FOREWORD 
+ 
+Maharashtra Water Resources Regulatory Authority (MWRRA) was 
+established in the year 2005 with the objective of regulating, facilitating, 
+and ensuring the equitable distribution of water resources across the 
+State. The need-based allocation and judicious utilization of water 
+resources for agricultural, industrial, and domestic purposes are of 
+paramount importance. To achieve this, the Authority published the 
+Technical Manual in 2015, which outlined detailed procedures for 
+determining entitlements for irrigation purposes by the River Basin 
+Agencies (RBA). The Authority has now revised and upgraded its Technical 
+Manual of 2015, as the ‘Technical Manual on Criteria, Regulation and 
+Enforcement of Water Entitlements for Irrigation in Maharashtra’, 2025.  
+ 
+This revised manual serves as a valuable resource for River Basin 
+Agencies, Water User Associations, farmers, and other stakeholders. By 
+establishing a clear entitlement determination process, it aims to enhance 
+the overall performance of irrigation projects across the State by fostering 
+effective water management, to achieve the ultimate goal of equitable 
+distribution and efficient utilization of water resources.        
+ 
+This comprehensive manual is the result of the dedicated and tireless 
+efforts of Shri Narendra Tayade and Shri Mallikarjun Dharane, the 
+Directors, along with Shri.  Prabhakar Khire, consultant, under the 
+guidance of Authority Members Shri. Rajendra Mohite, Mrs. Shwetali 
+Thakare, and Dr. Prabhat Jain. The Authority also acknowledges the 
+contributions of Shri. V.M. Kulkarni, a former Member of the MWRRA.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dr. Sanjay Chahande 
+Chairman 
+Maharashtra Water Resources Regulatory 
+Authority 
+ 
+ 
+
+
+ 
+ii 
+ 
+Technical Manual on Criteria, Regulation and Enforcement of Water 
+Entitlements for Irrigation in Maharashtra 
+CONTENTS 
+ Sr. 
+No 
+Details 
+Pages 
+From 
+To 
+1.0 
+Introduction 
+ 
+1.1     Background of the Manual  
+1.2     Necessity of Revision  
+1 
+ 
+2 
+3 
+2 
+ 
+3 
+3 
+2.0 
+Definitions of terms used (Table No. 2) 
+ 
+4 
+7 
+3.0 
+Entitlement Criteria 
+ 
+3.1      Concept of Entitlement  
+3.2      Legal Provision and Entitlements    
+3.3      Applicability and Exclusion of Entitlements : 
+3.3.1   Applicability 
+3.3.2   Exclusion for Entitlements  
+3.4      Criteria of Entitlement  
+3.4.1  Criteria of Distribution of Entitlements 
+3.4.2  Criteria for Issuance & Manual Entitlement   
+3.4.3  Methodology of Implementation of Criteria under       
+           Section 11(g)  
+3.4.4  Criteria for Modification in Entitlement     
+3.4.5  Criteria for Trading  
+7 
+ 
+7 
+8 
+8 
+8 
+10 
+10 
+10 
+11 
+ 
+13 
+14 
+14 
+7 
+ 
+8 
+8 
+8 
+9 
+10 
+10 
+11 
+12 
+ 
+14 
+14 
+15 
+4.0 
+Entitlement, Issuance, Modification & Distribution  
+ 
+4.1     Flow chart of Entitlement (Figure 1)  
+4.1.1 Entitlement Approval & Issuance by RBA  
+4.2     Complication of Information & Data of Irrigation Projects       
+4.3     Determination of Prescribed unit Water Use Entitlement  
+          (PUWUE)  
+4.4     Determination of Applicable Water Use Entitlement 
+4.4.1  Kharif Season 
+4.4.2  Rabi Season    
+4.4.3  Sharing water Deficit   
+4.5      General Procedure Applicable for all the three Seasons 
+16 
+ 
+16 
+17 
+18 
+ 
+18 
+19 
+19 
+19 
+19 
+20 
+ 
+16 
+ 
+16 
+17 
+18 
+ 
+19 
+19 
+19 
+19 
+20 
+21 
+ 
+5.0 
+Enforcement of Entitlement through Measurement & 
+Monitoring  
+ 
+5.1    Objective  
+5.3    Calibration and Flow Measurements  
+ 
+21 
+ 
+ 
+21 
+22 
+21 
+ 
+ 
+22 
+23 
+
+
+ 
+iii 
+ 
+Sr. 
+No 
+Details 
+Pages 
+Sr. No 
+6.0 
+Monitoring Bulk Water Entitlement 
+ 
+6.1     Information to be furnished before the start of season 
+6.2     Delegation of Powers to DIRD, Pune 
+23 
+ 
+23 
+23 
+23 
+ 
+23 
+23 
+7.0 
+Development of State Level Data – Base of Entitlement  
+ 
+7.1     Legal Provision  
+7.2     State Water Informatics Centre (SWIC)  
+7.3     Roles & Responsibilities of RBA  
+7.4     Information to be uploaded on WRD Website at the End of    
+           Irrigation Year  
+24 
+ 
+24 
+24 
+24 
+ 
+24 
+24 
+ 
+24 
+24 
+24 
+ 
+24 
+8  
+Registers to be Maintained (Table No. 5)  
+25 
+26 
+9 
+Dispute Resolution  
+26 
+26 
+10 
+validity of the Criteria / Technical Manual 
+27 
+27 
+11 
+Financial Audit 
+27 
+27 
+12 
+Bulk Water Tariff 
+27 
+27 
+13 
+Annual Regional Entitlement Workshop 
+27 
+27 
+14 
+Difficulties in Implementation  
+27 
+27 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+iv 
+ 
+Sr.No 
+Annexures 
+ 
+Pages  
+From 
+To 
+1 
+Annexure 1: Various Provisions at a glance as per the Act to be 
+included in the Criteria of the Entitlements in this Tech. Manual 
+28 
+28 
+2 
+Annexure 2: Checklist of Entitlement: Prescribed Unit Water Use 
+Entitlement for flow irrigation for Kharif season in Normal Year  
+29 
+32 
+3 
+Annexure 3: Checklist of Entitlement: Prescribed Unit Water Use 
+Entitlement for flow irrigation for Rabi season in Normal Year  
+33 
+37 
+4 
+Annexure 3(1): Register for sanctioned water use Entitlement for 
+Normal Year   
+38 
+38 
+5 
+Annexure 3(1)(a): Register for Sanctioned Water Use Entitlement 
+for a Normal year  
+39 
+ 39 
+6 
+Annexure 3(2): Register for applicable water Entitlement 
+40 
+40 
+7 
+Annexure 4: Gauge field book of water use  
+41 
+41 
+8 
+Annexure 5(1), 5(2), 5(3) : Season wise water use of WUA (Kharif, 
+Rabi & Hot Weather)   
+42 
+44 
+9 
+Annexure 6(1): Register for Entitlement for Domestic Use    
+45 
+45 
+10 
+Annexure 6(2): Register for Entitlement  for Industrial Use    
+46 
+46 
+11 
+Annexure 7: Abstract showing percentage of entitlement actually 
+received V/S sanctioned to WUA for the Irrigation year ----- 
+47 
+47 
+12 
+Annexure 8(a), 8(b) : Register of wells 
+48 
+49 
+13 
+Annexure 9: Irrigation Division – Volumetric supply to water user 
+association, Bill of water charges.  
+50 
+50 
+14 
+Annexure 10: Irrigation Division – Volumetric supply to  WUA  
+51 
+51 
+15 
+Annexure 11:  A) Flow Measurement and its Record  
+B) Periodic Evaluation of Measuring Device  
+C) Ascertaining Volume of Water during the period of non- 
+Functioning of measuring device.        
+52 
+55 
+16 
+Annexure 12: Format for recording minutes of pre-season meeting  
+56 
+56 
+17 
+Annexure 13: Feedback from Annual Regional Entitlement 
+Workshop   
+57 
+58 
+18 
+Annexure 14(A&B) : Maximum permissible lift Irrigation on 
+Reservoir, Canal and River (Canals from Reservoir &   from Pick up 
+weir)  
+59 
+60 
+19 
+Annexure 15 : Monitoring of Bulk Water Entitlement – Delegation 
+of Powers to Directorate of Irrigation Research & Development 
+(DIRD) Pune dt.06/06/2024. 
+61 
+75 
+20 
+Annexure 16 : Establishing System for Enforcement of 
+Entitlements through Measurement and Monitoring – with the 
+help of Chief Auditor, Water & Irrigation, Ch. Sambhaji Nagar.  
+76 
+85 
+ 
+
+
+ 
+v 
+ 
+List of Abbreviations 
+Sr. No. 
+Abbreviations  
+Definition 
+1 
+BWSE 
+Bulk Water Supply Entity 
+2 
+BWUE 
+Bulk Water User Entity 
+3 
+DBWU 
+Domestic Bulk Water User 
+4 
+IBWU 
+Industrial Bulk Water User 
+5 
+PLA 
+Project Level Association 
+6 
+DLA 
+Distributary Level Association 
+7 
+CLA 
+Canal Level Association  
+8 
+MWRRA 
+Maharashtra Water Resources Regulatory Authority 
+9 
+MWRRA Act 
+Maharashtra Water Resources Regulatory Authority 
+Act, 2005 (as amended time to time) 
+10 
+MMISF Act 
+Maharashtra Management of Irrigation System by 
+Farmers Act, 2005 
+11 
+MI Act 
+Maharashtra Irrigation Act, 1976 
+12 
+RBA 
+River Basin Agency 
+13 
+IDC 
+Irrigation Development Corporation  
+14 
+PIM 
+Participatory Irrigation Management 
+15 
+WRD 
+Water Resource Department 
+15 
+SWP 
+State Water Policy 
+17 
+MSWP 
+Maharashtra State Water Policy 
+18 
+PDRO 
+Primary Dispute Resolution Officer 
+19 
+ABWE 
+Aggregate Bulk Water Entitlement 
+20 
+BWE 
+Bulk Water Entitlement 
+21 
+PUWUE 
+Prescribed Unit Water Use Entitlement 
+22 
+SWUE 
+Sanctioned Water Use Entitlements 
+23 
+WUE 
+Water Use Entitlement 
+24 
+AWE 
+Applicable Water Entitlements (Water Quota) 
+25 
+GCA 
+Gross Command Area  
+26 
+CCA 
+Cultivable Command Area 
+27 
+BWUE 
+Bulk Water Use Entitlement 
+28 
+WUAs 
+Water User Associations 
+29 
+MD 
+Measuring Device 
+30 
+BIS 
+Bureau of Indian Standards 
+31 
+Normal Year 
+Dam full Condition  
+32 
+N I 
+Non Irrigation 
+33 
+DIRD 
+Directorate of Irrigation Research and Development, 
+Pune  
+
+
+ 
+- 1 - 
+ 
+Technical   Manual on Criteria, Regulation and Enforcement 
+of 
+Water Entitlements for Irrigation in Maharashtra 
+ 
+1.0 
+Introduction  
+ 
+(a) About MWRRA  
+ 
+Maharashtra Water Resources Regulatory Authority (MWRRA) was set up in the year 
+2005 under the Act of the State of Maharashtra (MWRRA Act, 2005), in view to regulate 
+the water resources within the State of Maharashtra as to facilitate and ensure 
+judicious, equitable and sustainable management, allocation and utilization of water 
+resources, fix the rates for use of water for agriculture, industrial, drinking and other 
+purposes and matters connected therewith or incidental.  
+ The Maharashtra is the first State in the Country to introduce Water 
+Resources     Regulatory Authority. However, considering the ease of implementation, 
+the Act has been amended in year 2011 and 2016.        
+ 
+(b) Important Acts in the Water Sector 
+ 
+             Following are the important Acts enacted in the State to regulate the Water            
+             Resources Sector.  
+1. Maharashtra Irrigation Act, 1976  
+2. Maharashtra Water Resources Regulatory Authority Act, 2005 (as amended from 
+time to time)  
+3. Maharashtra Management of Irrigation System by Farmers Act, 2005  
+4. Maharashtra Groundwater (Development and Management) Act, 2009  
+ 
+(c) Key Power, Functions and Duties of MWRRA 
+ 
+             The key functions of the Authority under sections 11 to 13 of the Act are;   
+1. To determine the criteria for the distribution of Entitlements by the River Basin 
+Agencies, within each Category of Use, after the sectoral allocation as decided by the 
+State Government.  
+ 
+2.  To establish a system of enforcement of Entitlements issued by the concerned River 
+Basin Agency to various Categories of Use and its regulation, through measurement 
+and monitoring.   
+    
+3. To establish a water tariff system for levying water charges on various categories of 
+water users with a view to establishing stable and self-sustainable management of 
+service delivery to such users. 
+ 
+4. To review and clear the water resources projects.  
+ 
+
+
+ 
+- 2 - 
+ 
+5. Dispute Resolution.    
+ 
+(d) Important Entitlement Manuals / Criteria issued by MWRRA 
+ 
+             The Important Manuals / Criteria issued by MWRRA are as follows. 
+1. Procedure for Regulation and Enforcement of Entitlements – Powers & Function of 
+Regulators and Responsibility of WRD officials in 2006. 
+ 
+2. Technical Manual for Fixing, Regulating, and Enforcing the Entitlements in Irrigation 
+Projects in 2007. 
+ 
+3. Procedure for Regulations & Enforcement of Entitlements (Powers & Functions of 
+Regulators & Responsibility of WRD Officials) October 2007. 
+ 
+4. Criteria for Distribution of Entitlements by River Basin Agencies for Domestic & 
+Industrial Users. Issued by Maharashtra Water Resources Regulatory Authority 
+Mumbai, November 2012. 
+ 
+5. Technical Manual for Determining, Regulating and Enforcing Water Entitlements in 
+Irrigation Projects of Maharashtra, May 2015. 
+ 
+6. Criteria for Distribution of Entitlements by River Basin Agencies for Domestic & 
+Industrial Users, September 2017. 
+ 
+1.1 
+Background of Manual 
+ 
+As per Clause 14(1) of the MWRRA Act, 2005, from the date of commencement of the 
+Act, no person shall use any water from any water source without obtaining the 
+Entitlement from the respective River Basin Agency (RBA). MWRRA Act, 2005 had 
+initially (before the April 2011 Amendment) entrusted the Authority, through its 
+section 11(a), with the power to determine the distribution of Water Entitlements for 
+various categories of use and of equitable distribution within each category of use. 
+Moreover, the Authority, under Sec 12(1) was required to work according to the 
+framework of the State Water Policy announced in July 2003. The Authority is also 
+entrusted with monitoring the Entitlements vide section 11(k) of the MWRRA Act, 
+2005. 
+The concept of Entitlement was adopted initially on five pilot irrigation projects during 
+2006-07. Subsequently, the programme has been upscale to 256 irrigation projects. 
+Initially 30 WUAs were considered under the programme, which were increased to 
+1368 by 2013-14. All those projects covered under MMISF Act are eligible for 
+Entitlement programme. 
+The State Water Policy was came into existence in July 2003, while the MWRRA Act 
+was enacted in 2005. Subsequently, the State Water Policy was revised in 2019 by 
+bringing out a change in the priority of water uses. Whereas, MWRRA Act was 
+amended in April 2011. 
+
+
+ 
+- 3 - 
+ 
+As per Sec. 11(a) of Amended MWRRA Act, 2011 the provisions read as; “to determine 
+the criteria for the distribution of Entitlements by the River Basin Agencies, within each 
+Category of Use, on such terms and conditions as may be prescribed after sectoral 
+allocation is made under section 16A,” accordingly, the Authority, issued “Technical 
+Manual for determining, Regulating and Enforcing Water Entitlements in Irrigation 
+Projects of Maharashtra, May 2015” (In short Irrigation Technical Manual, 2015) and 
+“Criteria for distribution of surface water entitlements by river basin agencies for 
+domestic & industrial uses in September 2017”. (Henceforth the Non-Irrigation 
+Criteria Sept. 2017) 
+As per powers under sec. 11(k), initially monitoring of Entitlements was entrusted to 
+the Superintending Engineer, e-governance, Pune in 2018, which subsequently was 
+delegated to Superintending Engineer, Directorate of Irrigation Research and 
+Development, Pune in June 2024.  
+ 
+1.2 
+Necessity of Revision 
+ 
+As per the provision under sec. 11(g) and (o), the Authority has mandate, to lay 
+down Criteria for issuance, monitoring & to establish a system of enforcement of 
+surface water entitlements by river basin agencies for irrigation uses. Considering the 
+same authority has decided to revisit the same and formulate the revised criteria of 
+Enforcement & Monitoring.   
+Considering the amendment proposed in the amended MWRRA Act, 2011 & 
+2016, State Water Policy  2019, and non-irrigation Criteria, Sept 2017, the present 
+revised version of the Manual is prepared. 
+Various provisions under the amended MWRRA Act 2011 & 2016 and MMISF 
+Act, 2005, the Criteria for Entitlement of water for Irrigation, Issuance in light of 
+delineation of area of WUA, volumetric supply and measurement, & monitoring of 
+enforcement with third party inspection have been incorporated.  
+Maharashtra State Water Policy was revised in year 2019. For the purpose of 
+Technical Manual of Entitlements, it is observed that priority of GR of 2011 is retained 
+in SWP, 2019. Hence, no modification is required in the Technical Manual, 2015 due to 
+SWP 2019.  
+Under Sec. 28 of MMISF Act 2005, and Rule 18 of Rules for MMISF Act 2006, a 
+step-by-step process for determination of unit water entitlement for Kharif, Rabi, and 
+Hot Weather seasons is given in view of equitable water supply as per applicable 
+Water Use Entitlement.  Various, formats have been evolved (Annexure 5 & 6 of Rules 
+2006 for MMISF Act) for the compilation and reporting of the requisite information by 
+the field staff at the beginning and end of the irrigation season. Thus, this manual 
+serves as "Criteria, for distribution of surface water Entitlements by River Basin 
+Agencies for irrigation uses". 
+Therefore, role of the Authority is restricted to only, to fixing the Criteria, 
+establishing the required system of monitoring and enforcement and quasi-judicial 
+role as per Sec. 22 of the MWRRA Act, 2005. 
+ 
+ 
+ 
+ 
+
+
+ 
+- 4 - 
+ 
+2.0 Definitions of the Terms Used 
+ 
+In this Technical Manual unless the context otherwise requires: 
+Table 2. : Definitions of the Terms Used 
+ 
+Sr. 
+No. 
+Term 
+Section 
+No. 
+Maharashtra Water Resources Regulatory Authority 
+(MWRRA) Act, 2005.  
+1) 
+Aggregate Bulk 
+Water 
+Entitlement 
+2(a) 
+“Aggregate Bulk Water Entitlement” means an aggregate of 
+Entitlements issued to a group or association of Water User 
+Entities for the purpose of joint management of the Bulk 
+Water Entitlements.  
+2) 
+Allocation 
+2(b) 
+Means the portion or percentage of an Entitlement declared 
+annually or seasonally by the Prescribed Authority to be made 
+available to the holder of an Entitlement based upon the 
+availability of water for the period within the sub-basin, river 
+basin, project or storage facility for that season or year; and 
+during water crisis or scarcity on the principle of 
+proportionate entitlement. 
+3) 
+Authority  
+2(c)  
+“Authority” means Maharashtra Water Resources Regulatory 
+Authority established under section 3.  
+4) 
+Bulk Water 
+Entitlement 
+ 
+2(e) 
+“Bulk Water Entitlement” shall mean the volumetric 
+entitlement to a share of the surface water resources 
+produced by a project, river system or storage facility, for a 
+specific category or Categories of Use, and deliverable within 
+a specific period of time as specifically provided in the order 
+granting the Entitlement. 
+5) 
+Entitlement 
+2(i) 
+“Entitlement” means any authorization by any River Basin 
+Agency to use the water for the purposes of this Act. 
+6) 
+Individual 
+Water 
+Entitlement 
+2(l) 
+Means any authorization by the River Basin Agency to use the 
+water other than Bulk Water Entitlement or an Aggregate 
+Bulk Water Entitlement; 
+ 
+7) 
+Quota 
+ 
+2(s) 
+“Quota” means a volumetric quantity of water made available 
+to an Entitlement holder, which is derived by multiplying an 
+Entitlement by the annual or seasonal allocation percentage.  
+
+
+ 
+- 5 - 
+ 
+8) 
+River basin 
+Agencies 
+2(u) 
+River basin Agencies” means any one of the following River 
+Basin Development Corporations operating in the River Basin 
+and includes the Government Authorities as specified by the 
+Government, from time to time, - 
+(1) Maharashtra Krishna Valley Development Corporation 
+established under the Maharashtra Krishna Valley 
+Development Corporation Act, 1996. 
+(2) Vidarbha Irrigation Development Corporation was 
+established under the Vidarbha Irrigation Development 
+Corporation Act, 1997. 
+(3) Konkan Irrigation Development Corporation was 
+established under the Konkan Irrigation Development 
+Corporation Act, 1997. 
+(4) Tapi Irrigation Development Corporation, established 
+under the Maharashtra Tapi Irrigation Development 
+Corporation Act, 1997. 
+(5) Godavari Marathwada Irrigation Development Corporation 
+was established under the Maharashtra Godavari 
+Marathwada Development Corporation Act, 1998. 
+Sr. 
+No. 
+Term 
+Section 
+No. 
+Maharashtra Management of Irrigation Systems by Farmers 
+(MMISF) Act, 2005  
+1) 
+Agreement 
+2(b) 
+“Agreement” means an agreement between the Water Users' 
+Association and the Upper-Level Water Users' Association or 
+Canal Officer, as the case may be, for the supply of water on a 
+volumetric basis for irrigation and handing over of physicals 
+system for operation, maintenance and management.  
+2) 
+Applicable 
+Water 
+Entitlement 
+(Water Quota) 
+2(c)  
+Applicable Water Entitlement (Water Quota)” in relation to a 
+reservoir-supported canal system, means the total volume of 
+water guaranteed to be supplied to a Water Users' 
+Association at the agreed point of supply, in any year arrived 
+at according to the rules made under this Act, by the 
+Appropriate Authority and in the case of Minor Irrigation 
+Projects having only one Water Users' Association, available 
+water for Irrigation at Canal Head. 
+ 
+3) 
+Canal Officer 
+2(f) 
+Means the Canal Officer appointed under clause (4) of section 
+2 of the Maharashtra Irrigation Act, 1976 who is duly 
+empowered by the State Government, by notification in the 
+Official Gazette, for the purposes of exercising the powers 
+and discharging the duties under this Act; 
+4)  
+Command Area 
+2(h) 
+“Command Area” in relation to flow and lift irrigation on a 
+canal, means the land under irrigable command of a canal, 
+bound by hydraulic or other boundaries for which a Water 
+User’s Association is formed.      
+
+
+ 
+- 6 - 
+ 
+5) 
+Culturable 
+Command Area  
+2(J) 
+Means the area under an Irrigation Project, which 
+is  Culturable and can get irrigation facilities through the 
+Canal System;  
+6) 
+Deficit Year  
+2(k) 
+“Deficit Year” in relation to a diversion system or reservoir-
+based canal system, means a year in which the water 
+availability at the head works is less than that in a Normal 
+Year.  
+7) 
+Entitlement  
+2(m) 
+“Entitlement” means bulk water use entitlement or individual 
+water use entitlement, as determined by Appropriate 
+Authority from time to time.   
+8) 
+Irrigation 
+Development 
+Corporation   
+2(p) 
+“Irrigation Development Corporation” means an Irrigation 
+Development Corporation established by the State 
+Government by an Act of the State Legislature.   
+9) 
+Non-irrigation 
+Water Supply  
+2(x) 
+“Non-Irrigation Water Supply” means water supply from an 
+irrigation project for purposes other than irrigation and 
+includes water supply for purposes such as domestic, 
+industrial, power generation, fisheries and as may be 
+specified by the Appropriate Authority from time to time.      
+10) 
+Normal Year  
+2(y) 
+ 
+“Normal Year” in relation to a diversion system or a 
+reservoir-based canal system means a year in which the water 
+availability at the headwork (including the water that is 
+allowed to be lifted from the reservoir and losses therefrom) 
+is as envisaged in the Irrigation Project Report or as revised 
+subsequently by the State Government.             
+ 
+11) 
+Prescribed Unit 
+Water Use 
+Entitlement 
+ 
+2(aa) 
+“Prescribed Unit Water Use Entitlement” in relation to a 
+reservoir-based canal system means the total volume of 
+water that is available in an irrigation year or season per 
+hectare of Culturable Command Area at the point of supply to 
+the Water Users' Association, arrived at after considering 
+prior sanction for Non-Irrigation purposes and all the losses 
+and gains from the canal system in a Normal Year.  
+12) 
+Sanctioned 
+Water Use 
+Entitlement  
+2(ag) 
+“Sanctioned Water Use Entitlement” in relation to an 
+Agreement with Water Users' Association on a reservoir-
+based canal system means, the total volume of water 
+guaranteed to be supplied to the Water Users' Association, at 
+the agreed point of supply, in different seasons, in a Normal 
+Year.          
+13) 
+Water User’s 
+Association 
+ 
+2(al) 
+“Water User’s Association” in relation to Management of 
+Irrigation systems by Farmers means all types of Water User’s 
+Association at all Levels of canal system for flow as well as lift 
+irrigation.  
+
+
+ 
+- 7 - 
+ 
+Sr. 
+No. 
+Term 
+Section 
+No. 
+As per Criteria for Bulk Water Tariff. 
+ 
+1) 
+Kharif Irrigation 
+season 
+ 
+ 
+The period from 1st  July to 14th  October every year for 
+Western Maharashtra / North Maharashtra and Marathwada, 
+Period from 1st  July to 14th  November every year for 
+Vidarbha and Konkan regions of Maharashtra. 
+2) 
+Hot weather 
+irrigation 
+season 
+ 
+ 
+Period from 1st March to 30th June every year for Western 
+Maharashtra / North Maharashtra and Marathwada. Period 
+from 1st April to 30th June every year for Vidarbha and Konkan. 
+3) 
+Primary Dispute 
+Resolution 
+Officer (PDRO) 
+ 
+Any officer notified by the State Government to resolve 
+dispute about issuance or delivery of Entitlements for any 
+project. 
+4) 
+Rabi irrigation 
+season 
+ 
+ 
+The period from 15th  October to 28/ 29 February every year 
+for Western Maharashtra/North Maharashtra and 
+Marathwada Period from 15th  November to the 31st  March 
+every year for Vidarbha and Konkan. 
+5) 
+“Major 
+Irrigation 
+Project”, 
+“Medium 
+Irrigation 
+Project” and 
+“Minor 
+Policy 
+of 
+MWRR
+A for 
+Clearan
+ce U/S 
+11 (f) 
+Major Project means a project having Culturable Command 
+Area (CCA) exceeding ten thousand hectares, 
+ Medium Project means a project having CCA greater than 
+two thousand hectares up to ten thousand hectares,  
+Minor Project means project-having CCA above 250 ha. And 
+up to two thousand hectares. 
+ 
+3.0 Entitlement Criteria: 
+3.1 Concept of Entitlements:  
+As per Clause 14(1) of the MWRRA Act, 2005, from the date of commencement of the 
+Act, no person shall use any water from any water source without obtaining the 
+Entitlement from the respective River Basin Agency (RBA). 
+ 
+ Water Entitlement is defined as any form of authorization, Bulk Water Entitlement 
+or Individual Entitlement, granted by River Basin Agencies (RBAs) as per the provisions 
+of the acts. The state government holds the authority to determine sectoral water 
+allocations under the Section 16 (A) of amended MWRRA Act, 2011. However, it is the 
+responsibility of the MWRRA to establish criteria for water entitlement distribution 
+within each category of use. 
+ Once the sectoral allocation of water is done in a particular project, concept of 
+‘entitlement’ comes into play. How much water (entitlement) is to be further given in 
+the various bulk water entities of categories like Domestic, Agricultural, Industrial & 
+other is to be determined by the Criteria of entitlements.  
+ This manual primarily deals with the criteria for irrigation entitlements. However, it 
+is important to mention that all other entities including domestic and industrial are 
+
+
+ 
+- 8 - 
+ 
+also entitled to use water based on the criteria given by MWRRA Manual of Sept. 
+2017. Thus, every Canal Officer in the State has to determine entitlements of 
+Irrigation, Domestic & Industrial Sectors. Entitlements to different Bulk Water Entities. 
+It is not that the work of entitlement is only restricted where Water User Associations 
+are formed, but entitlement is to be given for all categories of use.                  
+  
+The issuance and delivery of entitlements for irrigation purposes, however, are 
+contingent upon compliance with the relevant provisions of the MMISF Act, 2005. The 
+guiding principle for the allocation of entitlements is equity, ensuring that all 
+beneficiaries of each user category are treated fairly within the framework of the Act.  
+As stipulated in Section 12(6) of the MWRRA Act, River Basin Agencies are tasked 
+with determining the Quota at both the project and sub-basin levels based on the 
+following principles: 
+ 
+For equitable water distribution within the command area of a project, every 
+landholder shall be assigned a Quota. 
+ 
+The Quota shall be determined based on the land area within the command area. 
+ 
+In times of water scarcity, every landholder must, as far as possible, receive a Quota 
+that ensures irrigation of at least one acre of land. 
+These provisions are designed to promote fair and sustainable water 
+management, particularly during periods of water shortage, ensuring that all 
+stakeholders can access sufficient water for irrigation. 
+ 
+3.2 
+Legal Provisions about Entitlement:  
+RBA Shall issue entitlements to various categories of use as per criteria/Technical 
+Manual issued by MWRRA under section 11(a) & section 11(g) of the MWRRA Act. For 
+irrigation use by WUAs, Technical Manual 2015, now revised in 2025 shall be 
+applicable. 
+Several provisions from both the MWRRA Act and the Technical Manual (2015) are 
+required to be incorporated in the “Technical Manual on Criteria, Regulation, and 
+Enforcement of Water Entitlements for Irrigation in Maharashtra” (2025). These 
+provisions, outlining the criteria and enforcement mechanisms along with monitoring 
+will help to ensure the successful regulation of water entitlements across the State. 
+For a broader view, a detailed chart of these provisions is given in Annexure 1 of this 
+manual.              
+   
+3.3 
+Applicability and Exclusion of Entitlements : 
+ 
+3.3.1  Applicability – This manual is Applicable to delineated culturable command 
+areas of irrigation projects notified under Section 5 of MMISF Act, 2005 by the State 
+Government. After delineation, joint inspections are carried out by the River Basin 
+Agency so that water can reach the tail end of the canal.   
+Important pre-requisites as per section 31-A of MWRRA (Amendment and 
+Continuance) Act, 2011 and provisions under MMISF Act, 2005, and its Rules of 2006 
+can be given in brief as:  
+1) The Project is notified under Section 5 of the MMISF Act, 2005 by the State 
+Government, 
+
+
+ 
+- 9 - 
+ 
+2) Delineation of the area is carried out as per Rules 3 for Section 6 of MMISF Act, 
+2005 with a map and list of landholders and register of registration of WUAs. 
+3) Section 7 of the MMISF Act, 2005 prescribes the condition for the supply of water 
+for Irrigation, which reads as follows;  
+    Sec. 7 - “On delineation of the command area of Water Users’ Association, by 
+notification in the Official Gazette under section 6, no water shall be supplied by the 
+Appropriate Authority to the individual holder or occupier; and the system of supply of 
+water through Water Users’ Association shall be binding on all holders and occupiers 
+of such lands.”   
+            Here, the provision of Sec. 14 (1) of the MWRRA Act is also taken into 
+consideration since it also States that no person shall use any water without obtaining 
+Entitlement from the respective RBA. After delineation of the area of operation of 
+WUA at a minor level compliance of this section is vital for the formation of WUA. 
+Once the area is delineated under section 6 under the Rules, the holders and 
+occupiers of land so delineated shall form WUA as per section 8(1). However, if no 
+such WUA is formed proviso under section 8 can be used for an alternative 
+arrangement in section 8 of MMISF Act, 2005 up to one year to issue the Entitlement 
+to selected Non-WUA Entities like Gram Panchayat or Co-operative Societies or nearby 
+WUA. This alternative arrangement shall remain in force for up to one year only. All 
+such entities that will have to be given entitlement are labeled as other entities in 
+this manual. 
+            However, Section 78 of MMISF Act, 2005 reads; “The provisions of Maharashtra 
+Irrigation Act, 1976 which have not been specifically repealed by this Act shall remain 
+in force and shall mutatis mutandis apply to areas Management of Irrigation System 
+by Farmers”.    
+Hence, Water be supplied on the area basis or volumetric and to the individual farmer 
+as per the provision in the Maharashtra Irrigation (M.I) Act,1976, since it is applicable 
+in such areas(i.e. command areas ) where compliances as per MMISF Act, 2005 are not 
+done (refer “Explanation” under Section 31-A of MWRRA Amended Act,2011).  
+4) Prescribed and Sanctioned Water Use Entitlements are determined by RBA and 
+should be given as per Annexure – 2 / 3(1) / 3(1-a) & 3(2). 
+5) WUAs at various levels are commissioned. 
+6) Joint Inspections are carried out (as per section 22) and Repairs & Rehabilitation 
+works are carried out before handing over the areas to WUAs. 
+7) Agreement with WUA is executed by RBA as per section 29. 
+8) Area is handed over to WUA as per Subsection 5 of section 22. 
+9) Applicable Water Use Entitlements are issued & delivered by RBA to WUAs as per 
+various   
+     relevant sections. 
+10) Measuring devices are installed as per sections 23 & 28. 
+11) Water auditing is mandatory for all Water Resources Projects. 
+12) Every WUA gets its accounts audited annually in a prescribed manner as provided       
+in Section 59. 
+ 
+ 
+ 
+ 
+
+
+ 
+- 10 - 
+ 
+3.3.2  Exclusion for Entitlement: -  
+ 
+ MWRRA, as per powers under section 14 (1) (b), has determined the threshold value 
+of annual yield capacity as 1.5 Mcum. Thus, obtaining the entitlement from RBA is 
+exempted for tanks / small reservoirs having a capacity below 1.5 Mcum. 
+ 
+3.4 
+Criteria of Entitlements: 
+ 
+MWRRA Act provides only for Bulk Water Entitlement, while the MMISF Act mentions 
+three different types of Entitlements, issuance, modification and distribution of which 
+should be as per para 4.0. This being technical and complex processes, differences in 
+the three terms of entitlement need to be understood in a simplified manner. Then 
+conditions like gain (due to post-monsoon flow), individual use and partial area 
+delineated and brought under the MMISF Act in some major projects are not taken 
+into consideration for simplification. Under such circumstances, entitlements are to be 
+determined as per para 3.4.3, 4.3, 4.4 and 4.5.  
+For a simplified view, the different definitions of Water Use Entitlements (WUEs) given 
+in the MMISF Act, as per Para 2, can be given broadly, not in robust form as under (see 
+the difference in dimensions of each term)- 
+ 
+1. Prescribed Unit Water Use       Total Designed Storage – Losses + Gains – NI Use    
+Entitlement (PUWUE)                   = 
+  (Cum/ha)                                                                      Total delineated area (CCA) 
+                                               
+ 
+ 
+                                                         … For a Season or Normal Year [As per Sec. 2 (1) (aa)] 
+ 
+2. Sanctioned Water Use                            =        Total Volume guaranteed in different  
+     Entitlement (SWUE)                                                    seasons in a Normal Year          
+ 
+(Cum)          
+ 
+ 
+                =       PUWUE X CCA of WUA 
+ 
+ 
+ 
+ 
+            … For a Season or Normal Year [As per Sec. 2 (1) (aa)] 
+ 
+3. Applicable Water Use                              =          Total Water Quota guaranteed to WUA 
+            Entitlement (AWUE)                                                At agreed point of supply  
+            (Cum)          
+ 
+                             =        (Live storage – Losses – NI use) 
+                                                                         On 15th October in any year 
+                                                                              [As per Sec.  (1) (c)] 
+Sanctioned WUE shall be entered into the agreement between RBA & WUA. 
+  For Domestic and Industrial use, Criteria for Distribution of Surface Water 
+Entitlements by River Basin Agencies for Domestic &Industrial Uses issued by the 
+authority vide Order No. 19 of 22 Sept. 2017 shall be applicable. 
+ 
+3.4.1 Criteria of Distribution of Entitlements as per Sec. 11 (a)   
+ 
+ Maharashtra Water Resources Regulatory Authority (Amendment & Continuance) 
+Act, 2011 – [Sec.11 (a)] - “to determine the criteria for the distribution of Entitlements 
+
+
+ 
+- 11 - 
+ 
+by the River Basin Agencies, within each Category of Use, on such terms and conditions 
+as may be prescribed, after sectoral allocation is made under section 16A;” 
+Sec. 16A (1) - “Notwithstanding anything contained in section 11 or any other 
+provisions of this Act or in any other law for the time being in force, the State 
+Government shall determine the sectoral allocation:”  
+   Provided that, sectoral allocation so determined shall ordinarily be reviewed at 
+such    intervals of not less than three years:     
+ Provided further that, after publication of the Maharashtra Water Resources 
+Regulatory Authority (Amendment and Continuance) Act, 2011, in the Official Gazette, 
+the State cabinet shall determine the sectoral allocation. 
+2) After the sectoral allocation, as provided in subsection (1) is determined the criteria 
+for the distribution of Entitlements under clause (a) of section 11. 
+        The Criteria for Distribution of Entitlements have been divided into two categories 
+viz.  Irrigation and Non-Irrigation purpose. 
+ 
+(a)    Non-Irrigation  : -       
+  
+            Maharashtra Water Resources Regulatory Authority had brought out the 
+Criteria for Distribution of Entitlements by River Basin Agencies for Domestic & 
+Industrial Uses in Nov. 2012 and cognizance of this was taken in Irrigation Technical 
+Manual – May 2015.  
+            As per the MWRRA (Amendment and Continuance) Act, 2011, Sec. 11 (a) and 
+Sec. 16A, Government of Maharashtra has decided the sectoral allocation by the 
+Government Resolution (GR) dated November 17, 2016. As per the said (GR) the 
+allocation of water at the project level for domestic, industrial and irrigation purposes 
+shall be 15%, 10% and 75% respectively. With this development, the earlier criteria of 
+November 2012 have been modified as, “Criteria for Distribution of Surface Water 
+Entitlements by River Basin Agencies for Domestic and Industrial Uses,” in Sept. 2017. 
+(Henceforth Non-Irrigation Criteria, Sept. 2017), which is available on the website of 
+the Authority. 
+ 
+(b)    Irrigation  : 
+ 
+The various provisions/criteria under sections 11(g), (h) and (i) of the MWRRA Act, 
+2005 (as amended from time to time) have been illustrated in detail below. 
+ 
+3.4.2 
+Criteria for Issuance and Monitoring of Entitlements  
+ 
+           
+Entitlement for WUAs shall be given in areas where compliance with all 
+relevant provisions including delineation under the MMISF Act (Refer to section 31-A 
+of MWRRA, amended Act 2011) is done. 
+ 
+           Provision in the MWRRA Act 2005 are as under:  
+ 
+(a) MWRRA Act, 2005, Sec.11 (g) “to lay down the criteria and monitor the issuance 
+of Entitlements. These criteria among others shall also include the following,” - 
+
+
+ 
+- 12 - 
+ 
+(i) The Entitlements shall be issued by River Basin Agency based on the Category of Use 
+and subject to the priority assigned to such use under State Water Policy; 
+ 
+(ii) Bulk Water Entitlements shall be issued by the River Basin Agency for irrigation 
+water supply, rural water supply, municipal water supply or industrial water supply to 
+the relevant Water User Entities including Municipalities, Water User's Associations, 
+Industrial Users and State agencies responsible for delivery to the respective sector or 
+to a Sub-surface Water User's Association or entity that operates a well field of 
+multiple sub-surface water tube wells, bore wells or other wells on behalf of multiple 
+users; 
+(iii) Bulk Water Entitlements for irrigation, shall be issued by River Basin Agency, to the 
+Water User's Associations at the primary unit level, Distributary level and Canal or 
+Project level Associations and River Basin Agencies shall not receive Entitlements but 
+shall act as conveyance entities for the Entitlements issued to the Water User's 
+Associations; 
+ 
+(iv)Water User Entities including Water User's Associations, managing the aggregate 
+of Entitlements on behalf of a group of Entitlement holders may be issued an 
+Aggregate Bulk Entitlement; 
+ 
+(v) Individual Water Entitlements may be issued by River Basin Agency only for the 
+construction and operation of individual lift irrigation schemes from surface water 
+sources, bore-wells, tube wells or other facilities for extraction of sub-surface water. 
+Such Entitlements shall be administered, registered, measured and monitored by the 
+respective River Basin Agency in close co-ordination with relevant Government 
+agencies. Where such facilities extract water from alluvial aquifers that are conjunctive 
+with the surface water of a basin, the issuance and operation of such Entitlements 
+shall be conjunctively co-ordinated with the use and yield of surface water resources of 
+the basin and shall be compatible with the overall water resource plan of the local area 
+and the respective river basin and the sustainable use of the sub-surface water 
+resources. 
+ 
+(vi) Bulk Water Entitlements shall be for a specific proportion of flow, storage or other 
+determination of the annual yield of a water resources or facility and the Entitlement 
+shall be measured volumetrically and with respect to time of delivery and flow rate of 
+delivery; 
+ 
+(vii)The allocation of a percentage of the water available under the Entitlements of 
+each facility, in the drainage basin or river basin shall be determined jointly by the 
+River Basin Agencies and Water User Entities based upon the hydrology and other 
+relevant parameters with regard to the specific basin. This allocation shall be utilised 
+for the determination of the amount of water to be made available under each 
+Entitlement for that specific year or runoff season; 
+ 
+ 
+ 
+ 
+
+
+ 
+- 13 - 
+ 
+3.4.3 Methodology of Implementation of Criteria under section 11 (g): 
+ 
+               WUA shall apply for their water demand in the formats (as prescribed by 
+Government) to the respective canal officer (RBA) giving quantity, purpose, location 
+(normally canal head where measuring device is installed) etc.  
+               Bulk Water Use Entitlements shall be determined as per the procedure given 
+in Para 4.2, 4.3 & 4.4 & 4.5 of this manual by considering all three formats viz 
+Prescribed, Applicable and Sanctioned Entitlements. Whereas issuance of BWUE shall 
+be done as per section 4.5 (General procedure applicable for all the three seasons) 
+and further, entitlements shall be determined as per the checklist given in Annexures 
+2 & 3 of this manual. The methodology for implementation of point-wise criteria in 
+para 3.4.2 will be as under; 
+ (i) For normal years when the dam is full, these Entitlements may be termed 
+“Prescribed Water Use Entitlements”. Whereas, Applicable Water Use Entitlements 
+may be determined as per section 4.2 of the manual by considering Annexure- 3 and 
+water available as of 15 Oct of the year.  
+The concerned canal officer shall discuss the Pre-Irrigation Programme (PIP) with 
+WUAs officials and considering the current year storage shall issue Applicable 
+Entitlement order to WUA in the format as prescribed by Government. 
+ 
+ (ii) RBA shall issue the Entitlements to each category of users viz. Agriculture, 
+Domestic and Industrial and for this purpose, WRD shall devise a common format for 
+each category, which shall be used by RBA while issuing the Applicable Entitlement 
+order. However, the format for issuance of entitlement order shall include the details 
+viz. Name of Project / River System / Storage Facility, type of user category, volume of 
+water, average discharge, if water is supplied through a canal, in cubic meters per 
+second, exact chainage and period of flow shall be mentioned.  
+ 
+ (iii)  RBA shall issue Bulk Water Entitlements to the primary level WUAs. Whereas in 
+case of higher level Water User Associations viz Project Level (PLA), Distributary Level 
+(DLA), Canal level (CLA) they shall be considered as conveyance entities for the 
+Entitlement purpose. 
+The conveyance losses in the system above the primary unit level (Minor Level) shall 
+be the responsibility of the service provider/RBA.  
+ 
+ (iv) PLAs, DLA or CLA have to manage Aggregate of Entitlements on behalf of a group 
+of Entitlement holders, therefore, they may be issued as Aggregate Bulk Entitlement. 
+    
+ (v) RBA shall issue individual entitlement to Non-WUA entities i.e. for individual lift 
+irrigation schemes from reservoir / canal or river within the limits prescribed by the 
+Government. If sanctioned quantity is less than permissible limits, entitlement 
+sanctioned for such individual lifts shall be taken into consideration for determination 
+of entitlement to WUAs.  
+(vi) Water Entitlement orders as stated above in 11 (g) (ii) shall be such as to cover all 
+the aspects given in Sec. 11 (g) (vi), that means a specific proportion of flow, storage 
+or other determination of the annual yield of a water resources or facility. The 
+entitlement shall be measured volumetrically in cum/sec. and with respect to time of 
+
+
+ 
+- 14 - 
+ 
+delivery per rotation in irrigation seasons. For domestic & industrial users, 
+entitlements shall be in Million Litres per day (MLD) and Million Cubic Meter annually 
+(Mcum). 
+ 
+(vii) The allocation of a percentage of the water available under the Entitlements of 
+each project shall be determined jointly by and the River Basin Agencies and Water 
+User Entities considering the current utilizable water availability in the project. This 
+allocation shall be utilized for the determination of the amount of water to be made 
+available under each Entitlement for that specific year or runoff season. 
+ 
+  3.4.4. Criteria for Modification in Entitlement 
+ 
+As per, Section 11(h), of MWRRA Act 2005, “to lay down the criteria for modification 
+in Entitlements for the diversion, storage and use of the surface and subsurface 
+water of the State shall include the following” 
+(i) Aggregate Bulk Water Entitlements will be considered as Bulk Water Entitlements 
+under the provisions of this Act except that they shall not be a usufructuary rights and 
+will only be adjusted by the Authority if there is a compensating change, under the 
+provisions of this Act, to any component Bulk Water Entitlement that comprise part of 
+the Aggregate Bulk Water Entitlement; 
+(ii) In the event that any Water User Entity wishes to use its category priority to 
+mandate a change in the use or volume of any Entitlement, that entity must 
+demonstrate in a public hearing before the Authority, that it has exhausted all 
+attempts to conserve, increase efficiency and manage its demand of water within its, 
+Entitlement and has exhausted all opportunities to increase its Entitlement through a 
+transfer within the voluntary, market-based economy. If, after such a public hearing, 
+the Authority deems such a mandated transfer, on either an annual or permanent 
+basis, to be legal and necessary in the interest of the people of the State, the Authority 
+shall then determine a fair and just compensation as determined by the market value 
+of the water resource, to be paid to the Entitlement holder by the entity exercising the 
+mandated user category preference. 
+3.4.5 Criteria for Trading,  
+ 
+               Provision as per Section 11(i), of MWRRA Act 2005, is as under:  
+“11 (i) to fix the criteria for trading of water Entitlements or Quotas on the annual or 
+seasonal basis by a water Entitlement holder, which among others, include the 
+following, -  
+(i) Entitlements, except Aggregate Bulk Water Entitlements, are deemed to be 
+usufructuary rights which may be transferred, bartered, bought or sold on annual or 
+seasonal basis within a market system and as regulated and controlled by the 
+Authority as established in the rules of the Authority; 
+(ii) Quotas of water determined by the seasonal or annual allocation assigned to an 
+entitlement shall be volumetric usufructuary rights which may be transferred, 
+
+
+ 
+- 15 - 
+ 
+bartered, bought or sold on an annual or seasonal basis within a market system as 
+established and controlled by the rules of the Authority; 
+(iii) Bulk Water Entitlements or Quotas shall be transferable within the respective 
+category of use as long as such transfers are compatible with the operation of the 
+specific water resource facilities involved. Such annual transfers shall be managed and 
+registered with the respective River Basin Agency which shall have the power to 
+approve or deny such proposed transfers if they are incompatible with the operation 
+of the facility or would damage the Entitlements or rights of other users within the 
+system. The River Basin Agency may charge a nominal fee for the processing and 
+registering such transfer but shall not participate in any compensation between 
+Entitlement holders as a part of such transfer.”      
+However, detailed Criteria and system for trading of Entitlements has not been 
+evolved. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+- 16 - 
+ 
+4.0 Entitlement Issuance, Modification, Distribution  
+4.1 Flow chart of Entitlement  
+Supply of water as per entitlements implemented in light of Section 28 of 
+MMISF Act 2005 & Rule 18 of MMISF Rule 2006. A step-by-step procedure in 
+Determining, Issuance, Monitoring, and Evaluation of the "Entitlement Programme     
+is shown in Figure - 1. 
+Figure 1: Step-by-Step Procedure in Implementation of “Entitlement Programme 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RBA  
+Determination of Applicable Water Use Entitlement for the project based on the storage 
+position on            15 October/ 15 November (as the case may be) of a particular year    
+RBA  
+Determination of Sanctioned Water Use Entitlement for the project as per the criteria 
+determined by MWRRA
+RBA  
+Supply of water as per Applicable Water Use Entitlement by RBA to WUAs/ Other Entities as per 
+Sec. 28 of MMISF Act.     
+RBA 
+Compilation and Reporting of the measurement data collected in the prescribed registers    
+MWRRA through DIRD, Pune (Powers Delegated) 
+Monitoring of the Entitlement 
+Compilation and Reporting of the data collected in the prescribed formats to DIRD, Pune   
+MWRRA  
+Establishing System for Enforcement of Entitlements through Measurement and Monitoring – 
+with the help of Chief Auditor, Water & Irrigation, Chhatrapati Sambhaji Nagar.  
+RBA  
+Issuance of Applicable Water Use Entitlement to WUAs or Other Entities Authorised by 
+organizing            pre-season meeting   
+RBA  
+Determination of Prescribed Water Use Entitlement for the project as per the criteria 
+determined by MWRRA 
+MWRRA 
+Dissemination of the Evaluation Report to all concerned and posting on the website  
+
+
+ 
+- 17 - 
+ 
+4.1.1 Entitlement Approval & Issuance by RBA 
+  
+[Ref.G.R. of Jan.2003 (No. Misc. 1001/ (154/10)/IMP) about Non-Irrigation (Domestic, 
+Industrial, Thermal Power Stations, other agencies) & water supply]  
+ 
+ 
+ 
+ 
+Sr. 
+No. 
+Particulars 
+Approval by 
+Issuance of 
+Specific orders      
+Remark 
+A] 
+ i) 
+ 
+ 
+ 
+ 
+  ii) 
+ 
+ 
+ 
+iii) 
+IRRIGATION - 
+Prescribed Water Use 
+Entitlement – Major , 
+Medium & Minor 
+Projects 
+ 
+Sanctioned Water Use 
+Entitlement to WUAs  
+ 
+ 
+Applicable Water Use 
+Entitlements % cut  
+a) upto 30%  
+ 
+b) (Above) > 30%     
+ 
+Superintending  
+Engineer 
+ 
+ 
+ 
+Superintending  
+Engineer 
+ 
+ 
+ 
+Executive Engineer    
+ 
+ 
+Superintending  
+Engineer 
+ 
+ 
+ 
+Executive Engineer 
+    
+ 
+ 
+ 
+Executive Engineer 
+    
+ 
+ 
+ 
+Executive Engineer   
+ 
+ 
+Executive Engineer   
+ 
+ 
+As per Project 
+Report 
+ 
+ 
+ 
+To be given in 
+Agreement 
+ 
+ 
+ 
+On Storage of 15th 
+Oct./15thNov. as 
+the case may be .  
+B] 
+ 
+NON-IRRIGATION [Domestic, Industrial & thermal Power Stations] 
+ 
+ 
+  i) 
+ 
+  
+ ii) 
+ 
+ 
+ 
+iii) 
+Upto 15 % of Live 
+Storage of the Project 
+  
+15 to 25 % of Live 
+Storage of the Project 
+ 
+ 
+Above 25 % of Live 
+Storage of the Project 
+ 
+Chief Engineer  
+ 
+Standing 
+Committee at 
+Secretary Level 
+ 
+High Power  
+Committee at 
+Minister Level 
+ 
+ 
+ 
+Executive Engineer 
+ 
+ 
+Executive Engineer 
+ 
+ 
+ 
+Executive Engineer 
+ 
+ 
+Non-Irrigation 
+Reservation shall 
+include 
+Evaporation loss, 
+Conveyance loss 
+& Other Losses . 
+ 
+ 
+
+
+ 
+- 18 - 
+ 
+4.2 Compilation of Information and data of irrigation projects 
+ All the information and data available on various projects (from the approved Project 
+Reports and Records) is to be compiled by RBA in Formats of Annexure 2 and 3 by 
+ensuring the following points. 
+ designed utilization in kharif, rabi, hot weather, 
+ live, dead, gross storages. 
+ total cultivable / culturable  command area (CCA), 
+ evaporation loss (annual, seasonal). 
+ river losses (if any pick-up weir is on downstream side of the storage dam). 
+ river gain (post monsoon flow, return/regeneration flow, if any),  
+ water allocation to bulk consumers for lift, pressurised irrigation system in the 
+influence area of the project, 
+ Sanctioned lift irrigation, pressurised irrigation systems and corresponding CCA, 
+  net delineated CCA of flow area, total CCA of the project considering CCA on 
+permissible lift from reservoir and canal lift and area of pressurized /drip irrigation 
+systems sanctioned during project operation, 
+ water allocation to the domestic sector, 
+ water allocation to the industrial sector, 
+  list of WUAs at minor level with name, address, registration number and date, 
+category, minor number, no, of beneficiaries, delineated CCA under each WUA, 
+ details about canal distribution network i.e. main canal and also each 
+distributary/branch canal/minor etc. length/ discharge capacity/ present status of 
+functioning/ and whether lined or unlined. 
+ 
+4.3 Determination of Prescribed Unit Water Use Entitlement (PUWUE)  
+The following table gives the conveyance efficiencies to be adopted for the 
+main/branch canal, distributaries, and minor, and shall be used in determination of 
+Entitlements in Annexure 2 & 3.  
+ 
+Table 3. : Normative conveyance efficiencies 
+ 
+ 
+ 
+Canal type 
+Lined 
+Unlined 
+Before 
+improvement 
+After 
+improvement 
+Before 
+improvement 
+After 
+improvement 
+Main/ 
+Branch 
+Canal 
+ 
+0.85 
+ 
+0.95 
+ 
+0.80 
+ 
+0.85 
+Distributary  
+0.85 
+0.90 
+0.80 
+0.85 
+Minor  
+0.85 
+0.90 
+0.80 
+0.85 
+  Note: Field officers are advised not to adopt lower values for conveyance efficiencies       
+  without prior approval of WRD in case of Major projects, and from concerned Chief   
+  Engineer in case of other category projects.  
+ 
+
+
+ 
+- 19 - 
+ 
+        
+The RBA will work out the Prescribed Unit Water Use Entitlement (PUWUE) 
+for use in Kharif Season in a normal year as per project planning and also will 
+determine the Applicable Entitlement for the adverse years after considering the 
+water storage position. (See Format at Annexure – 2) 
+The RBA will work out the PUWUE for use in Rabi and Hot Weather season in a normal 
+year as per project plan. (Format at Annexure - 3).  
+While arriving at Prescribed Water Use Entitlement based on information about water 
+availability considering committed use for other categories, evaporation, loss due to 
+siltation and conveyance loss as per various provisions given in this Annexures shall be 
+used. For lift Irrigation sanctioned by RBA, the schematics diagrams given in Annexure 
+-1 of MMISF Act’s Rules, 2006 and  Annexure - 14 (A) & Annexure - 14 (B) shall be 
+referred to for any clarification.   
+ 
+4.4 Determination of Applicable Water Use Entitlement 
+      For every year, considering water storage position on 15th Oct. RBA shall 
+determine the Applicable Water Use Entitlement for Various Seasons as under: 
+ 
+4.4.1 Kharif season 
+ 
+The Applicable Unit Water Use Entitlement (Quota) for the Kharif season will be 
+worked out by the RBA representative officer, only if the live storage attains at least 
+33% of the designed live storage as per Government policy. It will be on the same 
+basis as the PUWUE (Kharif) for the given year. This will be determined as follows: 
+Applicable entitlement for Kharif use for a WUA = PUWUE (Kharif) x CCA of WUA 
+(Worked Out as per Annexure 2)  
+ 
+4.4.2 Rabi season 
+ 
+The Applicable Unit Water Use Entitlement (Quota) for the Rabi season will be worked 
+out by the RBA representative officer on the basis of the PUWUE (Rabi) for the given 
+year as determined on the basis of the storage position of the year. This will be 
+worked out as follows: 
+  Applicable entitlement for Rabi use for a WUA PUWUE (Rabi) x CCA of WUA 
+(Worked Out as per Annexure 3)  
+ 
+ 4.4.3 Sharing Water Deficit  
+While working out sharing water in deficit time, first a cut in non-irrigation 
+uses (viz. domestic and industrial) shall be applied in a year when the reservoir has not 
+attained its designed capacity on following lines so as to share the distress as per the 
+Criteria for Distribution of Surface Water Entitlements by River Basin Agencies for 
+Domestic &Industrial Uses issued by the authority vide Order No. 19 of 22 Sept. 
+2017. Relevant extract of the same is reproduced below:  
+ 
+ 
+
+
+ 
+- 20 - 
+ 
+  8. Sharing Water Deficit  
+ 8.1 For domestic WUEs -  
+As per the State Water Policy, the domestic water use for drinking, cooking, 
+hygiene and sanitation including livestock has first priority. However, natural water 
+availability is extremely diverse across the various river basins and sub-basins of the 
+state. Annual variations are approximately within the range of 30%. The annual 
+fluctuations in rainfall and consequent water deficit in the reservoirs need to be 
+addressed. During the deficit years, the DBWUs will also have to share some deficit. 
+However, while doing so, the basic needs for health & hygiene should not be lost sight 
+of. Considering this aspect; 
+Allocation for DBWUs from the reservoir in the deficit year shall be governed by 
+following formula; 
+Allocation for Domestic, AD (in percentage) = 70 + [(U x 30) / 100]                              
+Where U = (Reservoir Storage on 15th October + Kharif Utilisation) X 100  
+                               Design Annual Utilization from the Reservoir 
+       Applicable cut in % = 100 – AD 
+ Note - In case the live storage in the reservoir on 15th October is less than or equal to 
+total domestic water entitlements from the reservoir for the balance year, all available 
+water shall be kept reserved for domestic sector.  
+Illustration: - If the live storage as on 15th October plus the Kharif utilization already 
+done is 90% i.e. deficit in water availability is 10%, the deficit to be shared by domestic 
+sector shall be calculated as under; 
+ AD = 70 + [(90 x 30) / 100] = 97 %  
+ Applicable cut = 100 - 97 = 3 % 
+So Bulk Water User in Municipal corporations (having population less than 50 lakh) will 
+get at 135 x 97 % = 131 lpcd 
+ 8.2 For Industrial WUEs 
+ Allocation for IBWU from the reservoir in the deficit year shall be governed by the 
+following formula;  
+     Allocation for Industrial, AI (in percentage) = 60 + [(U x 40) / 100]  
+Where U = (Reservoir Storage on 15th October + Kharif Utilisation) X 100  
+                               Design Annual Utilization from the Reservoir 
+       Applicable cut in % = 100 – AI 
+         Taking into consideration the cut applicable to DBWUs & IBWUs the balance water    
+available will be taken to determine Applicable Entitlement for irrigation as per 
+procedure as prescribed earlier in Para 4.4.  
+4.5 General procedure applicable for all the three seasons 
+ 
+1. Entitlements for irrigation use shall be given only to WUAs volumetrically for those 
+areas of the project where compliance of all provisions under MMISF Act, 2005 is 
+done. 
+2. In the areas where WUAs or other entities are not formed, supply of water for 
+irrigation shall be given to other entities as per section 8 of MMISF Act, 2005 as per 
+the provisions of Maharashtra Irrigation (MI) Act, 1976. 
+
+
+ 
+- 21 - 
+ 
+3. In projects where delineation of the WUA area has been completed partially but 
+irrigation is required for the entire command area, in such cases the provisions under 
+MMISF Act 2005 are applicable to that area where all compliances under the Act have 
+been done. Whereas, in the remaining area water is to be supplied under the 
+provisions of Maharashtra Irrigation Act 1976. Register of Individual Water Users shall 
+be maintained as per Annexure 3 (1) (a). 
+4. Non-irrigation (Domestic & Industrial) entitlements are to be given for all projects, 
+even if they are not notified under MMISF Act, 2005. 
+5. Project Authority (Superintending Engineer for major and Executive Engineer for 
+medium and minor projects) shall accord approval of Applicable Entitlement after 
+following the procedure given in 4.4 above. (Quota for WUAs / Non WUA entities for 
+utilization during Kharif, Rabi and Hot Weather Seasons.) 
+6. As per provisions in Sec. 53 (j) of MMISF Act, 2005, before the commencement of 
+the season, concerned Engineers from Project Authority will convene a pre-season 
+meeting with officials of all WUAs and inform about Applicable Water Entitlement 
+(Quota) admissible to them, so that they can plan their rotation schedule.  
+7. The WUA has a right to check the calculations of the Applicable Entitlement and 
+may raise objections if any discrepancy is found. 
+8. The minutes of the pre-season meeting will be prepared and shared with both 
+parties.  
+9. After allocation of entitled quota the WUA have liberty to utilize the balance water 
+if any to the subsequent irrigation season with accounting for losses where ever 
+possible. 
+ 
+5.0 ENFORCEMENT of ENTITLEMENT through Measurement                   
+.       and Monitoring   
+5.1 Objective  
+ The function of regulation is carried out by the Authority in light of Section 11(o) of 
+the MWRRA Act (Amendments & Continuance) 2011, which reads as  
+"(o) to establish a system of enforcement of the Entitlements issued by the concerned 
+River Basin Agency to various Categories of Use and its regulation, through 
+measurement and monitoring, with a view to ensure that the actual use of water, both 
+in quantity and type of use, are in compliance with the Entitlements issued;". 
+(i) To establish a system of enforcement of the Entitlement  
+(ii) Regulation of Entitlement issued 
+(iii)   To establish a system for measurement and monitoring 
+To ensure the actual uses of water after their allocation to the WUA/non irrigation 
+use, RBAs shall monitor the Entitlements of Various categories according to provision 
+under        1) Revised Technical Manual for Determining, Regulating and Entering 
+water Entitlements in Irrigation projects of Maharashtra and 2) Revised Criteria for 
+Distribution of Entitlement for Domestic & Industrial water uses.  
+ 
+ 
+ 
+ 
+
+
+ 
+- 22 - 
+ 
+               As per this revised manual the function of monitoring is delegated to DIRD Pune by 
+MWRRA (Annexure – 15) and enforcement of entitlements will be done by MWRRA through 
+Chief Auditor, Water and Irrigation, WALMI, Chhatrapati Sambhajinagar (Annexure – 16). 
+ 
+5.3 Calibration and Flow Measurements:  
+Sufficient number of Measuring Devices of standard make shall be installed at strategic 
+locations such as head of minors, distributaries, branch and main canals from where 
+Entitlement is to be given to the WUAs. To maintain the accuracy of flow measurements, 
+the measuring devices installed at specific location has to be attended time to time by 
+calibration by adopting standard procedure. 
+ 
+Calibrations of measuring devices should be carried out at the beginning of the Rabi season. 
+The following table indicates the level of responsibility for calibration and cross checking of 
+flow measurements. In all cases, the date and time of calibration, results, corrective 
+measures/ adjustments done to MDs to obtain the rated discharge should be entered in the 
+gauge discharge table shown as Annexure 4. 
+ 
+Table 4. : Level of Responsibility for Cross Checking, Calibration and  
+Flow Measurements 
+Location of 
+Measuring 
+Device 
+Officer  
+Responsible for 
+Calibration and Cross 
+Checking of Flow  
+Remark 
+A) Major project  
+Head of main 
+canal  
+Superintending 
+Engineer (S E) 
+To be verified jointly by dam in-charge EE & 
+Management EE.   
+Off-take points of 
+distributary / 
+branch canal  
+Executive Engineer  
+(E E) 
+To be verified by the concerned 
+Management SDE / SDO / AE Gr.-I/ AAE.  
+10% or minimum 1 recording to be checked 
+by EE    
+Off-take points 
+on minor  
+SDE / SDO / AE Gr.-I / 
+AEE 
+To be verified by concerned Sectional 
+Engineer / AE Gr. II 
+10% or minimum 1 recording to be checked 
+by EE   
+B) Medium Project 
+Head of main 
+canal  
+EE 
+To be verified jointly by dam in-charge EE & 
+the Management EE 
+Off-take points of 
+distributary / 
+branch canal   
+SDE/ SDO / AE Gr. –I / 
+AEE 
+To be verified by concerned management 
+SDE / SDO / AE Gr. –I / AEE.  
+10% or minimum 1 recording to be checked 
+
+
+ 
+- 23 - 
+ 
+by EE  
+Off-take points of 
+minor  
+SDE / SDO / AE Gr. –I / 
+AEE 
+To be verified by concerned Sectional 
+Engineer / AE Gr. II 
+10% or minimum 1 recording to be checked 
+by EE   
+C) Minor Project  
+Head of main 
+canal 
+SDE / SDO / AE Gr. –I / 
+AEE 
+To be verified by SDE / SDO / AE Gr. –I / AEE.  
+10% or minimum 1 recording to be checked 
+by EE   
+Head of minor  
+SDE / SDO / AE Gr. –I / 
+AEE 
+To be verified by concerned Sectional 
+Engineer / AE Gr. II & WUA representative.  
+10% or minimum 1 calibration to be checked 
+by SDE / SDO / AE Gr. –I / AEE. 
+ 
+Note: The record of cross-check specified as above shall be maintained by Canal officer & 
+made available as and when requested.   
+Report of monitoring of calibration and cross checking of flow measurements by various 
+officers as per above table will be sent to CE for Major projects and to SE for Medium and 
+Minor projects. 
+ 
+6.0 MONITORING BULK WATER ENTITLEMENT: 
+ 
+6.1 Information to be furnished Before the Start of Season                         .               
+.     [Section 11 (k)] 
+ 
+RBA representative shall conduct pre-season project wise meeting well before start of the 
+season and furnish a copy of minutes of pre-season meeting to Authority in the Proforma 
+prescribed. Such meeting shall be conducted before start of Kharif / Rabi as well as HW 
+season. 
+RBA representative shall upload Annexure 3 (1), and Annexure 3(2) along with a copy of the 
+minutes of pre-season meeting, on WRD Portal. 
+ 
+6.2 Delegation of Powers to Directorate of Irrigation Research and           .    .     
+Development, (DIRD) Pune. 
+                     Directorate of Irrigation Research and Development (DIRD) Pune is already 
+collecting the relevant data of Water Users Associations in the State. Hence powers are 
+delegated to DIRD, Pune for Monitoring Bulk Water Entitlement vide Authorities 
+letter No./MWRRA/CR48/2019/Entitlement/344 dated. 06/06/2024. All concerned RBAs 
+shall provide the relevant data to DIRD, Pune. As Annexure – 15. 
+ 
+
+
+ 
+- 24 - 
+ 
+7.0 Development of State-Level Data-Base of Entitlement : 
+ 
+7.1 Legal Provision:  
+ 
+Section 11 (s) of the MWRRA Act, 2005 (modified from time to time) states that “to 
+develop the State Water Entitlement database that shall clearly record all Entitlements 
+issued for the use of water within the State, any transfers of Entitlements and a record 
+of deliveries and uses made as a result of those Entitlements;” 
+  
+7.2 State Water Informatics Centre (SWIC) 
+ 
+The State Government has taken a decision to establish the State Water Informatics 
+Centre (SWIC) vide G.R.No.MISC-2019/157.C.R.53/2019 data 09/10/2024.Hence, 
+Government has been asked to develop State Entitlement Data Base as a part of entire 
+State Water Information within SWIC vide MWRRA`s letter dated 28/02/2025. 
+ 
+7.3 Roles & Responsibilities RBA : 
+ 
+(i) The representative from RBA i.e. SE / EE shall ensure the uploading of all the data 
+on total quantity of water released and reached at Head/ Middle/ Tail sections of 
+WUA immediately after the each rotation during Kharif / Rabi / Hot Weather Season 
+cultivations as per the Annexures 5(1), 5(2) and 5(3) The remark of DIRD, Pune shall 
+also be obtained and uploaded at the end of each season for all WUA operating under 
+the project.        
+(ii) RBA representative shall also ensure the uploading of any correspondence or 
+corrections made by DIRD Pune in connection with the enforcement of rotation or 
+about standard format issued by them.     
+ 
+7.4 Information to be uploaded on the WRD Website at the End of the    
+.      Irrigation Year 
+ 
+(i) RBA representatives viz. SE / EE shall upload the Annexure 7 on WRD portal, 
+showing  project-wise information within 15 days after the last rotation of a particular 
+year.  
+(ii) The SE should upload the detailed report on Evaporation losses, Conveyance losses 
+from canal and outcome sedimentation survey at the end of water year for all the 
+Major and Medium Projects handled by him. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+- 25 - 
+ 
+8. Registers to be maintained      
+ 
+        Authority has evolved various proformas for monitoring the delivery of 
+entitlements to 
+     WUAs. Some registers as specified in the Table below are required to be 
+maintained  
+     by  WUA  and Field officers of RBA:  
+ 
+Table 5. : Registers to be maintained by RBA and WUA as per MMISF Act 2005 
+ 
+Title 
+Annexure No. 
+To be Maintained by 
+Sanctioned Water Use Entitlement for 
+Normal Year for WUAs  
+3 (1) 
+Both WUA and RBA 
+Sanctioned Water Use Entitlement for 
+Individual  Farmers 
+3 (1) (a)  
+RBA 
+Applicable Water Use Entitlement 
+WUA for storage of 15th Oct.   
+3 (2) 
+Both WUA and RBA 
+Field Book of Gauge Readings 
+4 
+Both WUA and RBA 
+Kharif  Water Use by WUA 
+5 (1) 
+Both WUA and RBA 
+Rabi Water Use by WUA 
+5 (2) 
+Both WUA and RBA 
+Hot Weather Water Use by WUA 
+5(3) 
+Both WUA and RBA 
+Water Use for Domestic Purpose. 
+6 (1) 
+Both PLA and RBA 
+Water Use for Industrial Purpose 
+6 (2) 
+Both PLA and RBA 
+Entitlement Actually Received and 
+Sanctioned to WUAs 
+7 
+RBA 
+Register of Wells Within 35 m from 
+Irrigation canal  
+Register of Wells In command area for  
+Non Irrigation   
+8 (a) 
+ 
+8 (b)  
+RBA 
+ 
+RBA 
+Bill of Water Charges for WUAs 
+9 
+RBA 
+Receipt of Water Charges for Volumetric 
+supply to WUA  
+10 
+RBA 
+ 
+ The project wise proforma (except Gauge Filed Book) will be got computerized by 
+the RBA officer maintained and preserved in the concerned division / circle office. 
+Copies of annexure may be furnished as per requirement.  
+
+
+ 
+- 26 - 
+ 
+ In addition, WUA & concerned RBA sub-division office / division office & circle office 
+shall compile and furnish details to Authority as per proforma prescribed and also 
+maintain such detailed information in connection with rotations for a particular 
+irrigation year. 
+ The project authority shall maintain a register of wells in the command area, 
+beneficiary-wise (Annexure 8 a & 8 b). WUAs shall promote use of groundwater to 
+meet the objective of keeping the groundwater table in its area of operation beyond 3 
+m from the ground level to avoid incidence of salinity and waterlogging.  
+ Care should be taken to see that the measuring device is not tampered with by any 
+miscreant nor any malpractice employed in its operation. Watch shall be kept both by 
+WUA and the project authority. If it is found that MD is tampered with, action shall be 
+taken as stipulated in Sections 60, 61 and 62 of the Maharashtra Management of 
+Irrigation System by Farmers (MMISF) Act XXIII of 2005. 
+ The Gauge Discharge Table shall be available with the measure, Canal Inspector (CI), 
+Sectional Officer (SO) and also with the concerned WUA.  
+ Daily readings shall be recorded in the time-bound manner in the “Gauge Field Book 
+of Water Use” of this Technical Manual as stipulated in Annexure 4.  
+ In addition to the above instructions incorporated in Annexue-3 of Rule 14 of the 
+MMISF Rules, 2006 shall also be scrupulously followed. (See Annexure – 11)   
+ 
+9.  Dispute Resolution  
+ 
+ Water entitlements are to be decided after the preseason meeting & a record of it 
+shall be maintained in Annexure – 12.  
+ The State Government shall authorize any competent officer or officers for each 
+River Basin Agency as Primary Dispute Resolution Officer (PDRO) to resolve disputes 
+with regard to the issuance or delivery of entitlements under the Act [(Section 22 (1)]. 
+Accordingly, the Government has appointed two Chief Engineers for Godavari – Upper 
+& Lower, two Chief Engineers for Vainganga – Nagpur & Amravati, and one Chief 
+Engineer for Krishna, Bhima, Tapi & West flowing river of Konkan each vide G.R No. 
+Misc./009/265/09/IM (P) dt. 25 Aug 2009 (Marathi).         
+ The PDRO shall follow such procedure as may be prescribed by the Authority while 
+hearing the dispute. However, since there are no Rules notified by the Government for 
+the MWRRA Act, PDROs shall follow a similar procedure as given in the MWRRA 
+(Conduct of Business) Regulations, 2013, till such Rules are notified.    
+ While resolving the dispute, the PDRO shall take into account the observations of 
+field officers noted down in the gauge register during rotation.  
+ Any person aggrieved by the order of the PDRO may, within 60 days from the date of 
+receipt of such order, prefer and appeal to the Authority. 
+ In the case of ambiguity in the meaning of some term/definitions used in this 
+manual, and provision of the act will prevail.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+- 27 - 
+ 
+10. Validity of the Criteria / Technical Manual :   
+ 
+This Criteria / Technical Manual is valid from June 2025 and will be valid for a period of 
+five years. Thus, the earlier Technical Manual-May 2015 shall stand superseded from 
+the issue of this document.  
+ 
+ 11. Financial Audit :  
+ 
+Every WUA and Non WUA Entities shall get its account audited annually in the manner 
+prescribed in Rule – 38 of MMISF, Rule 2006. For minor irrigation projects, the 
+managing committee of WUA shall appoint an experienced auditor for the purpose, 
+and for WUAs on major & medium projects, Chartered Accountants from a panel of 
+CA’s provided by the concerned Superintending Engineers for audit purposes.  
+ 
+12. Bulk Water Tariff  
+ 
+•      The project authority will levy tariffs for bulk volumetric supplies to irrigation and 
+water supply as per the existing tariff orders.  
+•      The WUA shall collect water charges from the beneficiaries as per section 27 of 
+the MMISF Act, 2005. 
+•      Annexure 9 is for Water Tariff Information of charges by RBA and paid by WUAs, 
+water charges billed by WUA to its members & collected, grants received by RBA to 
+WUA is required.   
+•      The Project Authority shall maintain data on water charges, billed and collected, 
+in the proforma at Annexure 10. 
+ 
+13. Annual Regional Entitlement Workshops: 
+ 
+       The Authority, Jointly with the WALMI / Any Selected University / concerned 
+Irrigation Development Corporation will organize Entitlement Workshops at the Six 
+Revenue Divisional Headquarters. The objective of such workshops shall be to take 
+feedback from both, Service Providers and Water User Associations about 
+implementation of this Technical Manual. Feedback taken in such workshops will help 
+in the improvement of the Technical Manual in the next review & revision. Sample 
+form of such feedback after workshops in 2010-11, is enclosed as Annexure – 13.       
+  
+14. Difficulties in Implementation:  
+ 
+In case of any difficulty in implementation of these Criteria, the DBWU / IBWU / WUA 
+/ RBA may approach the Authority with specific petition. The decision of the Authority 
+shall be final.    
+
+
+ 
+28 
+ 
+                                                                                                                                                                                                                                          ANNEXURE 1(Para 3.2) 
+Various Provisions at a glance as per the Act to be included in the 
+Criteria of the Entitlements in this Technical Manual 
+ 
+ 
+  Sec 11 (a)                   Sec 11 (g)              Sec 11 (h)            Sec 11 (i)               Sec 11 (k)             Sec 11 (o)             Sec 11 (s) 
+Distribution    Determination & Issuance   Modification    Water Trading        Monitoring         Enforcement        Data base  
+ 
+                                                  Technical                     Technical               Not Prepared              Technical                    Technical          Criteria not Required 
+Irrigation         Non-Irrigation       Manual                      Manual               Only for Waste                 Manual                      Manual                                     
+Technical              Criteria           May (2015)                May (2015)             Water Reuse              May (2015)                May (2015) 
+Manual              (Sept 2017)     
+(May 2015)  
+ 
+Para 4.2 (A)          Para 6.1/Table 1     Para 4.1,        Sec-11 (j) is               See report of                  Para 4.5                      Para 4.5              MWRRA/DIRD/IDCs 
+& 4.2 (B)               Para 7.1/ Table 2     to 4.4 with    also applicable       Committee under       Annexure 3 to 13      Powers may be       and WRD jointly to   
+                               Para 8.1 & 8.2      Annexure – 1                                     Chairperson as                                            delegated to Chief    develop mechanism  
+                                (Formulae)                   &                                                 Member (Eco)                                         Auditor, with detailed    of data base &      
+                                                                Annexure – 2                                                                                                      guidelines & format        entrust the    
+                                                                                                                                                                                              of reporting to the          responsibility on    
+                                                  Applicable entitlement    Sec. 11 (l) of          Will be dealt                                           Authority. What           specific agency       
+                                                  to consider Sec.11 (m)       Permanent             Separately                                    system of enforcement      commonly agreed   
+                                                     of water scarcity.              Transfer                                                                           Authority desires need      upon.  
+                                                                                                                                                                                                    to be given.  
+ 
+
+
+ 
+29 
+ 
+                                                                                         ANNEXURE  2 (Para 4.3 & 4.4) 
+FORMAT 
+              CHEKLIST OF ENTITLEMENT 
+Prescribed Unit Water Use Entitlement for flow irrigation for “Kharif Season” 
+in “Normal year” For Irrigation Year........... 
+Sr.No. 
+Description 
+Data 
+1 
+2 
+3 
+1 
+Name of Project 
+2 
+Location 
+i) Taluka 
+ii) District 
+3 
+Basin 
+4 
+Sub-Basin 
+5 
+Name of River/Nala 
+6 (a) Catchment Area (Sq.km.) 
+(b) Intercepted Catchment Area (Sq.km.) 
+(c) Free Catchment Area (Excluding the C.A of all U/s storages) (Sq.km.) 
+7 
+Type [Major/Medium/Minor/Minor(LS)] 
+8 
+Year of completion of Dam 
+9 
+Type of dam 
+10 
+Gross storage (Mm3) 
+11 
+Live storage (Mm3) 
+12 
+Dead storage (Mm3) 
+13 
+75% Dependable yield at site (Mm3) 
+14 
+50% Dependable yield at site (Mm3) 
+15 
+Top Bund / Dam Level (TBL) in “m” 
+16 
+Maximum Water Level (MWL) in “m” 
+17 
+Full Reservoir Level (FRL) in “m” 
+18 
+Spillway crest level in “m” 
+19 
+Minimum Draw Down Level (MDDL) in “m” 
+20 
+Maximum dam height (m) 
+21 
+Sill level of head regulator/s (m) 
+22 
+Length of Left Bank Canal [LBC in (km)]  
+23 
+Length of Right Bank Canal [RBC in (km)] 
+24 
+Capacity of LBC (m3/sec) 
+25 
+Capacity of RBC (m3/sec) 
+26 
+Gross Command Area (GCA) in ha 
+27 
+Culturable Command Area (CCA) in ha  
+28 
+Irrigable Command Area (ICA) in ha 
+ 
+29 
+Area under MI Act,1976 (Non delineated area) 
+Individual Farmers as per (M I Act, 1976) – Total (Nos) 
+Water Utilization in (Mm3)   
+Irrigated area in (ha)   
+30(a) Total number of Water User Associations (PLA + DLA +CLA) under the  
+
+
+ 
+30 
+ 
+Sr.No. Description 
+Data 
+ project. 
+(b) Total delineated area of the project for flow irrigation (ha) 
+(c) No. of WUAs under Entitlement (PLA + DLA +CLA) 
+(d) WUA-wise delineated area of the project  for flow irrigation (ha) 
+(e) Total number of members 
+  (f) WUA-wise  number of members. 
+31 
+Cropping intensity % as per project report 
+i) Kharif 
+ii) Two seasonal 
+iii) Rabi 
+iv) Hot weather 
+v) Perennial 
+32 
+Approved utilization (for irrigation) (Mm3) as per project report. 
+i) Kharif 
+ii) Two seasonal 
+iii) Rabi 
+iv) Hot weather 
+v) Perennial 
+33 
+Non-irrigation approved (Mm3) with breakup as per project report. 
+i) Drinking Water  
+ii) Industrial use  
+iii) Other uses  
+34 
+Non irrigation actual use (Mm3) 
+i) Domestic   
+ii) Industrial  
+iii) Other uses  
+35 
+Season wise evaporation loss (Mm3) 
+i) Kharif 
+ii) Fair weather 
+iii) Total annual 
+36 
+Post monsoon inflow (dry weather) (Mm3) 
+i) As per Project Report 
+ii) As per actual observation (Preferred) 
+37 
+Reduction in Live Storage due to siltation in reservoir (Mm3) 
+i) Actual as per survey 
+ii) Or as per formula (considering free catchment 6-c) [1.5-hectare meter 
+per 100 Sq.km. of catchment area per year]. 
+38 
+Other obligatory  commitment  if any. (Mm3) 
+i) Kharif 
+ii) Rabi 
+iii) Hot weather 
+39 
+Water availability @ canal head for Kharif. 
+i) Water utilization as per Project Report (Mm3). 
+
+
+ 
+31 
+ 
+Sr.No. Description 
+Data 
+ii) Evaporation loss 35 (i) + [35 (ii) or 35 (iii)] (Mm3). 
+iii) Deduction for siltation 37[(i) or (ii)] in Mm3 
+iv) Deduction for non-irrigation use [34 (i + ii + iii)] in Mm3 
+v) Deduction for irrigation use (excluding Kharif) [32 (ii+ iii+ iv+ v)] (Mm3). 
+vi) Deduction for any other commitment [38 (i) + (ii) + (iii)] in (Mm3). 
+vii) Water available @ canal head before reservoir lift [39 (i) – 
+39(ii+iii+iv+v+vi)] Mm3 
+40 
+Deductions for Reservoir / Canal Lift 
+          i) Reservoir lifts 
+         ii) Case (A) where canal takes off directly from the reservoir. 
+ a) 
+Flow lifts 
+i) Maximum permissible area at 6% of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 3.6% of water available at 
+canal 
+head (Mm3) i.e. [39 (vii)] 
+iv) Actual water allowance for sanctioned area = 
+=(ii / i)*0.036* water @ canal head [39(vii)] in (Mm3) 
+b) 
+Pressurized lifts (Drip/Sprinkler) 
+i) Maximum permissible area at 14% of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 5.65% of water available @ 
+canal head [39(vii)] in (Mm3) 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.0565* water @ canal head [39(vii)] in (Mm3) 
+c) 
+Canal lift (Outside command) 
+i) Maximum permissible at 10% of (CCA-perennial area) (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance @ 7% of water available at 
+canal 
+head i.e. [39(vii)] in (Mm3) 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.07* water @ canal head [39(vii)] in (Mm3) 
+41 
+Case (B) where canal takes off from the D/s of pick up weir. 
+a) 
+Lift from dam storage. 
+i) Maximum permissible area at 1% of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 0.6% of water available at 
+canal 
+head [39(vii)] in (Mm3) 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.006* water @ canal head [39(vii)] in (Mm3) 
+b) 
+Pressurized lift (Drip/Sprinkler) 
+i) Maximum permissible area at 14% of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 5.65% of water available at 
+canal head [39(vii)] in (Mm3) 
+
+
+ 
+32 
+ 
+Sr.No. Description 
+Data 
+iv) 
+Actual water allowance for sanctioned area 
+=(ii / i)*0.0565* water @ canal head [39(vii)] in (Mm3) 
+c) Lift on river portion between dam to pick up weir. 
+i) Maximum permissible area at 5% of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 3% of water available at 
+canal 
+head [39(vii)] in (Mm3) 
+    iv) 
+Actual water allowance for sanctioned area 
+=(ii / i)*0.03* water @ canal head [39(vii)] in (Mm3) 
+        d) 
+Deduction for transit loss in the river portion in fair weather. 
+= 10% of water @ canal head. 
+e) 
+Deduction of water quantity for non-irrigation use in between the 
+river portion (between dam to pick up weir) 
+f) 
+Canal Lift ( Outside command ) 
+i) Maximum permissible area at 10% of [CCA - Perennial area] (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 7% of water available at 
+canal 
+head [39(vii)] in (Mm3) 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.07* water @ canal head [39 (vii)] in (Mm3) 
+42 
+Net water available at canal head in (Mm3) 
+Case A [39 (vii) - 40 (a (iv) + b (iv) + c (iv)]…..or 
+Case B [39 (vii) - 41 (a (iv) + b (iv) + c (iv) + d + e + f (iv)] 
+43 
+Net water available at canal head considering canal losses 
+(Item No.42 * conveyance efficiency #) (Mm3) 
+44 
+Net Area i.e. [30 (b)] $ (ha) 
+45 
+Prescribed unit water use entitlement for Kharif (43/44) (Mm3/ha) 
+i.e. cum / ha 
+Delta (cm) 
+# 
+(1) Conveyance efficiency of 0.80 is assumed for minor tanks, 0.80*0.80 
+(i.e. 0.64) for medium projects and 0.80*0.80*0.80 (i.e. 0.512) for major 
+projects. 
+(2) The efficiency be taken as per Table 4 of this Technical Manual  
+(3) In case actual observed data for conveyance efficiency is available, the 
+observed data be used provided it is duly approved by competent 
+Authority. [WRD in case of Major Projects & from concerned Chief 
+Engineer in respect of other category projects.]  
+$ 
+Net Area is the delineated area of the project (in case the entire CCA is 
+delineated). If the entire CCA is not yet delineated, the CCA be taken as Net 
+area. The Net area is solely flow irrigation area (i.e. exclusive of the lift area). 
+NB:- 
+6 (b) Intercepted Catchment Area is that part of the catchment area which 
+drains into upstream storages / weirs of the project under consideration. 
+ 
+ 
+
+
+ 
+33 
+ 
+                                                                              ANNEXURE 3 (Para 4.3 & 4.4) 
+FORMAT 
+CHECKLIST OF ENTITLEMENT 
+Prescribed Unit Water Use Entitlement for flow irrigation for “Rabi season”  
+in “Normal Year” For Irrigation Year........... 
+Sr. No. 
+Description 
+Data 
+1 
+Name of Project 
+2 
+Location 
+i) Taluka 
+ii) District 
+3 
+Basin 
+4 
+Sub- Basin 
+5 
+Name of River / Nalla 
+6 (a) Catchment Area ( Sq. km ) 
+(b) Intercepted Catchment Area (sq.km.) 
+(c) Free Catchment area (excluding the C.A. of all U/s storages) (sq.km.) 
+7 
+Type [Major/Medium/Minor/Minor(LS)] 
+8 
+Year of Completion of Dam 
+9 
+Type of dam 
+10 
+Gross Storage (Mm3) 
+11 
+Live Storage (Mm3) 
+12 
+Dead Storage (Mm3) 
+13 
+75% Dependable yield at site (Mm3) 
+14 
+50% Dependable yield at site (Mm3) 
+15 
+Top Bund / Dam Level (TBL) in “m” 
+16 
+Maximum Water Level (MWL) in “m” 
+17 
+Full Reservoir Level (FRL) in “m” 
+18 
+Spillway Crest Level (m) 
+19 
+Minimum Draw Down Level (MDDL) in “m” 
+20 
+Maximum Dam height (m) 
+21 
+Sill Level of Head Regulator/s (m ) 
+22 
+Length of Left Bank Canal [LBC in (km)]  
+23 
+Length of Right Bank Canal [RBC in (km)] 
+24 
+Capacity of LBC (m3 / sec) 
+25 
+Capacity of RBC (m3 / sec) 
+26 
+Gross Command Area (GCA) in ha 
+27 
+Culturable Command Area (CCA) in ha  
+28 
+Irrigable Command Area (ICA) in ha 
+ 
+29 
+Area under MI Act, 1976 (Non delineated  area) 
+Individual Farmers as per (M I Act, 1976) – Total Nos 
+Water Utilization in (Mm3) 
+Irrigated area in (ha) 
+30(a) Total number of Water User Associations (WUA) (PLA + DLA +.CLA) 
+under the project.  
+(b) Total delineated area of the project for flow irrigation (ha) 
+
+
+ 
+34 
+ 
+Sr. No. Description 
+Data 
+(c) No. of WUAs under Entitlement (PLA + DLA + CLA) 
+         (d) 
+WUA-wise delineated area of the project for flow irrigation (ha) 
+ 
+        (e)  Total number of members 
+ 
+(f) WUA- wise number of members. 
+31 Cropping intensity % as per project report 
+i) Kharif 
+ii) 
+Two Seasonal 
+iii) Rabi 
+iv) Hot Weather 
+v) Perennial 
+32 Approved utilization (for irrigation) (Mm3) as per Project Report 
+i) Kharif 
+     ii) 
+Two Seasonal 
+iii) Rabi 
+iv) Hot Weather 
+v) Perennial 
+33 Non-Irrigation approved (Mm3) with breakup as per Project Report. 
+i) Drinking Water  
+     ii) 
+Industrial use  
+iii) Other uses  
+34 Non Irrigation Actual (Mm3) 
+i) Drinking Water  
+     ii) 
+Industrial use  
+iii) Other uses  
+35 Season wise Evaporation Loss (Mm3) 
+i) Kharif 
+      ii) Fair Weather 
+iii) Total Annual 
+36 Post monsoon inflow ( dry weather) (Mm3) 
+i) As per Project Report 
+     ii) 
+As per actual observation  
+37 Reduction in Live Storage due to Siltation in Reservoir (Mm3) 
+i) Actual as per Survey 
+     ii) 
+Or as per formula (considering free catchment 6c) [1.5-hectare meter 
+per 
+100 sq.km. of catchment area per year) 
+38 Other Obligatory commitment if any. 
+          i) Kharif 
+     ii) 
+Rabi 
+iii) Hot weather 
+39 Water availability @canal head. 
+i) Water utilization as per project report (Mm3) 
+ii) Deduct water utilization for use in Kharif Mm3 [32 (i)+34 (i)+35 (i)+     
+38 (i)] 
+
+
+ 
+35 
+ 
+Sr. No. 
+Description 
+Data 
+iii) Water available at the beginning of Rabi [39 (i) – 39 (ii)] (Mm3) 
+ 
+40 Deductions to get water available at the canal head.   
+ 
+i)  Deduct [34 (ii)] as per for evaporation loss (Mm3) 
+ 
+ii) Deduction for siltation [37 (i) or (ii)] (Mm3)  
+ 
+iii) Deduction for fair weather non-irrigation use [34 (ii)+34 (iii)] (Mm3) 
+iv) Deduction for any other commitment [38 (ii) + (iii)] (Mm3) 
+v) Water available at canal head before reservoir lift [39 (iii)+36 (ii) -40 (i) 
++(ii)+(iii)+(iv)] 
+41 
+Deductions for Reservoir Lift 
+Reservoir Lift 
+Case (A) Where canal takes off directly from the reservoir 
+(a) 
+Flow Lift 
+i) Maximum permissible area at 6 % of CCA (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance at 3.6 % of water available at 
+the 
+canal head (Mm3) i.e. [40 (v)] 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.036* water @ canal head [40 (v)] in (Mm3) 
+(b) 
+Pressurized Lift (Drip/Sprinkler) 
+i) Maximum permissible area at 14 % of CCA (ha) 
+ii) Actual sanctioned area ( ha) 
+iii) Maximum allowable water allowance at 5.65 % of water available @ 
+the 
+canal head [40 (v)] (Mm3) 
+iv) Actual water allowance for sanctioned area 
+=(ii / i)*0.0565* water at canal head [40 (v)] in (Mm3) 
+(c) 
+Canal Lift (Outside command) 
+i) Maximum permissible at 10 % of (CCA -perennial area) (ha) 
+ii) Actual sanctioned area ( ha) 
+iii) Maximum allowable water allowance @ 7 % of water available at 
+canal 
+head [40 (v)] (Mm3) 
+iv) Actual water allowance for sanctioned area 
+= (ii / i)*0.0 7* water @ canal head [40 (v)] in (Mm3) 
+42 
+Case (B) Where Canal takes off from the D/S of pick up weir 
+(a) 
+Lift from dam storage 
+i) Maximum permissible area at 1 % of CCA (ha) 
+ii) Actual sanctioned area ( ha) 
+iii) Maximum allowable water allowance at 0.6 % of water available at 
+the canal head [40 (v)] (Mm3) 
+iv) Actual water allowance for sanctioned area 
+= (ii / i)*0.006* water at canal head in (Mm3) 
+(b) 
+Pressurized Lift (Drip/Sprinkler) 
+i) Maximum permissible area at 14 % of CCA (ha) 
+ii) Actual sanctioned area ( ha) 
+
+
+ 
+36 
+ 
+Sr. No. 
+Description 
+Data 
+iii) 
+Maximum allowable water allowance at 5.65 % of water available @ 
+the canal head [40 (v)] (Mm3) 
+ 
+iv) Actual water allowance = (ii / i)* 0.0565* water @ canal head [40(v)] 
+in (Mm3) 
+ 
+c) Lift on river portion between Dam to pick up weir  
+ 
+i) Maximum permissible area at 5% of CCA (ha)  
+ 
+ii) Actual sanctioned area (ha)  
+ 
+iii) Maximum allowable water allowance at 3% of water available @ the 
+canal head [39(v)] (Mm3) 
+iv) Actual water allowance 
+= (ii / i)*0.03* water @ canal head [40 (v)] in (Mm3) 
+(d) 
+Deduction for transit loss in the river portion in fair weather 
+= 10% of water @canal head 
+(e) 
+Deduction of water quantity for non-irrigation use in between the 
+river portion (between dam to pick up weir) 
+(f) 
+Canal Lift (Outside command) 
+i) Maximum permissible at 10 % of (CCA -perennial area) (ha) 
+ii) Actual sanctioned area (ha) 
+iii) Maximum allowable water allowance @7% of water available at canal 
+head [40 (v)] (Mm3) 
+iv) Actual water allowance for sanctioned area 
+= (ii / i)*0.07* water @ canal head [40 (v)] in (Mm3) 
+43 
+Net water available at canal head (Mm3) 
+Case A [40 (v) - 41 a (iv) + b (iv) +c (iv)] …..or 
+Case B [40 (v) - 42 a (iv) + b (iv) + c (iv) + d + e + f (iv)] 
+44 
+Net water available at canal head considering canal losses 
+(Item No.43 * conveyance efficiency #) in (Mm3). 
+45 
+Share of water for Hot Weather irrigation as per Project Report (Mm3) 
+46 
+Water available for Rabi flow irrigation (44 - 45) 
+47 
+Net Area i.e. [30 (b)] $ (ha) 
+48 
+Prescribed unit water use entitlement for Rabi (46/47) (Mm3/ha) 
+i.e. cum / ha 
+Delta (cm) 
+49 
+Prescribed unit water use entitlement for HW (45/47) (Mm3/ha)  
+i.e. cum / ha 
+Delta (cm) 
+# 
+(1) Conveyance efficiency of 0.80 is assumed for minor tanks, 0.80*0.80 
+(i.e. 0.64) for medium projects and 0.80*0.80*0.80 (i.e. 0.512) for major 
+projects. 
+(2) The efficiency be taken as per Table 4 of this Technical Manual 
+(3) In case actual observed data for conveyance efficiency is available, 
+the observed data be used provided it is duly approved by competent 
+Authority. [WRD in case of Major Projects & from concerned Chief 
+Engineer in respect of other category projects.] 
+
+
+ 
+37 
+ 
+$ 
+Net Area is the delineated area of the project (in case the entire CCA is 
+delineated). If the entire CCA is not yet delineated, the CCA be taken as Net 
+area. The Net area is solely flow irrigation area (i.e. exclusive of the lift area). 
+ 
+If the water planning of the project, apportions water between Rabi and Hot 
+Weather seasons, then the entitlement for the Hot Weather season is to be 
+computed in proportion to the apportionment. 
+NB:- 
+6 (b) Intercepted Catchment Area is that part of the catchment area which 
+drains 
+into upstream storages / weirs of the project under consideration. 
+ 
+ 
+ 
+
+
+ 
+38 
+ 
+                                                                                                                     ANNEXURE 3(1) [PARA 6.1] 
+REGISTER FOR SANCTIONED WATER USE ENTITLEMENT FOR A NORMAL YEAR 
+ 
+ 
+Name of Project :                                                             
+Tal.:                                                                      Dist.:  
+ 
+ 
+Name of Irrigation Division :   
+ 
+Irrigation Year: - 
+For Irrigation Use 
+ 
+Sr. 
+No 
+Name & 
+Address 
+of WUA 
+Registration 
+No. & Date 
+Category 
+of WUA 
+flow/lift 
+combined 
+Minor/ 
+Distributary 
+No. 
+Total 
+area 
+Delin
+eate
+d  
+(ha) 
+No. of 
+Beneficia 
+rise 
+No.& Name of 
+villages 
+benefitted 
+Normal 
+Sanctioned 
+water use 
+entitlement 
+for Kharif 
+(Tcum) 
+Normal 
+Sanctioned 
+water use 
+entitlement 
+for Rabi 
+(Tcum) 
+Normal 
+Sanctioned 
+water use 
+entitlement 
+for Hw 
+(Tcum) 
+Total 
+entitlement 
+(Tcum) 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+*Note: Entitlement shown in columns 9 & 10, 11 & 12 shall be 
+for Designed Live Storage in Reservoir 
+            full condition.                                                                                                                                                                                                     
+                                                                                                         
+                                                                                                         Signature of Canal Officer 
+ 
+                                                                                                             (Name & Designation)     
+ 
+
+
+ 
+39 
+ 
+                                                                                                                                                         ANNEXURE 3(1) (A) [PARA 4.5 (3)] 
+REGISTER FOR SANCTIONED WATER USE ENTITLEMENT FOR A NORMAL YEAR OF INDIVIDUAL WATER USERS 
+ 
+Name of Project :                                                             
+Tal.:                                                                      Dist.:  
+ 
+ 
+Name of Irrigation Division :   
+ 
+Irrigation Year: - 
+For Irrigation Use 
+ 
+ 
+ 
+Sr.No 
+Name of 
+Individual 
+Farmer 
+Minor/ 
+Distributary 
+No. 
+Total 
+area 
+CCA 
+(ha) 
+Total Nos. 
+of  
+(Individual 
+Farmer) 
+No. & 
+Name of 
+villages 
+benefitted 
+Water Use 
+entitlement 
+for Kharif 
+(Tcum) 
+Water Use 
+Entitlement 
+for Rabi 
+(Tcum) 
+Water Use 
+Entitlement 
+for HW 
+(Tcum) 
+Total 
+Water 
+Use 
+Area 
+Irrigated 
+Remarks 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                                                                                                                                                                           
+                                                                                                      
+ 
+ 
+ 
+                                                                                                         Signature of Canal Officer 
+ 
+                                                                                                             (Name & Designation)     
+
+
+ 
+40 
+ 
+                                                                                                                                          ANNEXURE 3(2) [ PARA 6.1] 
+REGISTER FOR APPLICABLE WATER ENTITLEMENT 
+ 
+ 
+Name of Project :                                                             
+Tal.:                                                                   Dist.:                                                       
+  
+Name of Irrigation Division :   
+ 
+Irrigation Year: - 
+For Irrigation Use 
+ 
+Sr. 
+No. 
+Name 
+& 
+Address of 
+WUA 
+Registration 
+No.& Date 
+Category 
+of WUA 
+flow/lift 
+combined 
+Minor/ 
+Distributary 
+No. 
+Total 
+area 
+Deli
+neat
+ed 
+(ha) 
+No. of 
+Beneficiaries 
+No.& Name of 
+villages 
+benefitted 
+Applicable 
+water 
+entitlement 
+for Kharif 
+(Tcum) 
+Applicable 
+water 
+entitlement 
+for Rabi 
+(Tcum) 
+Applicable 
+water 
+entitlement 
+for HW 
+(Tcum) 
+Applicable 
+total 
+entitlement 
+(Tcum) 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+Note: Applicable Entitlement shown in column 9, 10, 11 
+&12 shall be  for the reservoir storage condition as on start 
+of the irrigation season. 
+ 
+                                                                                                         Signature of Canal Officer 
+ 
+                                                                                                             (Name & Designation)     
+ 
+
+
+ 
+41 
+ 
+                                                                                                                            ANNEXURE 4 [ PARA 8 ]                                  
+                                                                                      GAUGE FIELD BOOK OF WATER USE                                                             
+Name of Project :                                                             
+Tal. :                                                           Dist. :                         
+  
+Name of Irrigation Division :  
+ 
+Irrigation Year :  
+ 
+For Irrigation Use 
+Season : Kharif / Rabi / Hot Weather 
+TYPE AND REGISTRATION NO. OF WUA :                                                                
+Location 
+of 
+Gauge 
+Rotation Days 
+Total Qty. of 
+water 
+supplied 
+during 
+rotation in 
+Tcum 
+Signature of 
+authorized 
+representative 
+of WUA 
+Signature of 
+Department’s 
+authorized 
+representative 
+(with 
+designation) 
+Remarks 
+No. of Rotation 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+Rotation Date 
+Gauge reading timing 
+@ 8.00 hours 
+@ 17.00 hours 
+Average Gauge 
+Qty. supplied per day 
+(Tcum) 
+Q1 
+Q2 
+Q3 
+Q4 
+Q5 
+Q6 
+Q7 
+Q8 
+Q9 
+Q10 
+Q 
+Tcum = Thousand Cubic meter 
+Enclosure: - Gauge vs Discharge Table with the type of measuring device 
+ 
+Note: (1) When and by whom the calibration is carried out? …………………………………………… (2) When and by whom crosschecking of flow  
+measurements is carried out? ………………………………..                                                                                                                                         Signature of Canal Officer 
+ 
+                                                                                                             (Name & Designation)     
+                                                                                                                                               
+
+
+ 
+42 
+ 
+                                                                                                                              ANNEXURE 5 (1) [ PARA 7.3 ] 
+SEASON WISE (KHARIF) WATER USE OF WUA FOR THE YEAR 
+                                                                                      (AT HEAD / MIDDLE & TAIL)) 
+ 
+     
+Note: 1) Figure shown in column (3) will depend on actual reservoir storage available for Rabi season  Which will be decided by the Project 
+Authority.                                                                                                                                                                                      Signature of canal Officer   
+                                                                                                                                                                                                            (Name & Designation)                                     
+Name of Project:                                                                 Tal. 
+            Dist. :                                                              
+Name of Irrigation Division :  
+                                                         (For Kharif) 
+Season 
+Applicable 
+water 
+Entitlement 
+(Tcum) 
+Rotation Details 
+Remarks of Project 
+Authority or its 
+representative 
+Actual dates of rotations 
+Actual volume 
+supplied rotation 
+wise (Tcum) 
+Cumulative 
+volume (Tcum) 
+Date of visit  
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+ 
+Tail 
+  
+No. 
+Rotation Date 
+From 
+To 
+1 
+2 
+3 
+Middle  
+1 
+2 
+3 
+Head 
+1 
+2 
+3 
+
+
+ 
+43 
+ 
+                                                                                                                                ANNEXURE 5 (2) [ PARA 7.3 ] 
+                                        SEASON WISE (RABI) WATER USE OF WUA FOR THE YEAR 
+                                                             (AT HEAD /MIDDLE &TAIL) 
+ 
+                                                                  
+Note: 1) Figure shown in column (3) will depend on actual reservoir storage available for Rabi season                                             Signature of Canal Officer  
+ 
+Which will be decided by the Project Authority.                                                                                                                                           (Name & Designation)  
+Name of Project:                                                             Tal. :                                                                       
+   Dist. : 
+Name of Irrigation Division :  
+                                                         (For Rabi) 
+Season 
+Applicable 
+water 
+Entitlement 
+(Tcum) 
+Rotation Details 
+Remarks of Project 
+Authority or its 
+representative 
+Actual dates of rotations 
+Actual volume 
+supplied rotation 
+wise (Tcum) 
+Cumulative 
+volume (Tcum) 
+Date of visit  
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+ 
+Tail 
+  
+No. 
+Rotation Date 
+From 
+To 
+1 
+2 
+3
+Middle  
+1 
+2 
+3 
+Head 
+1 
+2 
+3 
+
+
+ 
+44 
+ 
+                                                                                                                                                                      ANNEXURE 5 (3) [ PARA 7.3] 
+                    SEASON WISE (HOT WEATHER) WATER USE OF WUA FOR THE YEAR 
+               [(KHARIF / RABI & HOT WEATHER) AT HEAD /MIDDLE &TAIL] 
+ 
+                                                 
+Note: 1) Figure shown in column (3) will depend on actual reservoir storage available for Rabi season                                              Signature of Canal Officer  
+Which will be decided by the Project Authority.                                                                                                                                           (Name & Designation)  
+Name of Project:                                                       Tal. :                                                                            
+ Dist.: 
+Name of Irrigation Division :  
+                                            (For Hot Weather) 
+Season 
+Applicable 
+water 
+Entitlement 
+(Tcum) 
+Rotation Details 
+Remarks of Project 
+Authority or its 
+representative 
+Actual dates of rotations 
+Actual volume 
+supplied rotation 
+wise (Tcum) 
+Cumulative 
+volume (Tcum) 
+Date of visit  
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+ 
+Tail 
+  
+No. 
+Rotation Date 
+From 
+To 
+1 
+2 
+3 
+Middle  
+1 
+2 
+3 
+Head 
+1 
+2 
+3 
+
+
+ 
+45 
+ 
+                                                                                                                                 ANNEXURE 6(1) [PARA 4.4.4] 
+                                                           REGISTER FOR ENTITLEMENT AND ITS USE FOR DOMESTIC USE 
+                                                                                                                                                                                                           
+Name of Project :                                                             
+Tal.                                                                       Dist.:  
+ 
+ 
+Name of Irrigation Division :   
+ 
+Name of water use Entity: 
+Utility located @ 
+ 
+Entitlement Register No.  
+ 
+Sr.
+No. 
+Name and address of 
+Water Supply Entity 
+with Registration 
+Number & date 
+Category of 
+Entity** 
+Pop
+ulat
+ion 
+Total Water Demand & Purpose (Tcum) 
+Water lifting 
+point*** 
+Sanctioned Water 
+use Entitlement 
+(Tcum) 
+Actual utilization of the 
+Entitlement 
+Domestic  
+Commercial  Industrial 
+Total 
+ 
+Mld 
+Tcum/  
+Year 
+1 
+2 
+3 
+4 
+5(a) 
+5(b) 
+5(c) 5(d) 
+6 
+7 
+8(a) 
+8(b) 
+ 
+** = Category of water use entity Municipal Corporation, Municipal Council, 
+Regional/Rural Water Supply Scheme, Village Water Supply Scheme, City/ 
+Taluka/ Village/ Grampanchayat (Group) 
+*** = 1) Directly from WRD storage. 2) From river below storage by lift. 
+3) From canal, a) having appropriate storage facility. b) Without storage 
+facility. 4) Storage owned by the user. 
+                    Tcum = Thousand cubic meter 
+   Mld = Million liters per day     
+ 
+ 
+Signature of Canal Officer  
+ 
+(Name & Designation)  
+ 
+
+
+ 
+46 
+ 
+ 
+                                                                                                              ANNEXURE 6(2) [PARA 4.4.4] 
+REGISTER FOR ENTITLEMENT AND ITS USE  FOR INDUSTRIAL USE 
+                                                                     Project: .                                       
+Tal : 
+                                                   Dist :                                                   
+Name of Irrigation Division :   
+ 
+Name of water use Entity: 
+ 
+Entitlement Register No.  
+ 
+                                                                                     For the Year:  
+ 
+Sr. 
+No. 
+Name and address of 
+Industrial Entity with 
+Registration number & 
+date 
+Category of 
+Entity(+) 
+Sanctioned water use Entitlement 
+Tcum/  Year 
+Actual utilization of the Entitlement Tcum/  Year 
+ 
+Industrial 
+Domestic 
+Industrial 
+Domestic 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tcum = Thousand Cubic Meter       MLD = Million Liters per day      Enclosure : Monthly Abstract     
+ 
+Signature of Canal Officer  
+ 
+(Name & Designation)  
+ 
+
+
+ 
+47 
+ 
+                                                                                                                                                                                                          ANNEXURE 7 [PARA 7.4] 
+            ABSTRACT SHOWING PERCENTAGE OF ENTITLEMENT ACTUALLY RECEIVED                       
+V/S SANCTIONED TO WUA  FOR  THE    IRRIGATION YEAR 
+Name  of  Project:                                              Tal : 
+Dist. :  
+Name of Irrigation Division :   
+ 
+Sr. 
+No. 
+WUA 
+in Project 
+ 
+No. of 
+WUAs 
+Corresponding 
+Delineated Area 
+(ha) 
+Applicable 
+Water 
+Entitlement 
+(Tcum) 
+Actual 
+entitlement 
+received 
+(Tcum) 
+Percentage 
+Area irrigated 
+during the 
+season (ha) 
+No. of farmers 
+taken up irrigation 
+during the season 
+Remarks 
+1 
+2 
+3 
+3a 
+4 
+5 
+6 
+7 
+8 
+9 
+Kharif 
+Rabi 
+Hot Weather 
+Kharif 
+Rabi 
+Hot Weather 
+Kharif 
+Rabi 
+Hot Weather 
+Kharif 
+Rabi 
+Hot Weather 
+Kharif 
+Rabi 
+Hot Weather 
+Head reach 
+Middle reach 
+Tail reach 
+TCum = Thousand cubic meter 
+WUA = Water User Association                                                                                                                          
+Signature of Canal Officer  
+(Name & Designation)  
+
+
+ 
+48 
+ 
+ 
+                                                                                                                                                                          ANNEXURE 8 (A) [Para 8] 
+REGISTER OF IRRIGATION WELLS LOCATED WITHIN 35M FROM THE CANAL 
+                                                                                                                                                         
+Name of Irrigation Project 
+                              Tal : 
+ 
+ 
+Name of Irrigation Division :   
+                   Dist.: 
+ 
+Area under Crops on Well  
+Village: 
+  
+Area 
+ha                           Branch No./Distributary No./Minor No.  
+ 
+Year   
+ 
+Sr. 
+No. 
+Outle
+t No. 
+Name 
+of 
+benefici
+aries 
+Surve
+y No. 
+Gu
+t 
+No
+. 
+No. 
+of 
+wells 
+Cash crop area on 
+well 
+Remarks 
+Suga
+r 
+cane 
+Banan
+a 
+Grape Pome
+grana
+te 
+(Dalim
+b) 
+Plum
+/ 
+Berr
+y 
+(Bor) 
+Other
+s 
+Total 
+Cereal
+s 
+Grand 
+Total 
+1 
+2 
+3 
+4 
+5 
+6 
+7(a) 
+7(b) 
+7(c) 
+7(d) 
+7(e) 
+7(f) 
+7(g) 
+7(h) 
+7(i) 
+8 
+                                                          
+Signature of Canal Officer  
+(Name & Designation)  
+ 
+
+
+ 
+49 
+ 
+                                                                    
+                                                                                                                                     ANNEXURE 8 (B) [PARA 8] 
+REGISTER OF WELLS, TO BE USED FOR NON-IRRIGATION PURPOSE WITHIN CANAL COMMAND AREA. 
+                                                                                                                                                        
+Name of Project 
+                      Tal : 
+ 
+ 
+ 
+Name of Irrigation Division :   
+Dist. : 
+Area under Crops on Well  
+Village: 
+  
+Area 
+ha                           Branch No./Distributary No./Minor No.  
+ 
+Year   
+ 
+ 
+Sr. 
+No. 
+Outlet No. 
+Name of 
+beneficiaries Survey No. 
+Purpose 
+Total 
+Remarks 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+Domestic  
+Industrial  
+                                                                                
+ 
+ 
+Signature of Canal Officer  
+ 
+(Name & Designation)  
+ 
+
+
+ 
+50 
+ 
+                                                                                                                                 ANNEXURE 9  [ PARA 13 ] 
+                                                              VOLUMETRIC SUPPLY TO WATER USERS  
+                                                     ASSOCIATION  BILL OF WATER CHARGES 
+Irrigation Division:   
+         Name of Project: :  
+                        Tal.                               Dist.  
+Irrigation Sub-Division :   
+ 
+Irrigation Section :   
+ 
+Bill No. :   
+ 
+Bill Date:   
+ 
+ 
+Water User’s 
+Association 
+Season 
+Year 
+Entitlement (Tcum) 
+Water 
+Rate 
+(Rs./ 
+Tcum) 
+Water 
+charges 
+(Rs.) 
+6 * 7 
+Local Cess 
+(Rs.) 
+20% of 8 
+Penalty 
+(**) 
+(If any) 
+Current Bill 
+(Rs). 8+9+10 
+Previous 
+dues (Rs.) 
+Total Bill 
+(Rs.) 
+11+12 
+Regis
+ter 
+No. 
+Name 
+Applicable* 
+Used 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+13 
+NOTE. - 
+1) Season wise Dew dates for payment of bill: (Kharif 1 Feb.), (Rabi 15 May), (Hot Weather 15 Oct.) 
+2) Penalty / year shall be levied for late payment as per the prevailing rate structure. 
+*In case of Hot Weather Season, Applicable entitlement shall be inclusive of water allowed to carry over to Hot Weather (conditions apply). 
+** Penalty is imposed on Water User’s Association for violation of Maharashtra Management of Farmers Irrigation Systems Act, 2005 and rules 
+thereof as per details specified below. 
+ 
+Sr. No. 
+Offence / Irregularity 
+Section of the Act 
+Rule No. 
+Penalty Amount (Rs.) 
+Total 
+Signature of Canal Officer  
+(Name & Designation)  
+ 
+
+
+ 
+51 
+ 
+                                                                                                                                        ANNEXURE 10 [ PARA13 ] 
+                                                           VOLUMETRIC SUPPLY TO WATER USERS 
+                                                        ASSOCIATION  RECEIPT OF WATER CHARGES 
+Irrigation Division:   
+ 
+   Name of Project: :  
+Tal :                 Dist.    
+Irrigation Sub-Division :   
+ 
+Irrigation Section :   
+ 
+Bill No. : 
+Payment Date: 
+(Intime / Late) 
+Receipt No.: 
+Receipt Date:   
+ 
+ 
+Water User’s 
+Association 
+Details of Bill 
+Details of Amount paid 
+Water 
+charges 
+(Rs.) 
+Local 
+Cess 
+Penalty 
+(Rs.) 
+Current     
+bill (3+4+5) 
+Previous 
+dues 
+(Rs.) 
+Total 
+Bill 
+Amt. 
+(Rs.) 
+(6+7) 
+Penalty (Rs.) 
+Grand 
+Total bill 
+(Rs.) 
+Net 
+Amount 
+Paid 
+(Rs.) 
+Balance 
+(Rs.) 
+Regis
+ter 
+No. 
+Name 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+10 
+11 
+12 
+13 
+NOTE. - IF AMOUNT PAID IS LESS THAN THE REVISED BILL AMOUNT, MENTION / HIGHLIGHT ONE OF THE REMARKS GIVEN BELOW: 
+1) Water User’s Association agrees to pay the complete bill in principle but paid in part because of certain difficulties mentioned in its application. 
+2)  Water User’s Association does not agree to pay Rs.   
+towards  
+for reason 1 ----------------------------------------, 2---
+---------------- 
+  
+, 3  
+  
+(also vide application) 
+                                                          
+Signature of Canal Officer  
+(Name & Designation)  
+ 
+
+
+ 
+52 
+ 
+                                                                             ANNEXURE 11[ PARA 8 ] 
+FLOW MEASUREMENT AND ITS RECORD 
+ 
+(A) 
+FLOW MEASUREMENT AND ITS RECORD 
+ 
+(i) 
+Copy of the record drawing and discharge table of measuring devices 
+shall officially be given to Water User’s Association and kept with Sectional Officer, 
+Canal Inspector, Gauge Karkoon of the Water Resources Department. 
+(ii) All the dimensions as well as control levels of measuring device as per design be 
+checked before handing over the same to Water User’s Association. If there are 
+any deviations or errors, the same should be rectified. 
+(iii) Ensure that the device is hydraulically functioning properly (e.g. absence of 
+formation of hydraulic jump, existence of free flow condition, etc.) 
+(iv) Ensure that gauge is accurate and readable. 
+ 
+(v) If measuring device consists of some moving components, they shall be 
+maintained periodically (e.g. oiling, greasing, filling of ink, replacement of data 
+sheets or pens, etc.) 
+(vi) In case of manual discharge measurements, the gauge and discharge 
+measurements shall be taken at least twice a day (preferably at 12 hours interval) 
+in the presence of the representatives of the Water Resources Department  and  
+Water  User’s  Association  and  signed  in  conformity.    The measurements may 
+be recorded in the format as given in      Annexure - 4 
+(vii) In case of automatic measuring device, the result sheets shall be signed by 
+both the agencies. As far as flow meters in pressure pipelines are concerned, the 
+measurements may be taken once a day and signed by both the agencies. 
+ 
+(B) PERIODIC EVALUATION OF MEASURING DEVICES 
+ 
+(1) Evaluation of measuring devices in open channel 
+ 
+The evaluation of measuring devices in open channel shall be carried out at least 
+once a year by the Canal Officer or his nominee. Following general procedure may 
+be followed (The specific items to be included in evaluation will depend upon the 
+
+
+ 
+53 
+ 
+type of measuring device):- 
+ 
+(i) Obtain design drawing and discharge table. 
+ 
+(ii) Before releasing water, take actual dimensions of all components and control 
+levels (e.g. u/s Canal Bed Level, d/s Canal Bed Level, hump level /sill level, zero 
+gauge level etc. 
+(iii)  Note down condition of gauge chamber (e.g. extent of silting, readability and 
+accuracy of gauge plate, functioning of connecting pipes etc.). 
+(iv) After releasing water observe the hydraulic performance (e.g. formation of 
+hydraulic jump, free flow condition, etc.). 
+(v) Compare actual dimensions, levels and hydraulic performance with the 
+designed one and if there are any variations or deviation, the same shall be 
+rectified. 
+(vi) Ensure that discharge table is based on actual dimensions or levels or 
+appropriate discharge coefficients. 
+(vii) In case of measuring devices provided with automatic recorders, the 
+measurements should be verified with manual measurements (e.g. volume 
+recorded by automatic recorder in a given period be verified by manual 
+measurements). These automatic devices be calibrated periodically from the 
+authorized agencies. 
+(viii) After evaluation if any deviations or errors are detected, the reasons for the 
+same should be identified and remedial measures be suggested to bring back the 
+device in proper working condition. This should be brought to the notice of the 
+concerned Water User’s Association. Thereafter the concerned Water User’s 
+Association shall get the same repaired and set right at its own cost within a 
+period of 30 days. 
+(2) EVALUATION OF WATER METERS IN PRESSURE PIPELINES 
+ 
+As per section 47 of the Act, the responsibility of providing, installing and 
+calibration of water meters for flow measurement in every water lifting device lies 
+with the Lift Irrigation Water User’s Association.   The water meters shall have to 
+
+
+ 
+54 
+ 
+be as per Bureau of Indian Standards (BIS). The Canal Officer, duly empowered in 
+this behalf, has the powers to inspect and test the water meters. The 
+measurements shall be verified based on discharging capacity of the pump 
+considering suction head, delivery head, head loss in pipe line, horse power of the 
+pump etc. and running period. This shall be done at least twice a year. If the meter 
+is found to be defective, the concerned Water User’s Association shall get the 
+same repaired and set right at its own cost within a period of 30 days. 
+(C) ASCERTAINING VOLUME OF WATER DURING THE PERIOD OF NON-
+FUNCTIONING OF MEASURING DEVICE:- 
+Following procedure may be followed to ascertain the volume of water during the 
+period of non-functioning of a measuring device. 
+(1) OPEN CHANNELS 
+ 
+The head regulator through which water supply is regulated in open channel, if 
+falls, pipe crossings are available at convenient location may be calibrated to 
+estimate the discharge. The arrangements for measuring actual water levels at 
+these structures will have to be provided. The measurements and discharge be 
+recorded as usual i.e. twice a day and signed by both the agencies. 
+The period of non-functioning of measuring device shall not be more than 30 days 
+i.e. it shall be repaired and brought into use within 30 days by the concerned 
+Water User’s Association. If the device remains out of order for a period exceeding 
+30 days, the quantity of water measured using other structures as mentioned 
+earlier shall be increased by 25% for billing purposes. 
+(2)  LIFT IRRIGATION SCHEMES 
+ 
+The discharging capacity of the pump considering minimum suction head, actual 
+delivery head, head losses in the pipeline, horsepower of the pump shall be 
+computed. The volume of water pumped may be estimated considering this 
+discharging capacity and average running period per day. This volume may be 
+increased by 25% as a penalty for not keeping the meter in working condition, if 
+the measuring device is not repaired and brought into use within a period of 30 
+days. 
+
+
+ 
+55 
+ 
+(3)  Data Record keeping  
+Accurate record – keeping and computerization of measurement data are very 
+crucial for ensuring the reliability and precision of the devices. Maintaing the 
+detailed record of measurement, calibration and maintenance of measuring 
+device will help the organization in tracking the performance, identify the trends 
+and also in data driven decisions. Computerization of these record not only 
+provide facilities to store, retrieve and analyses the data but also help in decision 
+making in future planning and activities of the department.             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+56 
+ 
+               
+ 
+                                                                     ANNEXURE 12 [ PARA 9 ] 
+FORMAT FOR RECORDING MINUTES OF PRE-SEASON MEETING 
+Date of Meeting: 
+Place:     
+ 
+ 
+ 
+ 
+ 
+ 
+Sr. No 
+Particulars 
+1 
+Name of Project 
+2 
+Name of Division 
+3 
+Name of Executive Engineer 
+4 
+Season / Irrigation year 
+  Kharif / Rabi /HW of Irrigation year 20.. – 20.. 
+5 
+Details of Officers Attending the 
+Meeting :  
+Name & Designation - 
+ 
+6 
+Name of PLA / DLA / CLA, WUAs with 
+Registration No. and Office bearers 
+concern with & invited for the 
+meeting & their attendance   
+Name & 
+Registration of 
+WUA  
+Name & 
+Designation of 
+Representative   
+Contact Details / 
+Mobile No.  
+7 
+Actual water demand by, PLA / DLA / 
+CLA, WUAs in (Tcum) 
+WUA 
+Area under WUA 
+Water 
+Demand (Tcum) 
+Total 
+ 
+8 
+Applicable Entitlement as per 
+storage available as on 15 Oct. 20….. 
+(Tcum ) 
+ 
+ 
+9 
+Probable Rotation Period & Rotation 
+wise probable quantity as  decided in 
+meeting 
+Rotation dates 
+Probable 
+quantum 
+(Tcum) 
+from 
+to 
+Rotation no. 1 
+Rotation no. 2 
+Rotation no.3 
+Rotation no.4 
+Total 
+10 
+General Remarks of Officer 
+Conducting Meeting  
+Copy submitted to the concerned Head of 
+Department:  
+Copy to concerned PLA / DLA / CLA, WUAs: 
+Copy to concerned field 
+officer: 
+
+
+ 
+57 
+ 
+                                                                    ANNEXURE 13 [ PARA 14] 
+FEEDBACK FROM ANNUAL REGIONAL ENTITLEMENT WORKSHOPS 
+The Authority, jointly with the WALMI, Aurangabad organizes Entitlement workshops 
+annually in the six revenue divisions before the commencement of Rabi season. These 
+workshops provide a platform for interaction among the WRD field officers and staff, 
+WUA management staff and regulators. Success stories of WUAs who have 
+implemented the Entitlement Programme effectively are presented in the 
+workshop, which inspires other WUAs to improve their performance. Initially, from 
+2007-08 to 2009-10, annually only one workshop was organized, followed by 3 
+workshops in 2010-11, and 6 workshops commencing from 2011-12 onwards are being 
+organized. The participation grew from 74 to about  950  persons  in  these  workshops.  
+One  special  workshop  for  Regulators  was  also organized at WALMI, Aurangabad in 
+March 2010. The regulators are appointed by the MWRRA to enforce and ensure the 
+deliverance of entitlement to WUAs. In all, 61 regulators participated in the workshop. 
+Difficulties encountered by WUAs in irrigation management, the field staff of WRD in its 
+implementation and by the Regulators in monitoring the entitlement programme were 
+discussed freely during these workshops. The major issues and suggestions put forth by 
+the participants during the deliberations were as follows: 
+   The portion from the water charges recovered from the farmers and paid to the 
+Government by the WUAs and returnable to them are not received in time. It should be 
+paid in one installment before the Rabi season. 
+   The programme of irrigation rotation is prepared without taking the WUAs into 
+confidence, which discourages their effective participation. 
+   The Govt. needs to subsidize the small farmers who construct farm ponds even in the 
+initial reaches of command. 
+  Appropriate honorarium to the Chairman and other Office Bearers of WUAs should be 
+given by the Government. Required provision in the grant to be given to WUAs may be 
+made accordingly. 
+  The M&R grants due to WUAs as per WRD GR dated 22/6/2007 are inadequate. The 
+GR needs to be revised immediately as per MWRRAs proposal. 
+  Due to inadequate manpower with WUAs, the recovery of arrears of water charges is low. 
+
+
+ 
+58 
+ 
+   The regulators are not receiving the reimbursement of incidental expenses / T.A. bills etc. 
+   The Section Offices of irrigation on the field are understaffed. The beat staff and their 
+leader are absent in the Section Offices. There are difficulties in distribution of water, 
+conducting panchanamas, recovery of water charges etc. 
+   Prior to handing over the area to WUAs, ensure that release of water in canal system 
+reaches the tail end. 
+   The measuring devices installed should be in good condition. The gauge should be 
+precisely calibrated & maintained. 
+   The representatives of WUAs should be invited to the meetings of canal advisory 
+committees. The tail end WUAs should receive their rightful share of water. 
+   Government should make efforts to constitute federation of WUAs.    The fishery 
+rights of the tank water should be entrusted to WUAs.    It is necessary to impart training 
+to the Secretaries of WUAs. 
+   The incomplete works of repairs of the irrigation system in the delineated area of WUAs 
+and those formed under the Cooperative Act should be carried out by the WRD on top 
+priority. 
+   Grants be made available through the Agriculture Department for implementing drip 
+irrigation system for expansion of irrigated area. 
+There should be coordination between WUAs and management staff of WRD. 
+MWRRA tries to address the above issues by holding meetings with the concerned 
+field officers of WRD to find feasible solution. If the problem pertains to policy issues, 
+the MWRRA formulates comprehensive proposals for consideration of the WRD. The 
+Authority also follows up with other Departments such as Finance, Agriculture, etc. to 
+act on the proposal. As per the directives in the Govt. circular (WRD, 24/7/2013) for the 
+M&R of the irrigation system, the works of repairs to old canals / distributaries, canal 
+cleaning, desilting can be carried out under the Mahatma Gandhi National Rural 
+Employment Guarantee Act (MGNREGA). The implementation of this provision may be 
+effected by all the Irrigation Circles so that additional area can be brought  
+under irrigation, especially of the tail reaches. 
+ 
+
+
+ 
+59 
+ 
+Maximum permissible lift Irrigation on Reservoir, Canal and River (Canals from 
+Reservoir)    [ Para 4.3 ] 
+ 
+ 
+Maximum permissible lift Irrigation on Reservoir, Canal and River 
+(CANALS FROM RESERVOIR) [ PARA 4.3 ] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+60 
+ 
+                                                                                                                   [PARA 4.3] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                         [ PARA 4.3 ] 
+ 
+ 
+ 
+Maximum permissible lift Irrigation on Reservoir, Canal and River 
+(Canals from pick up weir) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+61 
+ 
+ 
+                                                                                                                
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                                                    Annexure – 15 [Para 6.2] 
+Monitoring of Bulk Water Entitlement – Delegation of Powers to Directorate of 
+Irrigation Research & Development (DIRD) Pune dt.06/06/2024.
+
+
+ 
+62 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+63 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+64 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+65 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+66 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+67 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+68 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+69 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+70 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+71 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+72 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+73 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+74 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+75 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+76 
+ 
+                                                                                                               Annexure – 16  
+Establishing System for Enforcement of Entitlements through Measurement 
+and Monitoring – with the help of Chief Auditor, Water & Irrigation, Ch. 
+Sambhaji Nagar. 
+ 
+ 
+                                                                                                                
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+77 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+78 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+79 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+80 
+ 
+                                                                    ANNEXURE – A 
+MAHARASHTRA WATER RESOURCES        
+           REGULATORY AUTHORITY 
+ 
+PROCEDURE FOR REGULATION  
+&  
+ENFORCEMENT OF ENTITLEMENTS 
+ 
+ 
+ 
+ 
+Powers & Functions 
+ Of 
+ Water Entitlement Auditor 
+ under Chief Auditor, Chhatrapati. Sambhajinagar 
+  
+ 
+ 
+ 
+AND  
+ 
+ 
+RESPONSIBILITIES OF RBA (Canal Officers) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9th floor, World Trade Centre-1, Cuffe Parade, Mumbai – 400 005 
+Emails: - i) mwrralibrary@yahoo.co.in ii) mwrra@mwrra.in 
+Web site : www.mwrra.maharashtra.gov.in 
+Phone No. 022-2215 2019 / 022 6937 2000 
+ 
+ 
+( April 2025 ) 
+ 
+
+
+ 
+81 
+ 
+Powers & Functions of Water Entitlement 
+Auditor 
+ 
+1. Provisions in the Act  
+ 
+Under Section 11 (a) of the MWRRA (Amendment & Continuance) Act 
+2011, the Authority is to determine the Criteria for Distribution of Entitlements 
+for various Categories of Use and the Equitable Distribution of Entitlements of 
+water within each Category of Use on such terms and conditions as may be 
+prescribed.  
+ 
+Under Section 11 (o) of the Amended Act, 2011, the Authority is required 
+to establish a system of enforcement, monitoring and measurement of the 
+Entitlements for the use of water to ensure that the actual use of water, both in 
+quantity and type of use are in compliance with the Entitlements as issued by 
+the Authority i.e. RBA.   
+2. Technical Manual and Criteria   
+ 
+The Authority has under taken revision of its Technical Manual of 2015, 
+as the ‘Technical Manual on Criteria, Regulation, and Enforcement of Water 
+Entitlements for Irrigation in Maharashtra (2025). 
+ 
+Authority has also issued Criteria for Distribution of Entitlements for 
+Domestic and Industrial use on 22 Sept. 2017. 
+         The Chief Auditor, (Water & Irrigation) Maharashtra; Ch. Sambhajinagar 
+shall carry out audit for the Enforcement of Entitlements. He will appoint one 
+officer for the project / projects at an appropriate level within his establishment 
+not below the rank of Sub – Divisional Engineer / Assistant Engineer Grade I for 
+major & medium projects and Assistant Engineer Grade II / Sectional Engineer 
+for minor projects to test check on delivery of due supplies. Copies of Revised 
+Technical Manual (2025) and Criteria (Sept. 2017) are available on website of 
+MWRRA.  
+3. Objectives  
+ 
+Following 
+objectives 
+shall 
+be 
+achieved 
+through 
+Monitoring 
+& 
+Enforcement of Entitlements –  
+(a) Entitlements issued to all category of users as per Criteria and Technical 
+Manual of MWRRA. 
+
+
+ 
+82 
+ 
+(b) Measurements of water use are taken regularly by measuring devices 
+installed and property calibrated. 
+(c) Water use and supplies (for each category) are in compliance with 
+Entitlements issued. 
+  
+(d) Equitable Distribution of Entitlements within each category of use as per 
+Criteria and with terms & conditions prescribed.  
+(e) This will also create data base for Dispute Resolution at PDRO & MWRRA 
+level.    
+4. Scope of Work  
+ 
+Entitlements are to be given to all three sectors namely Irrigation 
+Domestic & Industrial purposes. However as per Section 31 – A of MWRRA 
+(amendment and continuance) Act 2011, Entitlements for the Irrigation are to 
+be issued in such areas where compliance of all provisions in MMISF Act 2005, 
+is made. Therefore, Chief Auditor, should select one major, one medium & one 
+minor project for each Irrigation Development  Corporation (i.e. 5 x 3 = 15 
+Projects) in such areas [Preferably from Maharashtra Water Sector 
+Improvement Project (MWSIP)] in the first year. Selection of WUAs or entities 
+as per Sec. 8 of MMISF Act, should represent areas of Head / Middle / Tail 
+reach of command area of main canal as well as distributaries wherever they 
+are.  
+ 
+For Domestic Purposes selection of Bulk Water User Agencies would be 
+anywhere in the area of a IDC, as per Criteria of Sept. 2017 & Tariff order of 29 
+March 2022 shall be based on one Municipal Corporation one Nagarpalika / 
+Nagarparishad and one Grampanchayat – from each IDC. 
+ 
+For Industrial Purposes jurisdiction for selection of industrial water use 
+entity shall be to whom Bulk Water Supply Entitlements are issued by RBA. 
+Based on 1 large or medium industry of Process Water type & 1 industry using 
+water as Raw Water. As well as one sugar factory (Except Kokan Region) in 
+the jurisdiction of each IDC.  
+ 
+Water Entitlement Auditors appointed from existing establishment by 
+Chief Auditor shall carry out the functions given in para 5 below 
+ 
+Chief Auditor shall follow such procedure in addition to it, deemed to be 
+necessary to achieve objectives in para 3.0  
+
+
+ 
+83 
+ 
+5. Powers and Functions of the Water Entitlement Auditor  
+ 
+Chief Auditor will appoint “Water Entitlement Auditor” (as given para 2.0) 
+for the project, for particular year for enforcement of entitlement.  
+ 
+The Audit Officer will discharge following duties and Functions.  
+i) 
+He will directly report to the Chief Auditor in so far as Entitlement of 
+Enforcement is concerned.  
+ii) 
+He will check whether the measuring device (MD) is properly installed 
+without leakages from sides and at entry & exit points.  
+iii) 
+He will ensure that the calibration chart for MD is available with canal 
+officer and the WUAs concerned.   
+iv) 
+He will ensure compliance with instructions for calibration given in para 
+5.4 Table 4 the Technical Manual (2025)  
+v) 
+He will ensure that all proformas prescribed in the Technical Manual are 
+available in register form with RBA (Concerned canal officer) and WUA.  
+vi) 
+During each rotation of about 12/15 days, he will make atleast one 
+random check of hourly gauge reading of the Measuring Device   
+between 8.00 am & 17.00 hours and record on gauge filed book 
+(Annexure 4 of the Technical Manual, 2015) and sign in the form in the 
+appropriate column in acceptance of correctness of the gauge after 
+actual verification of the reading. If there is an error in the reading 
+observed by RBA (concerned canal officer) as becomes evidence during 
+his test check, he will bring it to the notice of the RBA & WUA for due 
+correction.  
+vii) 
+RBA shall provide necessary gauge data, compiled within two days after 
+each rotation to the Chief Auditor as per his demand. If the quantum 
+supplied in any rotation is short by 15% - 20% of the agreed quantum, he 
+will issue a pink slip (Annexure I of this document) to the RBA directing 
+for making good the shortfall in subsequent rotation. 
+viii) 
+He will record any remarks in forms 5 (1), 5 (2), 5 (3) giving actual 
+volume of water supplied in each seasons against applicable 
+Entitlement. 
+ix) 
+He will bring to notice of the Chief Auditor and RBA if irrigation is not 
+done from tail to head. 
+
+
+ 
+84 
+ 
+x) 
+He will send an assessment report at the end of the season to the Chief 
+Auditor giving his general observations about water management in the 
+season and compliance of instructions issued by him to the RBA 
+including any irregularity or mal-practice observed on site and any other 
+issue / point he wishes to bring to the notice of the Chief Auditor & RBA.       
+ 
+6. Responsibilities of the RBA  
+ 
+The project authority i.e. in-charge Executive Engineer will ensure that 
+the following data should be made available to the Chief Auditor at the 
+beginning of the season.  
+ 
+i) 
+Applicable water use Entitlement as finalized by RBA and WUA on 
+storage of 15th Oct. / Nov. as the case may be.   
+ii) 
+Rotation schedule as finalized by RBA & WUA jointly viz. no. of rotations, 
+duration and quantum per rotations etc. 
+iii) 
+Calibration chart of measuring device.  
+iv) 
+He will ensure that required assistance to the water entitlement auditor 
+by way of support staff, stationery etc. are provided and all expenditure 
+on this account will be borne by the project / department. The concerned 
+RBA (canal officer) will also make himself available at site during 
+inspection of water entitlement audit.  
+ 
+RBA shall also provide requisite data in formats prescribed in 
+Technical Manual – April, 2025 and Criteria of Sept. 2017 at the end of 
+each season to Chief Auditor.     
+ 
+7. Integrity  
+ 
+In the discharge of his functions, the water entitlement auditor will 
+observe the highest levels of integrity and maintain his independence in 
+decision making uninfluenced by views / pressures of Irrigation staff of WUA.  
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+85 
+ 
+                                                                                                                       Annexure I 
+                                                                            [See para 5(vii)] 
+PINK SLIP 
+ 
+1. Name of WUA & Registration No. :  
+2. Season : Kharif / Rabbi / Hot Weather  
+3. Applicable Water Use Entitlement : in Cum / season  
+4. Rotation No. : 1 / 2 / 3 / 4 – 
+5. Volumetric supply jointly (WUA & RBA) agreed to be supplied in the rotation 
+: in Cum  
+6. Volumetric supply actually made in the rotation : in Cum  
+7. Shortfall in supply : in Cum and in %  
+8. Volumetric supply indented to WUA in next rotation No.       : in Cum    
+9. Enhanced volumetric supply to be made next rotation No.       : in Cum 
+({Short fall at (7) + Indent at (8)})  
+ 
+  
+ 
+ Date :                                       Signature of Water Entitlement Auditor                     
+                                                                with Name and Designation  
+ 
+ 
+Copy to; 
+i) 
+Sectional Engineer / Assistant Engineer  
+ii) 
+Sub Divisional Engineer  
+iii) 
+Executive Engineer  
+iv)       Audit Office copy.

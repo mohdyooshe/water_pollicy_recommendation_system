@@ -1,0 +1,227 @@
+{
+  "input": {
+    "state": "Maharashtra",
+    "water_availability": "Normal",
+    "reservoir_level": "50%",
+    "rainfall_status": "Normal",
+    "shortage_severity": "Moderate"
+  },
+  "generated_query": "Maharashtra water shortage deficit supply regulation allocation restriction reservoir storage level sectoral water allocation domestic irrigation normal seasonal rainfall water management water policy regulations",
+  "total_passages_indexed": 1076,
+  "retrieved_evidence": [
+    {
+      "rank": 1,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7472,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "Government of Maharashtra Maharashtra State Water Policy Water Resources Department (2019) -----------------------------------------------------------...",
+      "passage": "Government of Maharashtra Maharashtra State Water Policy Water Resources Department (2019) ---------------------------------------------------------------------------------------------------------------------- ( Govt. Resolution No- Water policy-2019/C.R.21/17/WR(P), dated-05th September 2019) MAHARASHTRA STATE WATER POLICY (2019) MAHARASHTRA STATE WATER POLICY 2019 INDEX Section Title Page No. 1. PREAMBLE 2. SCOPE OF THE POLICY 3. OVERVIEW OF THE STATE 4. WATER RESOURCES OF THE STATE 5. WATER RESOURCES DEVELOPMENT AND RELATED REFORMS IN THE STATE CONCERNS AND CHALLENGES FACED BY THE STATE WATER SECTOR 6.1 Growing imbalance between demand and supply of water 6.2 Uncertainty in availability of water 6.3 Limitation to access to available water 6.4 Lack of assured access to allocated quota of water 6.5 Low operational efficiency 6.6 Significant gap between IPC & IPU 6.7 Depleting groundwater resources 6.8 Losses in Urban Distribution Network 6.9 Deteriorating Water Quality 6.10 Lack of accurate data base and trained human resources 6.11 Encroachment in Natural water Bodies and Drainage channels"
+    },
+    {
+      "rank": 2,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7459,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "be a challenge in the rural area of the State. The conjunctive use of surface water and groundwater is still not considered in urban areas. MAHARASHTR...",
+      "passage": "be a challenge in the rural area of the State. The conjunctive use of surface water and groundwater is still not considered in urban areas. MAHARASHTRA STATE WATER POLICY (2019) 6.2 Uncertainty in availability of water: There is a wide temporal and spatial variation in the availability of water resources within the State which may increase substantially in future due to the impending Climate Change, causing deepening of water crisis and instances of water related disasters; i.e. floods, increased erosion and increased frequency of droughts etc. 6.3 Limitation to access to available water: There are limitations for utilizing available water in Eastern Vidarbha due to difficulties in diversion of forest land, and in Konkan region due to topographical constraints. 6.4 Lack of assured access to allocated quota of water: There is no assured access to the farmers for their allocated quota due to deferred maintenance of the water resources projects. The delineation and handing over command areas to WUAs is very slow due to lack of funds for carrying out restoration & rehabilitation of the distribution system to design parameters."
+    },
+    {
+      "rank": 3,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7276,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "Water Governance MAHARASHTRA STATE WATER POLICY (2019) 9.0 WATER USE 9.1 Domestic Water Management 9.2 Agricultural Water Management ९.३ Industrial Wa...",
+      "passage": "Water Governance MAHARASHTRA STATE WATER POLICY (2019) 9.0 WATER USE 9.1 Domestic Water Management 9.2 Agricultural Water Management ९.३ Industrial Water Management ९.४ Water Policy regarding Other Uses ९.४.१ Ecosystem ९.४.२ Thermal Power Generation ९.४.३ Hydro Power Generation ९.४.४ Pisciculture (Inland Fisheries) ९.४.५ Tourism ९.४.६ Navigation ९.४.७ Aviation GROUNDWATER DEVELOPMENT AND MANAGEMENT STRATEGY DROUGHT MITIGATION WATERSHED DEVELOPMENT FLOOD MANAGEMENT MAINTENANCE OF INFRASTRUCTURE INSTITUTIONAL ARRANGEMENTS MONITORING AND INFORMATION SYSTEM WATER CHARGES PARTICIPATION OF THE PRIVATE SECTOR IMPLEMENTATION AND MONITORING REVIEW OF THE POLICY MAHARASHTRA STATE WATER POLICY (2019) MAHARASHTRA STATE WATER POLICY, 2019"
+    },
+    {
+      "rank": 4,
+      "document_id": "Criteria-for-Non-Irrigation-Dec-2018",
+      "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+      "state": "Maharashtra",
+      "year": "2018",
+      "similarity_score": 0.7226,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WATER_ALLOCATION",
+      "action_text": "Maharashtra Water Resources Regulatory Authority Mumbai September 2017 CRITERIA FOR DISTRIBUTION OF SURFACE WATER ENTITLEMENTS BY RIVER BASIN AGENCIES FOR DOMESTIC & INDUSTRIAL USES C:\\Users\\ROHAN-\\Criteria for NI\\Criteria for Non-Irrigation_ 2017.docx CONTENTS Sr.",
+      "passage": "Maharashtra Water Resources Regulatory Authority Mumbai September 2017 CRITERIA FOR DISTRIBUTION OF SURFACE WATER ENTITLEMENTS BY RIVER BASIN AGENCIES FOR DOMESTIC & INDUSTRIAL USES C:\\Users\\ROHAN-\\Criteria for NI\\Criteria for Non-Irrigation_ 2017.docx CONTENTS Sr. No. Title Page No. Preface Water Use Scenario in the State Definitions Applicability of Criteria Considerations Criteria for Domestic Use Criteria for Industrial Use Sharing Water Deficit Review of Criteria Monitoring of Entitlements Long Term Strategy Difficulties in Implementation"
+    },
+    {
+      "rank": 5,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7197,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "be implemented with convergence of various central and state government schemes, with an objective to increase the productivity of rain-fed farming. (...",
+      "passage": "be implemented with convergence of various central and state government schemes, with an objective to increase the productivity of rain-fed farming. (iv) Watershed development and management activities shall be carried MAHARASHTRA STATE WATER POLICY (2019)"
+    },
+    {
+      "rank": 6,
+      "document_id": "TECH.-MANNUAL-Final-May-2025",
+      "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+      "state": "Maharashtra",
+      "year": "2025",
+      "similarity_score": 0.7192,
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "action_category": "ENTITLEMENT_REGULATION",
+      "action_text": "The Authority has now revised and upgraded its Technical Manual of 2015, as the ‘Technical Manual on Criteria, Regulation and Enforcement of Water Entitlements for Irrigation in Maharashtra’, 2025.",
+      "passage": "Technical Manual ON Criteria, Regulation and Enforcement OF WATER ENTITELEMENTS FOR Irrigation In Maharashtra Maharashtra Water Resources Regulatory Authority, Mumbai April 2025 i FOREWORD Maharashtra Water Resources Regulatory Authority (MWRRA) was established in the year 2005 with the objective of regulating, facilitating, and ensuring the equitable distribution of water resources across the State. The need-based allocation and judicious utilization of water resources for agricultural, industrial, and domestic purposes are of paramount importance. To achieve this, the Authority published the Technical Manual in 2015, which outlined detailed procedures for determining entitlements for irrigation purposes by the River Basin Agencies (RBA). The Authority has now revised and upgraded its Technical Manual of 2015, as the ‘Technical Manual on Criteria, Regulation and Enforcement of Water Entitlements for Irrigation in Maharashtra’, 2025."
+    },
+    {
+      "rank": 7,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7178,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WASTEWATER_REUSE",
+      "action_text": "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water.",
+      "passage": "in the command. For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water. (ii) Volumetrically measured supply of water. (iii) Pipe water distribution system, wherever it is technically feasible. (iv) Proper upkeep and maintenance of the existing water bodies and their distribution systems. (v) Expeditious implementation of Extension Rehabilitation & Modernization (ERM) of old schemes. (vi) Auditing and Benchmarking of the water resources projects. (vii) Optimal distribution of water and integration of water resources services with agriculture services to increase productivity, crop yields, cropping intensities and enhance the diversification of agriculture."
+    },
+    {
+      "rank": 8,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7173,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WATER_ALLOCATION",
+      "action_text": "Sectoral allocation need not be uniform throughout the State.",
+      "passage": "human needs. ii) Sustaining basin health (Eco System). iii) Maximizing the value of water. iv) Enhancing the water use efficiency. v) Achieving economic development of the State in sustainable manner. Sectoral allocation need not be uniform throughout the State. It may vary project to project to cater for area specific requirements. The project specific sectoral allocations of available water resources shall be done by the competent authority as specified in the extant laws. Water allocation between different uses will be done to meet critical needs, sustain basin health and maximise the value of water. Following principles will be observed while deciding the sectoral allocation. (i) The State Government is committed to respect, protect and fulfill the formally recognised human right to drinking water and sanitation. The first priority and charge on water shall be to meet the basic safe water MAHARASHTRA STATE WATER POLICY (2019)"
+    },
+    {
+      "rank": 9,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.716,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "be developed and used conjunctively with surface water. X. The command area development activity will be a part of the project planning and shall be e...",
+      "passage": "be developed and used conjunctively with surface water. X. The command area development activity will be a part of the project planning and shall be executed through a multi-disciplinary approach. XI. As a part of project activity, baseline socio-economic, environmental and ecological surveys must be done in the project benefited area and also in adjoining influence area to assess the impact of water resources project. XII. Enhanced economic viability norms for the projects located in hilly areas and in saline track (khar-pan-patta) will be framed. MAHARASHTRA STATE WATER POLICY (2019) 8.5. Sustainable Approach for Mitigating Demand-Supply Gap: The State Government will adopt sustainable approach for mitigating existing demand-supply gap with following strategies: 8.5.1 Integrated Water Management: Integrated management of surface water, groundwater and manufactured"
+    },
+    {
+      "rank": 10,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.7137,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WATER_ALLOCATION",
+      "action_text": "APPROACH TOWARDS FORMULATION OF THIS POLICY 7.1 Objectives of the State Water Policy 7.2 Water Policy Focus Areas STATE WATER POLICY 8.0 ENVISAGED STRATEGIES 8.1 Stakeholders Engagements 8.2 Sectoral Allocation 8.3 Integrated State Water Plan (ISWP) 8.4 Water Resources Planning and Principles Thereof 8.5.",
+      "passage": "resources 6.8 Losses in Urban Distribution Network 6.9 Deteriorating Water Quality 6.10 Lack of accurate data base and trained human resources 6.11 Encroachment in Natural water Bodies and Drainage channels 6.12 Achieving Ultimate Irrigation Potential 7. APPROACH TOWARDS FORMULATION OF THIS POLICY 7.1 Objectives of the State Water Policy 7.2 Water Policy Focus Areas STATE WATER POLICY 8.0 ENVISAGED STRATEGIES 8.1 Stakeholders Engagements 8.2 Sectoral Allocation 8.3 Integrated State Water Plan (ISWP) 8.4 Water Resources Planning and Principles Thereof 8.5. Sustainable Approach for Mitigating Demand-Supply Gap 8.5.1 Integrated Water Management 8.5.2 Demand Management and Water Use Efficiency 8.5.3 Integrated Planning for Maximizing Utilisable Water 8.5.4 Water Quality Management 8.5.5 Conservation of Water 8.5.6 Intra and Inter Basin Transfers 8.5.7 Water Governance MAHARASHTRA STATE WATER POLICY (2019) 9.0 WATER USE 9.1 Domestic Water Management 9.2 Agricultural Water Management ९.३ Industrial Water Management ९.४ Water Policy regarding Other Uses ९.४.१ Ecosystem"
+    }
+  ],
+  "recommendations": [
+    {
+      "action_category": "WATER_ALLOCATION",
+      "action": "Review sectoral water allocation ratios (e.g. standard state benchmarks of 15% domestic, 10% industrial, 75% irrigation) to adapt to deficit scenario.",
+      "evidence_count": 3,
+      "evidence_weighted_score": 2.1536,
+      "mean_similarity_score": 0.7179,
+      "supporting_documents": [
+        "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+          "state": "Maharashtra",
+          "year": "2018",
+          "similarity_score": 0.7226,
+          "action_text": "Maharashtra Water Resources Regulatory Authority Mumbai September 2017 CRITERIA FOR DISTRIBUTION OF SURFACE WATER ENTITLEMENTS BY RIVER BASIN AGENCIES FOR DOMESTIC & INDUSTRIAL USES C:\\Users\\ROHAN-\\Criteria for NI\\Criteria for Non-Irrigation_ 2017.docx CONTENTS Sr."
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "similarity_score": 0.7173,
+          "action_text": "Sectoral allocation need not be uniform throughout the State."
+        },
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "similarity_score": 0.7137,
+          "action_text": "APPROACH TOWARDS FORMULATION OF THIS POLICY 7.1 Objectives of the State Water Policy 7.2 Water Policy Focus Areas STATE WATER POLICY 8.0 ENVISAGED STRATEGIES 8.1 Stakeholders Engagements 8.2 Sectoral Allocation 8.3 Integrated State Water Plan (ISWP) 8.4 Water Resources Planning and Principles Thereof 8.5."
+        }
+      ]
+    },
+    {
+      "action_category": "ENTITLEMENT_REGULATION",
+      "action": "Enforce volumetric water entitlements through Water User Associations (WUAs) and River Basin Agencies under statutory regulatory orders.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.7192,
+      "mean_similarity_score": 0.7192,
+      "supporting_documents": [
+        "TECH.-MANNUAL-Final-May-2025.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+          "state": "Maharashtra",
+          "year": "2025",
+          "similarity_score": 0.7192,
+          "action_text": "The Authority has now revised and upgraded its Technical Manual of 2015, as the ‘Technical Manual on Criteria, Regulation and Enforcement of Water Entitlements for Irrigation in Maharashtra’, 2025."
+        }
+      ]
+    },
+    {
+      "action_category": "WASTEWATER_REUSE",
+      "action": "Mandate secondary treated sewage effluent utilization for industrial, cooling, and non-potable commercial applications.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.7178,
+      "mean_similarity_score": 0.7178,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "similarity_score": 0.7178,
+          "action_text": "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water."
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Prototype evidence-based recommendation engine. Similarity scores denote semantic relatedness in wording, not legal equivalence. Recommendations reflect recurring documented policy actions extracted from historical government water records."
+}

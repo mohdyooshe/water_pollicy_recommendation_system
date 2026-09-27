@@ -1,0 +1,414 @@
+{
+  "status": "RECOMMENDATIONS_GENERATED",
+  "input": {
+    "state": "Maharashtra",
+    "water_availability": "Low",
+    "reservoir_level": "25%",
+    "rainfall_status": "Below Normal",
+    "shortage_severity": "Severe",
+    "season": "MONSOON",
+    "primary_water_demand": "DRINKING_WATER"
+  },
+  "generated_query": "Maharashtra monsoon kharif seasonal inflow severe water shortage drought distress low reservoir live storage deficit below normal rainfall drinking water priority domestic municipal supply tanker emergency reservation",
+  "total_passages_indexed": 1076,
+  "primary_same_state_evidence_count": 10,
+  "secondary_cross_state_evidence_count": 0,
+  "retrieved_evidence": [
+    {
+      "initial_rank": 3,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "ACTION",
+      "action_category": "EMERGENCY_ALLOCATION",
+      "action_severity": "CRITICAL",
+      "action_timeframe": "IMMEDIATE",
+      "action_sentence": "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing.",
+      "passage": "will be undertaken to assess the groundwater dynamics and its occurrence. (x) Rain water harvesting and aquifer recharge projects will be taken up on priority. MAHARASHTRA STATE WATER POLICY (2019) 11. DROUGHT MITIGATION: The State has been facing recurring drought conditions due to uneven and unpredictable monsoon. Strategies identified for drought mitigation and management are: (i) The objective of drought mitigation measures must be to reduce soil erosion, augment soil moisture, retard drainage of rainwater and improve the efficiency of water use. (ii) Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing. Water resources development and management works will be given top priority. (iii) Drought mitigation program must be implemented with active participation of Panchayat Raj Institutions and NGOs. (iv) The State shall involve the corporate sector for undertaking drought mitigation activities as a part of their CSR activities. (v) ‘Jalyukta Shivar Abhiyan’ program will be continued as a long term drought mitigation measure with adequate technical support and target of 5000 villages per year. (vi) Subsidy scheme named ‘Magel Tyala-Shettale’ shall be continued as a drought mitigation measure. (vii) ‘Gal Mukta Dharan and Gal Yukta Shivar’ program for restoring storage capacity of water bodies by de-silting and making adjoining barren land fertile will also be implemented with community participation and CSR convergence. (viii) Priority will be given to water resource projects in drought prone area. (ix) Micro-irrigation shall be promoted in drought prone areas. (x) Soil Water Conservation measures such as mulching, poly house, green house, hydro gel, etc. will be promoted. (xi) Less water intensive economic activities shall be promoted in water deficit and highly water deficit sub-basins. 12. WATERSHED DEVELOPMENT: (i) Integrated watershed development and management plan will be prepared for each watershed which will form the part of sub-basin / basin water plans of the State, and must be implemented through community participation. (ii) Watershed Development Program will be implemented on priority in an area devoid of conventional irrigation system owing to natural constraints to provide soil moisture security and to ensure minimum water needs of the people. (iii) Watershed Development & Management programs will be implemented with convergence of various central and state government schemes, with an objective to increase the productivity of rain-fed farming. (iv) Watershed development and management activities shall be carried",
+      "scoring": {
+        "semantic_similarity": 0.6299,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 1.0,
+        "severity_bonus": 0.05,
+        "clarity_bonus": 0.05,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.08,
+        "final_score": 0.9399,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.9399,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 2,
+      "document_id": "TECH.-MANNUAL-Final-May-2025",
+      "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+      "state": "Maharashtra",
+      "year": "2025",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "total volume of water guaranteed to be supplied to the Water Users' Association, at the agreed point of supply, in different seasons, in a Normal Year.",
+      "passage": "total volume of water guaranteed to be supplied to the Water Users' Association, at the agreed point of supply, in different seasons, in a Normal Year. 13) Water User’s Association 2(al) “Water User’s Association” in relation to Management of Irrigation systems by Farmers means all types of Water User’s Association at all Levels of canal system for flow as well as lift irrigation. Sr. No. Term Section No. As per Criteria for Bulk Water Tariff. 1) Kharif Irrigation season The period from 1st July to 14th October every year for Western Maharashtra / North Maharashtra and Marathwada, Period from 1st July to 14th November every year for Vidarbha and Konkan regions of Maharashtra. 2) Hot weather irrigation season",
+      "scoring": {
+        "semantic_similarity": 0.6334,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.7834,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7834,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 1,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "be a challenge in the rural area of the State.",
+      "passage": "be a challenge in the rural area of the State. The conjunctive use of surface water and groundwater is still not considered in urban areas. MAHARASHTRA STATE WATER POLICY (2019) 6.2 Uncertainty in availability of water: There is a wide temporal and spatial variation in the availability of water resources within the State which may increase substantially in future due to the impending Climate Change, causing deepening of water crisis and instances of water related disasters; i.e. floods, increased erosion and increased frequency of droughts etc. 6.3 Limitation to access to available water: There are limitations for utilizing available water in Eastern Vidarbha due to difficulties in diversion of forest land, and in Konkan region due to topographical constraints. 6.4 Lack of assured access to allocated quota of water: There is no assured access to the farmers for their allocated quota due to deferred maintenance of the water resources projects. The delineation and handing over command areas to WUAs is very slow due to lack of funds for carrying out restoration & rehabilitation of the distribution system to design parameters.",
+      "scoring": {
+        "semantic_similarity": 0.6593,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7793,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7793,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 5,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "State Government related to water, local bodies, bulk water users (domestic, industrial/commercial and others) and the citizens of the State.",
+      "passage": "State Government related to water, local bodies, bulk water users (domestic, industrial/commercial and others) and the citizens of the State. MAHARASHTRA STATE WATER POLICY (2019) 3. OVERVIEW OF THE STATE: Maharashtra occupies the Western and Central parts of India and has a long coastline of about 720 km along the Arabian Sea. With population of 112.4 million, as per population Census 2011 and geographical area of 0.308 million sq. km, Maharashtra is ranked 2nd by population and 3rd in terms of area. Maharashtra is highly urbanized with 45.2 % population residing in urban area. The State enjoys tropical monsoon climate and is semi-arid. There exists an extreme spatial and temporal variation in the rainfall pattern in the State. The average annual rainfall in the State ranges from 400 to 6000 mm. The State witness frequent drought conditions. Almost, 42.5 % area of the State is drought prone. Gross cropped area in the State is 22.9 million ha (2015-16), net sown area is 17.19 million ha and area sown more than once is 5.929 million ha. Half of the State’s population is dependent upon agriculture for their livelihood.",
+      "scoring": {
+        "semantic_similarity": 0.6282,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.7782,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7782,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 9,
+      "document_id": "1.1-Technical-Manual-of-Irrigation-Entitlements-2015",
+      "document": "1.1-Technical-Manual-of-Irrigation-Entitlements-2015.pdf",
+      "state": "Maharashtra",
+      "year": "2015",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "1st July to 30th June of every year 9) Kharif irrigation season The period from 1st July to 14th October every year for Western Maharashtra / North Maharashtra and Marathwada Perio...",
+      "passage": "1st July to 30th June of every year 9) Kharif irrigation season The period from 1st July to 14th October every year for Western Maharashtra / North Maharashtra and Marathwada Period from 1st July to 14th November every year for Vidarbha and Konkan. 10) Primary Dispute Resolution Officer (PDRO) Any officer notified by the State Government to resolve dispute about issuance or delivery of Entitlements for any project. 11) Project Authority The officers under the Water Resources Department to whom a project is assigned for management 12) Rabi irrigation season period from 15th October to 28/ 29 February every year for Western Maharashtra / North Maharashtra and Marathwada Period from 15th November to the 31st March every year for Vidarbha and Konkan. 13) Regulated releases Any release from the storage system made by the project authority excluding releases made to pass flood waters so as to secure the safety of the structure in case of emergency or for domestic purposes in periods of scarcity. 14) Regulator A person identified / appointed by the MWRRA to monitor and verify the implementation of Entitlement. 15) Water User Any individual or body corporate or an association using surface or groundwater. Note: Words and expressions used in this Manual, but not defined herein, shall have their respective meanings as assigned to them in the Maharashtra Act XVIII of 2005 (MWRRA Act), Maharashtra Act XXIII of 2005 (MMISF Act).",
+      "scoring": {
+        "semantic_similarity": 0.6147,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.7647,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7647,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 4,
+      "document_id": "State-Water-Policies-English",
+      "document": "State-Water-Policies-English.pdf",
+      "state": "Maharashtra",
+      "year": "unknown",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "STATE SHALL BE DEFINED AS ALL WATERS SURFACE OR SUB SURFACE ARISING WITHIN THE STATE OR PASSING THROUGH THE STATE IN AN\\ AND ALL DRAINAGES AND AQUIFERS WITHIN THE STATE THE GEOGRAP...",
+      "passage": "STATE SHALL BE DEFINED AS ALL WATERS SURFACE OR SUB SURFACE ARISING WITHIN THE STATE OR PASSING THROUGH THE STATE IN AN\\ AND ALL DRAINAGES AND AQUIFERS WITHIN THE STATE THE GEOGRAPHICAL AREA OF THE STATE IS LAKH HA AND CULTIVABLE AREA IS LAKH HA OUT OF THIS OF THE AREA IS DROUGHT PRONE ABOUT AREA IS FLOOD PRONE THE HIGHL\\ VARIABLE RAINFALL IN MAHARASHTRA RANGING FROM TO MM OCCURS IN A MONTHS¶ PERIOD BETWEEN JUNE SEPTEMBER WITH THE NUMBER OF RAIN\\ DA\\S VAR\\ING BETWEEN AND THE ESTIMATED AVERAGE ANNUAL AVAILABILIT\\ OF WATER RESOURCES CONSISTS OF KM OF SURFACE WATER AND KM OF SUBSURFACE OF THE RIVER BASIN S\\STEMS ONL\\ OF THIS AVERAGE ANNUAL AVAILABILIT\\ IS FOUND IN THE FOUR MAJOR RIVER BASINS KRISHNA GODAVARI TAPI AND NARMADA EAST MSWP",
+      "scoring": {
+        "semantic_similarity": 0.6287,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7487,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7487,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 13,
+      "document_id": "1.1-Technical-Manual-of-Irrigation-Entitlements-2015",
+      "document": "1.1-Technical-Manual-of-Irrigation-Entitlements-2015.pdf",
+      "state": "Maharashtra",
+      "year": "2015",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "are protected.",
+      "passage": "are protected. However, sectoral allocation made by the Government as per provision of the Amended Act is likely to be reviewed at such intervals of not less than three years. 2. DEFINITIONS OF THE TERMS USED The following definitions will apply to the contents of the manual. 1) Act Maharashtra Water Resources Regulatory Authority Act 2005 as amended in April, 2011 2) Authority Maharashtra Water Resources Regulatory Authority. 3) Entitlement Programme The programme of determining, regulating, enforcing and monitoring of irrigation entitlements. 4) Guidelines Procedure for Regulation & Enforcement of Entitlements – brought out by Authority in October, 2007 and as revised from time to time. 5) Hot weather irrigation season Period from 1st March to 30th June every year for Western Maharashtra / North Maharashtra and Marathwada. Period from 1st April to 30th June every year for Vidarbha and Konkan. 6) Off-take point The point of off-take of water from an irrigation system 7) Influence area The project area over which several types of favourable and unfavourable effects are observed because of presence of reservoir and the irrigation system. 8) Irrigation Year the period from 1st July to 30th June of every year 9) Kharif irrigation season The period from 1st July to 14th October every year for Western Maharashtra / North Maharashtra and Marathwada",
+      "scoring": {
+        "semantic_similarity": 0.598,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.748,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.748,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 7,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "OBJECTIVE",
+      "action_category": "WATER_CONSERVATION",
+      "action_severity": "LOW",
+      "action_timeframe": "LONG_TERM",
+      "action_sentence": "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area.",
+      "passage": "a multi-sectoral and Integrated Water Resources Management (IWRM) approach. Integration in planning will be achieved between; (a) Soil moisture, direct precipitation, groundwater and surface water. MAHARASHTRA STATE WATER POLICY (2019) (b) Small water harvesting structures and conventional reservoirs. II. The availability of water resources and its use by various sectors in various basins in the State will have to be assessed scientifically and reviewed periodically, for instance every ten years. So also, the water planning of each major and medium project will be reviewed after ten years. Base year shall be taken as year of 1st impounding of water. III. The water resources projects must be planned by taking into consideration social and environmental aspects in addition to the techno-economic considerations and also considering the impact on the project affected and beneficiary families, local governing bodies. Projects and programs shall be planned and formulated taking into account full range of costs and benefits. IV. The water resources projects, including hydropower projects must be planned, to the extent feasible, as multi-purpose projects with provision of over the year storage (carry over storage) planning for adaptation to Climate Change. The anticipated increase in variability in availability of water because of climate change will have to be dealt by initiatives to increasing water availability in various forms, namely; soil moisture, ponds, groundwater, small, medium and major reservoirs and their combination. V. The planning of irrigation projects in water deficit and highly water deficit sub-basins must be done on eight-monthly basis. VI. No irrigation project shall be commenced unless all statutory clearances are obtained. Comprehensive investigation and detail project design shall be completed prior to commencement. VII. No project shall be commenced without ensuring adequate budgetary financial stream until its completion. VIII. The distribution system in the water resources projects, where technically feasible and economically viable, will preferably be through pipe network. Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area. Lift Irrigation Schemes shall be promoted with micro irrigation system (drip & sprinkler) through pipe network distribution system with the participation of beneficiaries. IX. Untapped ground water potential shall be developed and used conjunctively with surface water. X. The command area development activity will be a part of the project planning and shall be executed through a multi-disciplinary approach.",
+      "scoring": {
+        "semantic_similarity": 0.6153,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.01,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7453,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7453,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 10,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "passage_type": "OBJECTIVE",
+      "action_category": "WASTEWATER_REUSE",
+      "action_severity": "LOW",
+      "action_timeframe": "LONG_TERM",
+      "action_sentence": "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water.",
+      "passage": "in the command. For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water. (ii) Volumetrically measured supply of water. (iii) Pipe water distribution system, wherever it is technically feasible. (iv) Proper upkeep and maintenance of the existing water bodies and their distribution systems. (v) Expeditious implementation of Extension Rehabilitation & Modernization (ERM) of old schemes. (vi) Auditing and Benchmarking of the water resources projects. (vii) Optimal distribution of water and integration of water resources services with agriculture services to increase productivity, crop yields, cropping intensities and enhance the diversification of agriculture.",
+      "scoring": {
+        "semantic_similarity": 0.6134,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.01,
+        "season_bonus": 0.0,
+        "demand_bonus": 0.0,
+        "final_score": 0.7434,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7434,
+      "evidence_tier": "PRIMARY"
+    },
+    {
+      "initial_rank": 19,
+      "document_id": "TECH.-MANNUAL-Final-May-2025",
+      "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+      "state": "Maharashtra",
+      "year": "2025",
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "passage_type": "BACKGROUND",
+      "action_category": "OTHER",
+      "action_severity": "LOW",
+      "action_timeframe": "SHORT_TERM",
+      "action_sentence": "Non-irrigation approved (Mm3) with breakup as per project report.",
+      "passage": "Non-irrigation approved (Mm3) with breakup as per project report. i) Drinking Water ii) Industrial use iii) Other uses Non irrigation actual use (Mm3) i) Domestic ii) Industrial iii) Other uses Season wise evaporation loss (Mm3) i) Kharif ii) Fair weather iii) Total annual Post monsoon inflow (dry weather) (Mm3) i) As per Project Report ii) As per actual observation (Preferred) Reduction in Live Storage due to siltation in reservoir (Mm3) i) Actual as per survey ii) Or as per formula (considering free catchment 6-c) [1.5-hectare meter per 100 Sq.km. of catchment area per year]. Other obligatory commitment if any. (Mm3) i) Kharif ii) Rabi iii) Hot weather Water availability @ canal head for Kharif. i) Water utilization as per Project Report (Mm3).",
+      "scoring": {
+        "semantic_similarity": 0.5908,
+        "state_relevance": 1.0,
+        "state_bonus": 0.1,
+        "severity_relevance": 0.7,
+        "severity_bonus": 0.02,
+        "clarity_bonus": 0.0,
+        "season_bonus": 0.03,
+        "demand_bonus": 0.0,
+        "final_score": 0.7408,
+        "evidence_tier": "PRIMARY"
+      },
+      "final_score": 0.7408,
+      "evidence_tier": "PRIMARY"
+    }
+  ],
+  "filtered_out_actions": [],
+  "immediate_recommendations": [
+    {
+      "action_category": "EMERGENCY_ALLOCATION",
+      "recommendation": "Deploy emergency drinking water supply logistics, water tankers, deepening borewells, and activating scarcity contingency relief funds.",
+      "timeframe": "IMMEDIATE",
+      "severity": "CRITICAL",
+      "evidence_count": 1,
+      "primary_evidence_count": 1,
+      "secondary_evidence_count": 0,
+      "dominant_evidence_tier": "PRIMARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6299,
+      "evidence_weighted_score": 0.9399,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "PRIMARY",
+          "semantic_similarity": 0.6299,
+          "final_score": 0.9399,
+          "action_text": "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Relief works undertaken for providing employment to drought stricken population will preferably be for drought proofing."
+      ]
+    }
+  ],
+  "short_term_recommendations": [],
+  "long_term_measures": [
+    {
+      "action_category": "WATER_CONSERVATION",
+      "recommendation": "Promote micro-irrigation (drip/sprinkler), canal lining, artificial groundwater recharge, and public water conservation.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 1,
+      "primary_evidence_count": 1,
+      "secondary_evidence_count": 0,
+      "dominant_evidence_tier": "PRIMARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6153,
+      "evidence_weighted_score": 0.7453,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "PRIMARY",
+          "semantic_similarity": 0.6153,
+          "final_score": 0.7453,
+          "action_text": "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "Particularly in area having limited irrigation facilities projects with pipe distribution network and micro irrigation must be planned to spread the benefit of available water on a larger area."
+      ]
+    },
+    {
+      "action_category": "WASTEWATER_REUSE",
+      "recommendation": "Mandate secondary treated sewage effluent utilization for industrial cooling, processing, and non-potable municipal applications.",
+      "timeframe": "LONG_TERM",
+      "severity": "LOW",
+      "evidence_count": 1,
+      "primary_evidence_count": 1,
+      "secondary_evidence_count": 0,
+      "dominant_evidence_tier": "PRIMARY",
+      "evidence_quality": "WEAK",
+      "mean_similarity_score": 0.6134,
+      "evidence_weighted_score": 0.7434,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "supporting_evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "evidence_tier": "PRIMARY",
+          "semantic_similarity": 0.6134,
+          "final_score": 0.7434,
+          "action_text": "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water."
+        }
+      ],
+      "faithful_source_excerpts": [
+        "For improving water use efficiency in agricultural sector the State will focus on: (i) Conjunctive use of soil moisture, rainfall, groundwater, surface MAHARASHTRA STATE WATER POLICY (2019) water and recycled water."
+      ]
+    }
+  ],
+  "disclaimer": "Prototype evidence-based recommendation engine. Similarity scores denote semantic relatedness in wording, not legal equivalence. Recommendations reflect recurring documented policy actions extracted from historical government water records."
+}

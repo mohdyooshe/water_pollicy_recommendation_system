@@ -1,0 +1,284 @@
+{
+  "input": {
+    "state": "Karnataka",
+    "water_availability": "Low",
+    "reservoir_level": "Low",
+    "rainfall_status": "Below Normal",
+    "shortage_severity": "Moderate"
+  },
+  "generated_query": "Karnataka water shortage deficit supply regulation allocation restriction critical low reservoir storage depletion priority drinking domestic water supply below normal rainfall water deficit relief measures water policy regulations",
+  "total_passages_indexed": 1076,
+  "retrieved_evidence": [
+    {
+      "rank": 1,
+      "document_id": "TECH.-MANNUAL-Final-May-2025",
+      "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+      "state": "Maharashtra",
+      "year": "2025",
+      "similarity_score": 0.6777,
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "action_category": "DRINKING_WATER_PRIORITY",
+      "action_text": "Water Entitlements by River Basin Agencies for Domestic &Industrial Uses issued by the authority vide Order No. 19 of 22 Sept. 2017. Relevant extract of the same is reproduced below: 8. Sharing Water...",
+      "passage": "Water Entitlements by River Basin Agencies for Domestic &Industrial Uses issued by the authority vide Order No. 19 of 22 Sept. 2017. Relevant extract of the same is reproduced below: 8. Sharing Water Deficit 8.1 For domestic WUEs - As per the State Water Policy, the domestic water use for drinking, cooking, hygiene and sanitation including livestock has first priority. However, natural water availability is extremely diverse across the various river basins and sub-basins of the state. Annual variations are approximately within the range of 30%. The annual fluctuations in rainfall and consequent water deficit in the reservoirs need to be addressed. During the deficit years, the DBWUs will also have to share some deficit. However, while doing so, the basic needs for health & hygiene should not be lost sight of. Considering this aspect; Allocation for DBWUs from the reservoir in the deficit year shall be governed by following formula; Allocation for Domestic, AD (in percentage) = 70 + [(U x 30) / 100] Where U = (Reservoir Storage on 15th October + Kharif Utilisation) X 100 Design Annual Utilization from the Reservoir Applicable cut in % = 100 – AD Note - In case the live storage in the reservoir on 15th October is less than or equal to total domestic water entitlements from the reservoir for the balance year, all available water shall be kept reserved for domestic sector. Illustration: - If the live storage as on 15th October plus the Kharif utilization already done is 90% i.e. deficit in water availability is 10%, the deficit to be shared by domestic sector shall be calculated as under; AD = 70 + [(90 x 30) / 100] = 97 % Applicable cut = 100 - 97 = 3 % So Bulk Water User in Municipal corporations (having population less than 50 lakh) will get at 135 x 97 % = 131 lpcd 8.2 For Industrial WUEs Allocation for IBWU from the reservoir in the deficit year shall be governed by the following formula; Allocation for Industrial, AI (in percentage) = 60 + [(U x 40) / 100] Where U = (Reservoir Storage on 15th October + Kharif Utilisation) X 100 Design Annual Utilization from the Reservoir Applicable cut in % = 100 – AI Taking into consideration the cut applicable to DBWUs & IBWUs the balance water available will be taken to determine Applicable Entitlement for irrigation as per procedure as prescribed earlier in Para 4.4. 4.5 General procedure applicable for all the three seasons"
+    },
+    {
+      "rank": 2,
+      "document_id": "Criteria-for-Non-Irrigation-Dec-2018",
+      "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+      "state": "Maharashtra",
+      "year": "2018",
+      "similarity_score": 0.6677,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "of not less than three years. During the agreement period, changes in entitlement and/or prescribed terms and conditions and/or tariff system made by...",
+      "passage": "of not less than three years. During the agreement period, changes in entitlement and/or prescribed terms and conditions and/or tariff system made by MWRRA shall be binding on both parties.” 7.4 A committee comprising Joint Director of Industries and CE, WRD will decide inter-se priority among competing industries for distribution of entitlement, keeping in view factors like specific water consumption of the industry, importance of the product to the economy of the State, employment potential, pollution aspects etc. 8. SHARING WATER DEFICIT 8.1 As per the State Water Policy, the domestic water use for drinking, cooking, hygiene and sanitation including livestock has first priority. However, natural water availability is extremely diverse across the various river basins and sub-basins of the state. Annual variations are approximately within the range of 30%. The annual fluctuations in rainfall and consequent water deficit in the reservoirs need to be"
+    },
+    {
+      "rank": 3,
+      "document_id": "rev_e_288_2010",
+      "document": "rev_e_288_2010.pdf",
+      "state": "unknown",
+      "year": "2010",
+      "similarity_score": 0.6652,
+      "topic_id": 3,
+      "topic_label": "Volumetric Irrigation Entitlements & Regulatory Enforcement",
+      "action_category": "DRINKING_WATER_PRIORITY",
+      "action_text": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sanctioned- OrdersIssued.",
+      "passage": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sanctioned- OrdersIssued. REVENUE No. .... Due to adverse seasonal conditions, some of the districts are facing drought condition nd require immediate financial assistanceto combat drinking water scarcity. L_ ~."
+    },
+    {
+      "rank": 4,
+      "document_id": "Criteria-for-Non-Irrigation-Dec-2018",
+      "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+      "state": "Maharashtra",
+      "year": "2018",
+      "similarity_score": 0.6645,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WATER_ALLOCATION",
+      "action_text": "(vi) DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards.",
+      "passage": "permissible cut to domestic and industrial sectors shall be 25 % & 50 % respectively. Thus, Government has protected minimum allocation of 75% & 50% for DBWUs and IBWUs respectively. (iii) The Central Public Health and Environmental Engineering Organization (CPHEEO), which is a technical wing of the Ministry of Urban Development, Government of India has suggested norms for water supply and these norms are being followed by cities and towns in the country while designing water supply schemes. (iv) Norm of 40 lpcd for providing potable drinking water to rural population has been continuing since 1972. National Rural Drinking Water Program (NRDWP), considering the focus of the XII Five Year Plan approach, has enhanced service level for rural water supply from the norm of 40 lpcd to 55 lpcd for design of the water supply system.4 (v) Water requirement norms for various industries have been critically examined and specific water consumption values have been reviewed and revised with an intention to promote best technological alternatives available elsewhere in the world for water saving / recycling. (vi) DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards. (vii) Water allocation policy has also been used as a tool for water quality improvement. Certain time-based actions have been mandated on DBWUs regarding wastewater treatment. However, in case of IBWUs, it is proposed to stop industrial water supply if the industry fails to comply with the MPCB norms. (viii) In the process of revision of these criteria, consultation of various line departments of the Government, municipal corporations, NGOs and experts in water sector was sought by inviting their comments / suggestions. Appropriate comments and suggestions, received in writing and also during stakeholder consultation meetings conducted in the office of the Authority on August 23 & 24, 2017, have been given due thought before finalising these criteria."
+    },
+    {
+      "rank": 5,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.6642,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WASTEWATER_REUSE",
+      "action_text": "Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years.",
+      "passage": "Mitigating Demand-Supply Gap: The State Government will adopt sustainable approach for mitigating existing demand-supply gap with following strategies: 8.5.1 Integrated Water Management: Integrated management of surface water, groundwater and manufactured water (recycled/desalinated water) shall be promoted. 8.5.2 Demand Management and Water Use Efficiency There is a mismatch between supply and demand. Considering limited scope for new storages, existing resources shall be used more effectively. State shall focus on demand side management and promoting the uptake of more efficient infrastructure technologies e.g. micro irrigation, water reuse and more efficient appliances etc. Concerned line Departments shall prepare action plan in respect of strategies as defined in this policy along with measurable targets, resources required and the time lines for completion of the targets to State Water Board and State Water Council for approval. State Water Board/ Council shall periodically monitor its implementation. 8.5.3 Integrated Planning for Maximizing Utilisable Water: The demand for water is increasing rapidly due to growing population, change in the life style, rapid urbanization and industrialization and economic development. Therefore, the availability of water needs to be augmented to meet the increasing demands of water. The strategies envisaged to achieve this are: (i) Rainwater harvesting and maximizing the direct use of rainfall. (ii) Maharashtra has a typical Geographical pattern with skewed distribution of rain fall resulting in limited availability of natural water resources. Nearly 42.5% of the Geographical area at the state is water stressed. There is need to supplement the fresh water sources by exploring options of reuse of treated waste water particularly in the urban area. Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years. Comprehensive policy in this regard shall be framed by respective department. (iii) Inter-basin transfers (Diversion Schemes). (iv) Protecting and enhancing quality of surface and subsurface water"
+    },
+    {
+      "rank": 6,
+      "document_id": "Chapter---IV-Drought-0694513dd576477.96929618",
+      "document": "Chapter---IV-Drought-0694513dd576477.96929618.pdf",
+      "state": "unknown",
+      "year": "unknown",
+      "similarity_score": 0.6502,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "of taluks notified as groundwater distressed Total taluks notified in the State Belagavi PA on Disaster Management in Karnataka District Number of tal...",
+      "passage": "of taluks notified as groundwater distressed Total taluks notified in the State Belagavi PA on Disaster Management in Karnataka District Number of taluks notified as groundwater distressed Chikkaballapur Davanagere Ramanagara Total (% with reference to notified taluks) 12 (34) 8 (27) 13 (30) 13 (29) Source: Triennial data furnished by KGWA. State Government or the district administrations had not taken effective measures for water conservation/harvesting and prevent over-exploitation of groundwater. Instead, the State/district authorities resorted to drilling borewells in more numbers extracting groundwater besides obtaining water from borewell owners for supply through tankers during drought periods. This further aggravated the stressed groundwater levels. Lack of preparatory/mitigative measures to conserve available water through various procedures and uncontrolled extraction of groundwater contributed to the severity of drought during the years of poor rainfall. The State Government stated (August 2024) that the Departments of Urban Development, RDPR and Water Resources would be requested to look into the matter and take appropriate action in this regard. Recommendation 9: The State Government should emphasise on measures for water conservation and water harvesting along with enforcing regulations on unchecked groundwater extraction."
+    },
+    {
+      "rank": 7,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.6501,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "WATER_SUPPLY_REDUCTION",
+      "action_text": "(v) In water deficit years, allocation criteria (deficit sharing percentage) for different uses shall be determined by the regulatory authority considering the views of the stakeholders.",
+      "passage": "by the competent authority. (v) In water deficit years, allocation criteria (deficit sharing percentage) for different uses shall be determined by the regulatory authority considering the views of the stakeholders. 8.3 Integrated State Water Plan (ISWP): ISWP has been prepared to ensure balanced, sustainable development and management of the State’s water resources (surface/sub-surface) with the effective inclusion and participation of representatives of all basin water user entities, various categories of water user, other stakeholders, various line departments. The integrated plan is developed to promote the balance development among the different regions/ basins, especially for minimizing regional imbalance. Water resources planning, development and management in the State will be guided by ISWP."
+    },
+    {
+      "rank": 8,
+      "document_id": "ADDITIONAL REPLY BY R-2 & R-3 IN O.A. 361 of 2018- Narmada Pradusan Nivaran Samiti vs. MOEF & CC & Ors",
+      "document": "ADDITIONAL REPLY BY R-2 & R-3 IN O.A. 361 of 2018- Narmada Pradusan Nivaran Samiti vs. MOEF & CC & Ors.pdf",
+      "state": "unknown",
+      "year": "2018",
+      "similarity_score": 0.6469,
+      "topic_id": 1,
+      "topic_label": "Inter-State River Disputes & Environmental Flow Management",
+      "action_category": "RESERVOIR_MANAGEMENT",
+      "action_text": "The water available in the live storages of the various reservoirs on 30'h June shall be reckoned as an tnflow to be shared in the next water year.",
+      "passage": "the party States in the same proportion as their allotted The surplus water shall first be utilizedfor filling up the u. s I eal al l-lew u tl*l*'us -..gtl$;ttt*\" t reseryoirs to capacity and surplus water shall be utilized for irrigatton and other purposes only after that has been ensured. iii. The water available in the live storages of the various reservoirs on 30'h June shall be reckoned as an tnflow to be shared in the next water year. iv. The releases necessary to ensure Gujarat and Rajasthan's share of water in a water yeqr shall be let down by Madhya Pradesh at a reasonably unform rate, permitting only such variation as the Authority may direct or approve and keeping in view the directions for regulated releases. v. The Authority shall ensure by so dtrecttng the releases by Madhya Pradesh that there is at all times sfficient utilizable water in Sqrdar Sarovar to meet the requirements of the next ten days, subject to water being available in the storages in Madhya Pradesh after taking into account the proportionote requirements of Madhya Pradesh. For this purpose, Gujarat and Rajasthan would intimate their requirements of the 10 daily period well in advance. vi. Utilization in a water year by each party State shall be figured out on the basis of actual daily discharge at canal head on every major and medium project. For minor worlcs, it shall be on the basis of area irrigated under dffirent crops, the deltafor each crop being approved by the Authority. For pumping schemes, drawing directly -fro* the river, its tributaries or reservoirs, whether for irrigation, domestic or industrial use, water drawn"
+    },
+    {
+      "rank": 9,
+      "document_id": "State-Water-Policy-2019",
+      "document": "State-Water-Policy-2019.pdf",
+      "state": "Maharashtra",
+      "year": "2019",
+      "similarity_score": 0.6447,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "OTHER",
+      "action_text": "be a challenge in the rural area of the State. The conjunctive use of surface water and groundwater is still not considered in urban areas. MAHARASHTR...",
+      "passage": "be a challenge in the rural area of the State. The conjunctive use of surface water and groundwater is still not considered in urban areas. MAHARASHTRA STATE WATER POLICY (2019) 6.2 Uncertainty in availability of water: There is a wide temporal and spatial variation in the availability of water resources within the State which may increase substantially in future due to the impending Climate Change, causing deepening of water crisis and instances of water related disasters; i.e. floods, increased erosion and increased frequency of droughts etc. 6.3 Limitation to access to available water: There are limitations for utilizing available water in Eastern Vidarbha due to difficulties in diversion of forest land, and in Konkan region due to topographical constraints. 6.4 Lack of assured access to allocated quota of water: There is no assured access to the farmers for their allocated quota due to deferred maintenance of the water resources projects. The delineation and handing over command areas to WUAs is very slow due to lack of funds for carrying out restoration & rehabilitation of the distribution system to design parameters."
+    },
+    {
+      "rank": 10,
+      "document_id": "Final-Criteria-for-Distribution-of-Entitlement",
+      "document": "Final-Criteria-for-Distribution-of-Entitlement.pdf",
+      "state": "Maharashtra",
+      "year": "2012",
+      "similarity_score": 0.641,
+      "topic_id": 2,
+      "topic_label": "State Water Planning & Sectoral Allocation",
+      "action_category": "IRRIGATION_RESTRICTION",
+      "action_text": "Allocation Principles While non-irrigation uses are about 20% of the total water use in the State, the demand is likely to increase in the coming years putting pressure on fresh water sources and leading to curtailment in irrigation as non-irrigation users viz.",
+      "passage": "industry (including industrial development corporations) to whom bulk water is made available by the Water Resources Department/Irrigation Development Corporation for use as raw material or in process. 3.2. Allocation Principles While non-irrigation uses are about 20% of the total water use in the State, the demand is likely to increase in the coming years putting pressure on fresh water sources and leading to curtailment in irrigation as non-irrigation users viz. drinking water have a higher priority in the water policy as compared to irrigation. Water use efficiency has to be thus the lynch pin for an allocation policy with the objective of meeting increasing demands from non-irrigation users by recycling and reuse or from other sources like groundwater. Since municipal and industrial effluents are not being treated to the required standards or are not treated at all before being let into the rivers, the allocation policy has also to serve as a vehicle for water quality improvement. These twin objectives have to be kept in view while framing the Criteria."
+    }
+  ],
+  "recommendations": [
+    {
+      "action_category": "DRINKING_WATER_PRIORITY",
+      "action": "Prioritize domestic and drinking water supply over all other sectoral allocations as mandatory first charge on available storage.",
+      "evidence_count": 2,
+      "evidence_weighted_score": 1.3429,
+      "mean_similarity_score": 0.6714,
+      "supporting_documents": [
+        "TECH.-MANNUAL-Final-May-2025.pdf",
+        "rev_e_288_2010.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "TECH.-MANNUAL-Final-May-2025.pdf",
+          "state": "Maharashtra",
+          "year": "2025",
+          "similarity_score": 0.6777,
+          "action_text": "Water Entitlements by River Basin Agencies for Domestic &Industrial Uses issued by the authority vide Order No. 19 of 22 Sept. 2017. Relevant extract of the same is reproduced below: 8. Sharing Water..."
+        },
+        {
+          "document": "rev_e_288_2010.pdf",
+          "state": "unknown",
+          "year": "2010",
+          "similarity_score": 0.6652,
+          "action_text": "ABSTRACT Drinking Water Scarcity - 2010 - Adverse seasonal conditions ih manY,districts in Tamil Nadu - Financial Assistanceto combat drinking water scarcity.- Rs.1150 lakhs Sanctioned- OrdersIssued."
+        }
+      ]
+    },
+    {
+      "action_category": "WATER_ALLOCATION",
+      "action": "Review sectoral water allocation ratios (e.g. standard state benchmarks of 15% domestic, 10% industrial, 75% irrigation) to adapt to deficit scenario.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.6645,
+      "mean_similarity_score": 0.6645,
+      "supporting_documents": [
+        "Criteria-for-Non-Irrigation-Dec-2018.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "Criteria-for-Non-Irrigation-Dec-2018.pdf",
+          "state": "Maharashtra",
+          "year": "2018",
+          "similarity_score": 0.6645,
+          "action_text": "(vi) DBWUs shall compensate for water used beyond project-level sectoral allocation by making available equivalent quantity of water to agricultural sector after treating it to agricultural water use standards."
+        }
+      ]
+    },
+    {
+      "action_category": "WASTEWATER_REUSE",
+      "action": "Mandate secondary treated sewage effluent utilization for industrial, cooling, and non-potable commercial applications.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.6642,
+      "mean_similarity_score": 0.6642,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "similarity_score": 0.6642,
+          "action_text": "Emphasis be laid on collection and treatment of all sewage using cost effective technological innovations and minimum 30 % of the recycled water shall be reused to reduce the fresh water demand in next 5 years."
+        }
+      ]
+    },
+    {
+      "action_category": "WATER_SUPPLY_REDUCTION",
+      "action": "Implement staged pro-rata reductions and rationing schedules across municipal and bulk water supply networks.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.6501,
+      "mean_similarity_score": 0.6501,
+      "supporting_documents": [
+        "State-Water-Policy-2019.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "State-Water-Policy-2019.pdf",
+          "state": "Maharashtra",
+          "year": "2019",
+          "similarity_score": 0.6501,
+          "action_text": "(v) In water deficit years, allocation criteria (deficit sharing percentage) for different uses shall be determined by the regulatory authority considering the views of the stakeholders."
+        }
+      ]
+    },
+    {
+      "action_category": "RESERVOIR_MANAGEMENT",
+      "action": "Enforce reservoir rule curve conservation, restrict live storage releases exclusively for essential requirements, and protect dead storage reserves.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.6469,
+      "mean_similarity_score": 0.6469,
+      "supporting_documents": [
+        "ADDITIONAL REPLY BY R-2 & R-3 IN O.A. 361 of 2018- Narmada Pradusan Nivaran Samiti vs. MOEF & CC & Ors.pdf"
+      ],
+      "states_covered": [],
+      "evidence_passages": [
+        {
+          "document": "ADDITIONAL REPLY BY R-2 & R-3 IN O.A. 361 of 2018- Narmada Pradusan Nivaran Samiti vs. MOEF & CC & Ors.pdf",
+          "state": "unknown",
+          "year": "2018",
+          "similarity_score": 0.6469,
+          "action_text": "The water available in the live storages of the various reservoirs on 30'h June shall be reckoned as an tnflow to be shared in the next water year."
+        }
+      ]
+    },
+    {
+      "action_category": "IRRIGATION_RESTRICTION",
+      "action": "Review and restrict canal irrigation supplies, defer perennial water-intensive crops, and enforce protective seasonal water allowances.",
+      "evidence_count": 1,
+      "evidence_weighted_score": 0.641,
+      "mean_similarity_score": 0.641,
+      "supporting_documents": [
+        "Final-Criteria-for-Distribution-of-Entitlement.pdf"
+      ],
+      "states_covered": [
+        "Maharashtra"
+      ],
+      "evidence_passages": [
+        {
+          "document": "Final-Criteria-for-Distribution-of-Entitlement.pdf",
+          "state": "Maharashtra",
+          "year": "2012",
+          "similarity_score": 0.641,
+          "action_text": "Allocation Principles While non-irrigation uses are about 20% of the total water use in the State, the demand is likely to increase in the coming years putting pressure on fresh water sources and leading to curtailment in irrigation as non-irrigation users viz."
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Prototype evidence-based recommendation engine. Similarity scores denote semantic relatedness in wording, not legal equivalence. Recommendations reflect recurring documented policy actions extracted from historical government water records."
+}
